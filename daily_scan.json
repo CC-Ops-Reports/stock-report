@@ -1,158 +1,175 @@
 {
-  "report_date": "2026-11-27",
+  "report_date": "2026-11-30",
   "market_tone": "Bullish",
   "key_themes": [
-    "AI/semiconductor sector rebound \u2014 chip stocks bounce sharply from prior week selloff; JPMorgan says AI selloff first phase nearing end",
-    "Brazil political catalyst \u2014 Bradesco chairman Luiz Carlos Trabuco named Finance Minister, sparking EM rally",
-    "Gold/precious metals surge \u2014 spot gold reclaims $3,680/oz, lifting mining stocks"
+    "AI infrastructure rebound (cybersecurity, power, chips)",
+    "CrowdStrike acquires Zscaler in $43.9B all-stock deal",
+    "Worst November for S&P 500/Nasdaq since 2008 ends with rally"
   ],
   "sp500": {
-    "value": "7,297.49",
-    "change": "+1.60%"
+    "value": "7,344.73",
+    "change": "+0.65%"
   },
   "nasdaq": {
-    "value": "24,129.50",
-    "change": "+2.31%"
+    "value": "24,479.21",
+    "change": "+1.45%"
   },
   "stocks": [
     {
-      "ticker": "SNDK",
-      "company": "SanDisk",
-      "reason": "Led S&P 500 with +15.96% gain as memory/NAND stocks rebounded; JPMorgan said AI selloff may be nearing end of first phase; Kioxia demonstrated 1.1-PB flash setup for Nvidia AI rack; stock had fallen ~75% from June peak",
-      "category": "sector",
-      "sources": [
-        "Benzinga",
-        "TradingKey",
-        "Swingfolio"
-      ]
-    },
-    {
-      "ticker": "XP",
-      "company": "XP Inc.",
-      "reason": "Surged ~18% after Brazil President Lula named Bradesco chairman Luiz Carlos Trabuco as next Finance Minister \u2014 seen as market-friendly fiscal signal; Brazilian Ibovespa also jumped",
+      "ticker": "ANT",
+      "company": "Anthropic",
+      "reason": "Shares surged ~16% to $106.28; CEO comments on AI safety principles drove renewed buying in recently IPO'd stock (debuted Nov 19 at $83)",
       "category": "news",
       "sources": [
         "CNBC",
-        "Seeking Alpha",
-        "Benzinga"
+        "Motley Fool",
+        "SiliconAngle"
       ]
     },
     {
-      "ticker": "BBD",
-      "company": "Banco Bradesco",
-      "reason": "ADRs surged ~16-18% after its chairman Trabuco accepted invitation to serve as Brazil Finance Minister in January 2027; Bradesco filed Form 6-K confirming the news",
+      "ticker": "BE",
+      "company": "Bloom Energy",
+      "reason": "Rose ~18%, biggest gainer among large-cap stocks; UBS and Morgan Stanley both called November's AI-power selloff overdone and reiterated buys",
+      "category": "upgrade",
+      "sources": [
+        "CNBC",
+        "The Inference",
+        "Bloomberg"
+      ]
+    },
+    {
+      "ticker": "SMMT",
+      "company": "Summit Therapeutics",
+      "reason": "Surged 80-92% after ivonescimab (Phase 3 HARMONi trial) demonstrated superior overall survival vs. durvalumab+chemo in first-line lung cancer",
       "category": "news",
       "sources": [
+        "Motley Fool",
         "Seeking Alpha",
-        "PreMarket Daily",
+        "Vista Partners"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "reason": "Rose ~10-11.6% amid broad cybersecurity sector rebound tied to CrowdStrike-Zscaler deal momentum and AI infrastructure spending recovery",
+      "category": "sector",
+      "sources": [
+        "CNBC",
+        "Investing.com",
+        "Motley Fool"
+      ]
+    },
+    {
+      "ticker": "ZS",
+      "company": "Zscaler",
+      "reason": "Gained ~7.9% as CrowdStrike's $43.9B all-stock acquisition (announced Nov 23) continued to be digested; deal values ZS at 1.135x CRWD shares",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "SEC 8-K",
+        "Bloomberg"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "reason": "Rose ~5-7% as the market viewed its $43.9B Zscaler acquisition as significantly accretive to free cash flow; stock up on deal confidence",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "SEC 8-K",
+        "CrowdStrike press release"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "reason": "Jumped ~9.7-11.6% in sympathy with cybersecurity sector rebound; benefited from AI infrastructure spending narrative alongside PANW and CRWD",
+      "category": "sector",
+      "sources": [
+        "CNBC",
+        "Vista Partners"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "reason": "Rose ~6-7% after announcing plans for AI-driven search improvements; seen as part of broader AI infrastructure rebound day",
+      "category": "news",
+      "sources": [
+        "Motley Fool",
+        "CNBC",
         "StockTitan"
       ]
     },
     {
-      "ticker": "ANT",
-      "company": "Anthropic PBC",
-      "reason": "Jumped ~7-11% to reclaim $83 IPO price (priced Nov 19); stock had fallen to $73.85 post-IPO before Friday AI rebound lifted shares back above offering price; Cathie Wood continued buying",
+      "ticker": "NLST",
+      "company": "Netlist",
+      "reason": "Rallied ~30% after the company received regulatory approval to list on the Nasdaq Global Select Market, a major uplisting milestone",
       "category": "news",
       "sources": [
-        "Motley Fool",
-        "247WallSt",
-        "CoinPaper"
+        "CNBC",
+        "247WallSt"
       ]
     },
     {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "reason": "Rose +7.60% in sympathy with SanDisk and broader memory sector rebound; Philadelphia Semiconductor Index gained 4.69%; AI demand narrative supporting NAND/DRAM recovery thesis",
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "reason": "Gained on a Wall Street Journal report that Tesla and SpaceX are nearing a merger agreement potentially completable before year-end or early 2027",
+      "category": "news",
+      "sources": [
+        "Wall Street Journal",
+        "Bloomberg Law",
+        "CNBC analyst calls"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "company": "Seagate Technology",
+      "reason": "Rose ~10.6% at open alongside Western Digital and SanDisk as storage sector surged on AI data center demand optimism",
       "category": "sector",
       "sources": [
-        "Swingfolio",
-        "Invezz",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices",
-      "reason": "Gained +4.6% in shortened session despite Erste Group downgrading to Hold; chip sector tailwind from JPMorgan AI-selloff commentary overpowered downgrade; AMD down ~28% over prior month",
-      "category": "downgrade",
-      "sources": [
-        "Invezz",
-        "BigGo Finance",
-        "CoinPaper"
+        "247WallSt",
+        "CNBC"
       ]
     },
     {
       "ticker": "AVGO",
       "company": "Broadcom",
-      "reason": "Rose +3.82% as AI/chip sector rebounded; technology sector up nearly 7% for the week after losing ~12% the prior week; custom AI chip demand narrative intact",
-      "category": "sector",
-      "sources": [
-        "Invezz",
-        "Investing.com",
-        "Tickeron"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "Gained only +0.80%, lagging chip peers; Bernstein upgraded to Outperform with $200 PT citing Jensen Huang return; gains capped by FT report that Nvidia halted chip exports to Southeast Asia",
+      "reason": "Highlighted in analyst calls as Morgan Stanley named Broadcom a new top pick over Nvidia in AI chips heading into week's earnings cycle",
       "category": "upgrade",
       "sources": [
-        "Investing.com",
+        "CNBC analyst calls",
+        "NewsMinimalist"
+      ]
+    },
+    {
+      "ticker": "RBRK",
+      "company": "Rubrik",
+      "reason": "Reporting earnings after the close today (Nov 30); consensus estimate ~$0.08/share; cybersecurity sector tailwind from CrowdStrike-Zscaler deal",
+      "category": "earnings",
+      "sources": [
         "TipRanks",
-        "AlphaCheck/Yahoo Finance"
+        "Kiplinger",
+        "Finryse"
       ]
     },
     {
-      "ticker": "INTC",
-      "company": "Intel",
-      "reason": "Rose ~5% in premarket and carried gains into shortened session as broad semiconductor sector rebounded; part of Philadelphia Semiconductor Index +4.69% move",
-      "category": "sector",
-      "sources": [
-        "Invezz",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "VRTX",
-      "company": "Vertex Pharmaceuticals",
-      "reason": "Fell -5.24% after FDA extended review of povetacicept (IgA nephropathy drug) by up to 3 months; new PDUFA date pushed to Feb 28, 2027; shares had recently hit 52-week high of $571.75",
+      "ticker": "NKE",
+      "company": "Nike",
+      "reason": "Fell ~2.8%, bucking the market rally on reports of weak foot traffic; consumer discretionary lagged as a sector",
       "category": "news",
-      "sources": [
-        "Benzinga",
-        "Investing.com",
-        "UnusualWhales"
-      ]
-    },
-    {
-      "ticker": "ALVO",
-      "company": "Alvotech",
-      "reason": "Dropped -12.35%; US court granted Janssen preliminary injunction blocking its AVT05 biosimilar copy of Simponi; company plans to appeal; Q3 revenue of $111.6M also missed $125M estimate",
-      "category": "news",
-      "sources": [
-        "Benzinga",
-        "StockTitan",
-        "MarketScreener"
-      ]
-    },
-    {
-      "ticker": "NEM",
-      "company": "Newmont Corporation",
-      "reason": "Rose +3.7-4.4% as gold futures jumped ~4% with spot bullion reclaiming $3,680/oz; AngloGold Ashanti also up 4.7%; precious metals rally driven by holiday-week safe-haven and macro flows",
-      "category": "sector",
       "sources": [
         "CNBC",
-        "Tickeron",
-        "Traders Union"
+        "Motley Fool"
       ]
     },
     {
-      "ticker": "NU",
-      "company": "Nu Holdings",
-      "reason": "Rose on the Brazil finance minister announcement alongside XP and Bradesco; Brazilian fintech broadly benefited from improved fiscal policy outlook as Trabuco named to replace outgoing minister",
-      "category": "news",
+      "ticker": "BBWI",
+      "company": "Bath & Body Works",
+      "reason": "Named among biggest movers Monday; consumer discretionary sector under pressure amid broader market rotation out of retail into tech",
+      "category": "sector",
       "sources": [
-        "Benzinga",
         "CNBC"
       ]
     }
