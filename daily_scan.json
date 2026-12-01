@@ -1,176 +1,159 @@
 {
-  "report_date": "2026-11-30",
+  "report_date": "2026-12-01",
   "market_tone": "Bullish",
   "key_themes": [
-    "AI infrastructure rebound (cybersecurity, power, chips)",
-    "CrowdStrike acquires Zscaler in $43.9B all-stock deal",
-    "Worst November for S&P 500/Nasdaq since 2008 ends with rally"
+    "AI infrastructure buildout accelerates \u2014 Cerebras/Nvidia deal and Bloom Energy/SpaceX data center contract fuel AI energy and chip stocks",
+    "Tech earnings mixed \u2014 Marvell posts record revenue but slips; GitLab surges 25%; Okta, Rubrik, and Credo tumble on guidance",
+    "Broad market recovery \u2014 third straight day of gains as Nasdaq rebounds 1.3%+ from worst November since 2008"
   ],
   "sp500": {
-    "value": "7,344.73",
-    "change": "+0.65%"
+    "value": "7,461.00",
+    "change": "+0.9%"
   },
   "nasdaq": {
-    "value": "24,479.21",
-    "change": "+1.45%"
+    "value": "25,124.00",
+    "change": "+1.3%"
   },
   "stocks": [
     {
-      "ticker": "ANT",
-      "company": "Anthropic",
-      "reason": "Shares surged ~16% to $106.28; CEO comments on AI safety principles drove renewed buying in recently IPO'd stock (debuted Nov 19 at $83)",
+      "ticker": "CBRS",
+      "company": "Cerebras Systems",
+      "reason": "Surged ~17-25% after announcing a multi-year partnership with Nvidia to accelerate agentic AI workloads; biggest midday gainer in AI sector",
       "category": "news",
       "sources": [
         "CNBC",
-        "Motley Fool",
-        "SiliconAngle"
+        "Bloomberg",
+        "Business Upturn"
       ]
     },
     {
       "ticker": "BE",
       "company": "Bloom Energy",
-      "reason": "Rose ~18%, biggest gainer among large-cap stocks; UBS and Morgan Stanley both called November's AI-power selloff overdone and reiterated buys",
-      "category": "upgrade",
-      "sources": [
-        "CNBC",
-        "The Inference",
-        "Bloomberg"
-      ]
-    },
-    {
-      "ticker": "SMMT",
-      "company": "Summit Therapeutics",
-      "reason": "Surged 80-92% after ivonescimab (Phase 3 HARMONi trial) demonstrated superior overall survival vs. durvalumab+chemo in first-line lung cancer",
+      "reason": "Jumped ~18% to $227 \u2014 top S&P 500 gainer \u2014 after Bloomberg reported SpaceX will use Bloom fuel cells to power its Starbase Texas AI data center, based on a permit filing",
       "category": "news",
       "sources": [
-        "Motley Fool",
-        "Seeking Alpha",
-        "Vista Partners"
+        "Bloomberg",
+        "CNBC",
+        "Schaeffer's Investment Research"
       ]
     },
     {
-      "ticker": "PANW",
-      "company": "Palo Alto Networks",
-      "reason": "Rose ~10-11.6% amid broad cybersecurity sector rebound tied to CrowdStrike-Zscaler deal momentum and AI infrastructure spending recovery",
-      "category": "sector",
+      "ticker": "GTLB",
+      "company": "GitLab",
+      "reason": "Surged ~25% after hours after Q3 EPS of $0.24 beat consensus of $0.20, revenue rose 20% YoY to $293.6M, and company raised full-year outlook",
+      "category": "earnings",
       "sources": [
-        "CNBC",
         "Investing.com",
-        "Motley Fool"
+        "StreetInsider"
       ]
     },
     {
-      "ticker": "ZS",
-      "company": "Zscaler",
-      "reason": "Gained ~7.9% as CrowdStrike's $43.9B all-stock acquisition (announced Nov 23) continued to be digested; deal values ZS at 1.135x CRWD shares",
+      "ticker": "PCVX",
+      "company": "Vaxcyte",
+      "reason": "Plunged ~21-23% after mid-stage VAX-31 infant trial data showed 4 serotypes (6A, 6B, 12F, 18C) trailed Pfizer's Prevnar 20 on immunogenicity benchmarks",
       "category": "news",
       "sources": [
-        "CNBC",
-        "SEC 8-K",
-        "Bloomberg"
+        "Benzinga",
+        "Seeking Alpha",
+        "RTTNews"
       ]
     },
     {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
-      "reason": "Rose ~5-7% as the market viewed its $43.9B Zscaler acquisition as significantly accretive to free cash flow; stock up on deal confidence",
-      "category": "news",
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "reason": "Reported record Q3 revenue of $3.16B (+52% YoY) driven by AI data center demand, EPS beat at $1.11 vs ~$1.10 est; stock slipped ~4% after hours amid Lumentum acquisition concerns",
+      "category": "earnings",
+      "sources": [
+        "Conservative Daily News",
+        "Investing.com",
+        "Benzinga"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "company": "Okta",
+      "reason": "Fell ~8% after hours \u2014 Q3 EPS $1.04 beat $0.93 est and revenue $834M beat $816M est, but Q4 EPS guidance of $0.97-$0.99 missed $1.03 consensus",
+      "category": "earnings",
       "sources": [
         "CNBC",
-        "SEC 8-K",
-        "CrowdStrike press release"
+        "Investing.com"
       ]
     },
     {
-      "ticker": "NET",
-      "company": "Cloudflare",
-      "reason": "Jumped ~9.7-11.6% in sympathy with cybersecurity sector rebound; benefited from AI infrastructure spending narrative alongside PANW and CRWD",
-      "category": "sector",
+      "ticker": "MDB",
+      "company": "MongoDB",
+      "reason": "Q3 EPS $1.68 beat $1.61 est, revenue $781.7M beat $762.5M est, but stock fell after hours as non-GAAP gross margin came in slightly below expectations",
+      "category": "earnings",
       "sources": [
-        "CNBC",
-        "Vista Partners"
+        "Investing.com",
+        "MarketBeat"
       ]
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "reason": "Rose ~6-7% after announcing plans for AI-driven search improvements; seen as part of broader AI infrastructure rebound day",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "CNBC",
-        "StockTitan"
-      ]
-    },
-    {
-      "ticker": "NLST",
-      "company": "Netlist",
-      "reason": "Rallied ~30% after the company received regulatory approval to list on the Nasdaq Global Select Market, a major uplisting milestone",
-      "category": "news",
+      "ticker": "RBRK",
+      "company": "Rubrik",
+      "reason": "Fell ~13-19% despite beating its own guided earnings and revenue metrics; investor expectations had been set too high entering the print",
+      "category": "earnings",
       "sources": [
         "CNBC",
         "247WallSt"
       ]
     },
     {
-      "ticker": "TSLA",
-      "company": "Tesla",
-      "reason": "Gained on a Wall Street Journal report that Tesla and SpaceX are nearing a merger agreement potentially completable before year-end or early 2027",
+      "ticker": "RKT",
+      "company": "Rocket Companies",
+      "reason": "Gained ~6% in extended trading after being selected to replace Bio-Techne (acquired by Merck) in the S&P 500, effective before Friday's open",
       "category": "news",
       "sources": [
-        "Wall Street Journal",
-        "Bloomberg Law",
-        "CNBC analyst calls"
-      ]
-    },
-    {
-      "ticker": "STX",
-      "company": "Seagate Technology",
-      "reason": "Rose ~10.6% at open alongside Western Digital and SanDisk as storage sector surged on AI data center demand optimism",
-      "category": "sector",
-      "sources": [
-        "247WallSt",
         "CNBC"
       ]
     },
     {
-      "ticker": "AVGO",
-      "company": "Broadcom",
-      "reason": "Highlighted in analyst calls as Morgan Stanley named Broadcom a new top pick over Nvidia in AI chips heading into week's earnings cycle",
-      "category": "upgrade",
-      "sources": [
-        "CNBC analyst calls",
-        "NewsMinimalist"
-      ]
-    },
-    {
-      "ticker": "RBRK",
-      "company": "Rubrik",
-      "reason": "Reporting earnings after the close today (Nov 30); consensus estimate ~$0.08/share; cybersecurity sector tailwind from CrowdStrike-Zscaler deal",
+      "ticker": "CRDO",
+      "company": "Credo Technology",
+      "reason": "Fell ~8-12% after hours despite Q2 revenue beat; investors focused on near-term margin pressure and customer concentration risk flagged on earnings call",
       "category": "earnings",
       "sources": [
-        "TipRanks",
-        "Kiplinger",
-        "Finryse"
+        "Investing.com",
+        "Finexus"
       ]
     },
     {
-      "ticker": "NKE",
-      "company": "Nike",
-      "reason": "Fell ~2.8%, bucking the market rally on reports of weak foot traffic; consumer discretionary lagged as a sector",
-      "category": "news",
+      "ticker": "NTAP",
+      "company": "NetApp",
+      "reason": "Beat Q3 estimates with EPS $2.84 vs $2.60 est and record revenue $2.3B (+35% YoY); stock slipped ~2% after hours as the strong print appeared priced in",
+      "category": "earnings",
       "sources": [
-        "CNBC",
-        "Motley Fool"
+        "Investing.com",
+        "MLQ.ai"
       ]
     },
     {
-      "ticker": "BBWI",
-      "company": "Bath & Body Works",
-      "reason": "Named among biggest movers Monday; consumer discretionary sector under pressure amid broader market rotation out of retail into tech",
+      "ticker": "ASAN",
+      "company": "Asana",
+      "reason": "Rose ~4% in regular session after Q3 results beat analyst estimates across EPS and revenue metrics",
+      "category": "earnings",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "NBIS",
+      "company": "Nebius Group",
+      "reason": "Gained ~11% as AI infrastructure plays broadly rallied; benefited from same AI buildout sentiment driving Cerebras and Bloom Energy",
       "category": "sector",
       "sources": [
         "CNBC"
+      ]
+    },
+    {
+      "ticker": "CAH",
+      "company": "Cardinal Health",
+      "reason": "Fell ~5.6% to $265.11 \u2014 steepest S&P 500 decliner of the session \u2014 as health care sector lagged amid broader tech-led rally",
+      "category": "sector",
+      "sources": [
+        "ChartMill",
+        "247WallSt"
       ]
     }
   ]
