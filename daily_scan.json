@@ -1,172 +1,172 @@
 {
-  "report_date": "2026-12-02",
+  "report_date": "2026-12-03",
   "market_tone": "Mixed",
   "key_themes": [
-    "Tech sector rotation: money moving from megacap tech into cyclicals (Dow +0.6%, Nasdaq -0.5%)",
-    "Software earnings divergence: GitLab surges on strong beat/raise, Salesforce sinks on soft Q4 outlook, Snowflake pops after-hours on 43% revenue growth",
-    "Retail bifurcation: Five Below beats and raises, Macy's disappoints on Q4 earnings guide, American Eagle falls despite beat"
+    "NSA post-quantum encryption warning triggers massive cybersecurity rotation",
+    "Enterprise software selloff as Salesforce and C3.ai disappoint on guidance",
+    "Nvidia CEO Jensen Huang testifies before Senate Banking Committee; crypto and Bitcoin tumble"
   ],
   "sp500": {
-    "value": "7,401.26",
-    "change": "-0.04%"
+    "value": "7,405.98",
+    "change": "+0.06%"
   },
   "nasdaq": {
-    "value": "24,689.01",
-    "change": "-0.45%"
+    "value": "19,841.00",
+    "change": "+0.34%"
   },
   "stocks": [
     {
-      "ticker": "ARGX",
-      "company": "argenx SE",
-      "reason": "Phase 3 EMPASSION study met primary endpoint in multifocal motor neuropathy; stock surged 16%",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "reason": "Surged ~14% as cybersecurity stocks led the market after NSA issued post-quantum encryption vulnerability warning",
       "category": "news",
       "sources": [
-        "StockTitan",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "GTLB",
-      "company": "GitLab Inc.",
-      "reason": "Q3 FY2027 revenue $293.6M (+20.2% YoY) beat estimates; raised full-year forecast; stock gapped up 12-13% after prior-day after-hours jump",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "Investing.com",
+        "Motley Fool",
+        "ChartMill",
+        "247WallSt",
         "StockTitan"
       ]
     },
     {
-      "ticker": "M",
-      "company": "Macy's Inc.",
-      "reason": "Q3 beat but Q4 EPS guidance of $1.50-1.65 missed $1.75 consensus; stock fell ~15% on guidance disappointment",
-      "category": "earnings",
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "reason": "Jumped ~13.5% on NSA encryption warning driving rotation into cybersecurity; also named in CNBC biggest movers roundup",
+      "category": "news",
       "sources": [
         "CNBC",
-        "Benzinga",
-        "MarketBeat"
+        "Motley Fool",
+        "Moomoo"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "reason": "Gained ~13.5% at the open as cybersecurity names broadly surged following federal post-quantum encryption alert",
+      "category": "news",
+      "sources": [
+        "247WallSt",
+        "StockTitan",
+        "Swingfolio"
+      ]
+    },
+    {
+      "ticker": "S",
+      "company": "SentinelOne",
+      "reason": "Surged 10%+ in after-hours on Q3 earnings beat-and-raise; also benefited from intraday cybersecurity sector rally",
+      "category": "earnings",
+      "sources": [
+        "Investing.com",
+        "CNBC",
+        "TipRanks"
       ]
     },
     {
       "ticker": "CRM",
-      "company": "Salesforce Inc.",
-      "reason": "Q3 FY2027 revenue $11.63B (+13% YoY) beat, but Q4 revenue guidance $12.14-12.29B missed $12.34B estimate; stock -10% after hours on stronger dollar headwind",
+      "company": "Salesforce",
+      "reason": "Plunged ~10% after issuing weaker-than-expected Q4 revenue guidance; premarket drop extended into the session",
       "category": "earnings",
       "sources": [
         "CNBC",
-        "Benzinga",
-        "StockAnalysis"
+        "247WallSt",
+        "VistaP Global"
       ]
     },
     {
-      "ticker": "SNOW",
-      "company": "Snowflake Inc.",
-      "reason": "Q3 FY2027 revenue $1.74B (+43% YoY) well above $1.65B estimate; raised full-year guidance; stock +7-11% after hours; new CFO announced",
-      "category": "earnings",
+      "ticker": "AI",
+      "company": "C3.ai",
+      "reason": "Plunged 26-34% after abruptly withdrawing its fiscal 2027 long-term financial targets",
+      "category": "news",
       "sources": [
-        "Investing.com",
-        "TipRanks",
-        "MarketBeat"
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "company": "Amgen Inc.",
-      "reason": "Wells Fargo upgraded to Overweight, $550 price target; firm projects 8% annual revenue growth through 2031 vs. Street at 4.5%",
-      "category": "upgrade",
-      "sources": [
+        "Motley Fool",
         "CNBC",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "PSX",
-      "company": "Phillips 66",
-      "reason": "Goldman Sachs upgraded to Buy from Neutral; cited improving refining operations and accelerated deleveraging",
-      "category": "upgrade",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance"
+        "VistaP Global"
       ]
     },
     {
       "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "reason": "Chip stocks led Nasdaq lower; Citi reiterated Buy after positive GTC conference; stock weighed on tech indices",
-      "category": "sector",
+      "company": "Nvidia",
+      "reason": "CEO Jensen Huang testified before the Senate Banking Committee; shares slipped ~2% amid congressional scrutiny; Philly Semi Index rose 3.9%",
+      "category": "news",
       "sources": [
-        "CNBC",
-        "Investing.com",
-        "StockTitan"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "reason": "Mizuho kept Outperform but cut price target to $475 from $530 citing lower industry multiples; earnings due Dec 9",
-      "category": "downgrade",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "TGT",
-      "company": "Target Corporation",
-      "reason": "Roth Capital downgraded to Sell from Neutral with $142 price target; retail headwinds cited",
-      "category": "downgrade",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance",
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "FIVE",
-      "company": "Five Below Inc.",
-      "reason": "Full-year revenue guidance and same-store sales projections both topped analyst expectations; stock rose on beat-and-raise report",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "AEO",
-      "company": "American Eagle Outfitters",
-      "reason": "Beat Q3 estimates but stock fell after hours; weak forward guidance disappointed investors",
-      "category": "earnings",
-      "sources": [
-        "Investing.com",
+        "Motley Fool",
+        "StockTitan",
         "CNBC"
       ]
     },
     {
-      "ticker": "RKT",
-      "company": "Rocket Companies Inc.",
-      "reason": "S&P Dow Jones Indices announced it will replace Bio-Techne in the S&P 500 effective before the open on December 4; stock +3.35%",
+      "ticker": "MSTR",
+      "company": "MicroStrategy",
+      "reason": "Dropped ~15% as Bitcoin tumbled ~8-11% following the NSA encryption warning, which spooked crypto markets",
       "category": "news",
       "sources": [
+        "Motley Fool",
         "StockTitan",
+        "VistaP Global"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "reason": "Goldman Sachs upgraded to Buy from Neutral citing \"tactical entry point and mispricing\" of 2028 risk after recent pullback; PT cut to $1,100",
+      "category": "upgrade",
+      "sources": [
+        "TipRanks",
+        "DailyTradeAlert",
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "VSCO",
+      "company": "Victoria's Secret",
+      "reason": "Fell ~20% after Q3 earnings miss; named in multiple roundups as one of the steepest single-day declines",
+      "category": "earnings",
+      "sources": [
+        "TipRanks",
+        "VistaP Global"
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "company": "UnitedHealth Group",
+      "reason": "Raymond James upgraded to Strong Buy from Outperform citing deep valuation discount following recent selloff; PT unchanged at $450",
+      "category": "upgrade",
+      "sources": [
+        "DailyTradeAlert",
+        "Benzinga",
+        "Finwire"
+      ]
+    },
+    {
+      "ticker": "VEEV",
+      "company": "Veeva Systems",
+      "reason": "Fell in extended trading after Q4 adjusted EPS guidance of ~$2.29 missed the $2.31 FactSet consensus; named in CNBC biggest movers",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "TipRanks",
         "Investing.com"
       ]
     },
     {
-      "ticker": "APMD",
-      "company": "Apnimed Inc.",
-      "reason": "EVERSANA announced partnership to prepare for potential US commercial launch of its sleep apnea treatment; stock +12.66%",
-      "category": "news",
+      "ticker": "KR",
+      "company": "Kroger",
+      "reason": "Q3 earnings beat with EPS of $1.23 vs $1.16 consensus and revenue of $34.87B vs $34.59B expected",
+      "category": "earnings",
       "sources": [
-        "StockTitan"
+        "TipRanks",
+        "CNBC",
+        "EverHint"
       ]
     },
     {
-      "ticker": "JMIA",
-      "company": "Jumia Technologies AG",
-      "reason": "Consumer finance platform announced installment payment partnership for Jumia Egypt; stock +13.42%",
-      "category": "news",
+      "ticker": "STX",
+      "company": "Seagate Technology",
+      "reason": "Goldman Sachs downgraded to Neutral from Buy (PT $700 from $900), citing Toshiba capacity expansion as long-term overhang",
+      "category": "downgrade",
       "sources": [
-        "StockTitan"
+        "DailyTradeAlert",
+        "Benzinga",
+        "Finwire"
       ]
     }
   ]
