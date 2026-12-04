@@ -1,172 +1,154 @@
 {
-  "report_date": "2026-12-03",
-  "market_tone": "Mixed",
+  "report_date": "2026-12-04",
+  "market_tone": "Bearish",
   "key_themes": [
-    "NSA post-quantum encryption warning triggers massive cybersecurity rotation",
-    "Enterprise software selloff as Salesforce and C3.ai disappoint on guidance",
-    "Nvidia CEO Jensen Huang testifies before Senate Banking Committee; crypto and Bitcoin tumble"
+    "AI chip selloff on OpenAI internal revenue miss (nearly 20% below target)",
+    "Nvidia SEC filing delay sparks regulatory scrutiny concerns",
+    "Weak November jobs report: payrolls fell 6,000 vs 80,000 expected; Bitcoin falls below $50K"
   ],
   "sp500": {
-    "value": "7,405.98",
-    "change": "+0.06%"
+    "value": "7,297.00",
+    "change": "-1.47%"
   },
   "nasdaq": {
-    "value": "19,841.00",
-    "change": "+0.34%"
+    "value": "24,187.00",
+    "change": "-2.37%"
   },
   "stocks": [
     {
-      "ticker": "PANW",
-      "company": "Palo Alto Networks",
-      "reason": "Surged ~14% as cybersecurity stocks led the market after NSA issued post-quantum encryption vulnerability warning",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "ChartMill",
-        "247WallSt",
-        "StockTitan"
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
-      "reason": "Jumped ~13.5% on NSA encryption warning driving rotation into cybersecurity; also named in CNBC biggest movers roundup",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Motley Fool",
-        "Moomoo"
-      ]
-    },
-    {
-      "ticker": "NET",
-      "company": "Cloudflare",
-      "reason": "Gained ~13.5% at the open as cybersecurity names broadly surged following federal post-quantum encryption alert",
-      "category": "news",
-      "sources": [
-        "247WallSt",
-        "StockTitan",
-        "Swingfolio"
-      ]
-    },
-    {
-      "ticker": "S",
-      "company": "SentinelOne",
-      "reason": "Surged 10%+ in after-hours on Q3 earnings beat-and-raise; also benefited from intraday cybersecurity sector rally",
-      "category": "earnings",
-      "sources": [
-        "Investing.com",
-        "CNBC",
-        "TipRanks"
-      ]
-    },
-    {
-      "ticker": "CRM",
-      "company": "Salesforce",
-      "reason": "Plunged ~10% after issuing weaker-than-expected Q4 revenue guidance; premarket drop extended into the session",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "247WallSt",
-        "VistaP Global"
-      ]
-    },
-    {
-      "ticker": "AI",
-      "company": "C3.ai",
-      "reason": "Plunged 26-34% after abruptly withdrawing its fiscal 2027 long-term financial targets",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "CNBC",
-        "VistaP Global"
-      ]
-    },
-    {
       "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "CEO Jensen Huang testified before the Senate Banking Committee; shares slipped ~2% amid congressional scrutiny; Philly Semi Index rose 3.9%",
+      "company": "Nvidia Corporation",
+      "reason": "Fell ~8% after reports Nvidia is likely to delay its quarterly earnings SEC filing; compounded by OpenAI internal revenue shortfall weighing on AI hardware demand outlook",
       "category": "news",
       "sources": [
-        "Motley Fool",
+        "CNBC",
+        "247WallSt",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "reason": "Plunged ~8-9% as part of broad AI chip selloff triggered by OpenAI revenue miss report; Goldman Sachs downgraded semiconductor peer ON Semiconductor in same session",
+      "category": "sector",
+      "sources": [
+        "Chartmill",
+        "Seeking Alpha",
+        "Fool.com"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "company": "Arm Holdings",
+      "reason": "Declined ~9% in AI chip/semiconductor sector selloff following OpenAI internal revenue shortfall report",
+      "category": "sector",
+      "sources": [
+        "CNBC",
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "reason": "Fell ~12% as AI cloud infrastructure provider directly exposed to OpenAI demand; broader neocloud selloff with Nebius and Cerebras Systems also down sharply",
+      "category": "news",
+      "sources": [
         "StockTitan",
         "CNBC"
       ]
     },
     {
-      "ticker": "MSTR",
-      "company": "MicroStrategy",
-      "reason": "Dropped ~15% as Bitcoin tumbled ~8-11% following the NSA encryption warning, which spooked crypto markets",
-      "category": "news",
+      "ticker": "S",
+      "company": "SentinelOne",
+      "reason": "Surged ~20% after Q3 earnings beat: EPS $0.11 vs $0.09 est, revenue $315M vs $310M est; raised FY guidance; new share buyback announced",
+      "category": "earnings",
       "sources": [
-        "Motley Fool",
-        "StockTitan",
-        "VistaP Global"
+        "Seeking Alpha",
+        "CNBC",
+        "Chartmill"
+      ]
+    },
+    {
+      "ticker": "ULTA",
+      "company": "Ulta Beauty",
+      "reason": "Rose ~6% after Q3 results; raised FY EPS guidance to $29.05-$29.25 vs $29.09 consensus and FY revenue growth forecast of 7.9-8% vs 7.3% consensus",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "Chartmill",
+        "Swingfolio"
+      ]
+    },
+    {
+      "ticker": "PATH",
+      "company": "UiPath",
+      "reason": "Dropped ~12% after Q4 revenue guidance trailed analyst consensus despite Q3 beat; automation software name hit by weak forward outlook",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "CHPT",
+      "company": "ChargePoint Holdings",
+      "reason": "Surged ~25% in premarket and closed up strongly after landmark quarterly results; EV charging infrastructure benefiting from improving unit economics",
+      "category": "earnings",
+      "sources": [
+        "Chartmill",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "GEV",
+      "company": "GE Vernova",
+      "reason": "Fell ~7% after Rothschild & Co Redburn downgraded to Neutral with $590 target, citing valuation after strong YTD run",
+      "category": "downgrade",
+      "sources": [
+        "Benzinga",
+        "Chartmill",
+        "Swingfolio"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "company": "Fortinet",
+      "reason": "Rose ~5.5% after Scotiabank upgraded to Sector Outperform and raised target to $240 from $140; cybersecurity bucking the broader tech selloff",
+      "category": "upgrade",
+      "sources": [
+        "UnusualWhales",
+        "Chartmill",
+        "DailyTradeAlert"
       ]
     },
     {
       "ticker": "MU",
       "company": "Micron Technology",
-      "reason": "Goldman Sachs upgraded to Buy from Neutral citing \"tactical entry point and mispricing\" of 2028 risk after recent pullback; PT cut to $1,100",
+      "reason": "Upgraded by Goldman Sachs to Buy, buying the dip after recent weakness; Goldman also cut Seagate in same semiconductor sector note",
       "category": "upgrade",
       "sources": [
-        "TipRanks",
-        "DailyTradeAlert",
-        "Seeking Alpha"
-      ]
-    },
-    {
-      "ticker": "VSCO",
-      "company": "Victoria's Secret",
-      "reason": "Fell ~20% after Q3 earnings miss; named in multiple roundups as one of the steepest single-day declines",
-      "category": "earnings",
-      "sources": [
-        "TipRanks",
-        "VistaP Global"
-      ]
-    },
-    {
-      "ticker": "UNH",
-      "company": "UnitedHealth Group",
-      "reason": "Raymond James upgraded to Strong Buy from Outperform citing deep valuation discount following recent selloff; PT unchanged at $450",
-      "category": "upgrade",
-      "sources": [
-        "DailyTradeAlert",
         "Benzinga",
-        "Finwire"
+        "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "VEEV",
-      "company": "Veeva Systems",
-      "reason": "Fell in extended trading after Q4 adjusted EPS guidance of ~$2.29 missed the $2.31 FactSet consensus; named in CNBC biggest movers",
-      "category": "earnings",
+      "ticker": "FRHC",
+      "company": "Freedom Holding Corp",
+      "reason": "Plunged 40-54% after SEC charged Freedom Holding and its CEO with securities fraud; one of the largest single-day declines in the small-cap space",
+      "category": "news",
       "sources": [
         "CNBC",
-        "TipRanks",
-        "Investing.com"
+        "Chartmill"
       ]
     },
     {
       "ticker": "KR",
       "company": "Kroger",
-      "reason": "Q3 earnings beat with EPS of $1.23 vs $1.16 consensus and revenue of $34.87B vs $34.59B expected",
+      "reason": "Gained ~4% after Q3 EPS and revenue topped Street estimates; grocery chain benefiting from resilient consumer staples demand",
       "category": "earnings",
       "sources": [
-        "TipRanks",
         "CNBC",
-        "EverHint"
-      ]
-    },
-    {
-      "ticker": "STX",
-      "company": "Seagate Technology",
-      "reason": "Goldman Sachs downgraded to Neutral from Buy (PT $700 from $900), citing Toshiba capacity expansion as long-term overhang",
-      "category": "downgrade",
-      "sources": [
-        "DailyTradeAlert",
-        "Benzinga",
-        "Finwire"
+        "Seeking Alpha"
       ]
     }
   ]
