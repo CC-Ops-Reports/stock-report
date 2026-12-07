@@ -1,154 +1,176 @@
 {
-  "report_date": "2026-12-04",
+  "report_date": "2026-12-07",
   "market_tone": "Bearish",
   "key_themes": [
-    "AI chip selloff on OpenAI internal revenue miss (nearly 20% below target)",
-    "Nvidia SEC filing delay sparks regulatory scrutiny concerns",
-    "Weak November jobs report: payrolls fell 6,000 vs 80,000 expected; Bitcoin falls below $50K"
+    "Tesla-SpaceX merger talks collapse sending TSLA down 10%+",
+    "Nvidia governance crisis: delayed 10-Q reveals material internal control weaknesses tied to CEO",
+    "AI cooling M&A: Samsung reported in $15B talks to acquire Modexus Solutions (MOD)"
   ],
   "sp500": {
-    "value": "7,297.00",
-    "change": "-1.47%"
+    "value": "7,222.54",
+    "change": "-1.0%"
   },
   "nasdaq": {
-    "value": "24,187.00",
-    "change": "-2.37%"
+    "value": "23,826.04",
+    "change": "-1.5%"
   },
   "stocks": [
     {
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "reason": "Tesla and SpaceX terminated merger discussions after failing to agree on valuation terms; both special committees dissolved per SEC filings. Stock fell ~10-12% on the day.",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "Fox Business",
+        "CBS News",
+        "Washington Post",
+        "NBC News"
+      ]
+    },
+    {
       "ticker": "NVDA",
-      "company": "Nvidia Corporation",
-      "reason": "Fell ~8% after reports Nvidia is likely to delay its quarterly earnings SEC filing; compounded by OpenAI internal revenue shortfall weighing on AI hardware demand outlook",
+      "company": "Nvidia",
+      "reason": "Delayed 10-Q filing disclosed material weaknesses in internal controls; audit committee faulted management's \"tone at the top.\" Board investigating CEO Jensen Huang relationships and potential export control violations. Stock fell ~6-7%.",
       "category": "news",
       "sources": [
-        "CNBC",
-        "247WallSt",
+        "Motley Fool",
+        "Yahoo Finance",
+        "Barchart",
+        "Investinglive"
+      ]
+    },
+    {
+      "ticker": "MOD",
+      "company": "Modexus Solutions",
+      "reason": "Reports that Samsung Electronics is in advanced talks to acquire the data center cooling specialist for ~$15 billion, roughly double its prior market value. Stock surged ~38% in Monday trading.",
+      "category": "news",
+      "sources": [
+        "Investing.com",
+        "Motley Fool",
+        "Unusual Whales",
+        "MarketBeat"
+      ]
+    },
+    {
+      "ticker": "SM",
+      "company": "SM Energy",
+      "reason": "Filed 8-K today announcing agreement to sell remaining ~95,000 net acres of South Texas assets to BKV for $2 billion in cash; proceeds earmarked for debt reduction.",
+      "category": "news",
+      "sources": [
+        "SEC EDGAR",
+        "ChartMill",
+        "Offshore Technology"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "reason": "Worst S&P 500 performer on the day, dropping ~11.4% to $90.83; fell alongside broader tech/AI memory sector selloff.",
+      "category": "sector",
+      "sources": [
+        "ChartMill",
+        "Unusual Whales"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "company": "Coinbase Global",
+      "reason": "Rose ~6.7-7.9%, outperforming the broader market selloff; crypto-related buying amid continued digital asset momentum.",
+      "category": "sector",
+      "sources": [
+        "ChartMill",
+        "Unusual Whales"
+      ]
+    },
+    {
+      "ticker": "IONQ",
+      "company": "IonQ",
+      "reason": "Rose on fresh quantum computer deal announcements; Motley Fool market recap headline cited IonQ gains following new quantum computing deployment agreements.",
+      "category": "news",
+      "sources": [
+        "Motley Fool",
         "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices",
-      "reason": "Plunged ~8-9% as part of broad AI chip selloff triggered by OpenAI revenue miss report; Goldman Sachs downgraded semiconductor peer ON Semiconductor in same session",
-      "category": "sector",
-      "sources": [
-        "Chartmill",
-        "Seeking Alpha",
-        "Fool.com"
-      ]
-    },
-    {
-      "ticker": "ARM",
-      "company": "Arm Holdings",
-      "reason": "Declined ~9% in AI chip/semiconductor sector selloff following OpenAI internal revenue shortfall report",
-      "category": "sector",
-      "sources": [
-        "CNBC",
-        "Seeking Alpha"
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "company": "CoreWeave",
-      "reason": "Fell ~12% as AI cloud infrastructure provider directly exposed to OpenAI demand; broader neocloud selloff with Nebius and Cerebras Systems also down sharply",
-      "category": "news",
-      "sources": [
-        "StockTitan",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "S",
-      "company": "SentinelOne",
-      "reason": "Surged ~20% after Q3 earnings beat: EPS $0.11 vs $0.09 est, revenue $315M vs $310M est; raised FY guidance; new share buyback announced",
-      "category": "earnings",
-      "sources": [
-        "Seeking Alpha",
-        "CNBC",
-        "Chartmill"
-      ]
-    },
-    {
-      "ticker": "ULTA",
-      "company": "Ulta Beauty",
-      "reason": "Rose ~6% after Q3 results; raised FY EPS guidance to $29.05-$29.25 vs $29.09 consensus and FY revenue growth forecast of 7.9-8% vs 7.3% consensus",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "Chartmill",
-        "Swingfolio"
-      ]
-    },
-    {
-      "ticker": "PATH",
-      "company": "UiPath",
-      "reason": "Dropped ~12% after Q4 revenue guidance trailed analyst consensus despite Q3 beat; automation software name hit by weak forward outlook",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "Seeking Alpha"
-      ]
-    },
-    {
-      "ticker": "CHPT",
-      "company": "ChargePoint Holdings",
-      "reason": "Surged ~25% in premarket and closed up strongly after landmark quarterly results; EV charging infrastructure benefiting from improving unit economics",
-      "category": "earnings",
-      "sources": [
-        "Chartmill",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "GEV",
-      "company": "GE Vernova",
-      "reason": "Fell ~7% after Rothschild & Co Redburn downgraded to Neutral with $590 target, citing valuation after strong YTD run",
-      "category": "downgrade",
-      "sources": [
-        "Benzinga",
-        "Chartmill",
-        "Swingfolio"
-      ]
-    },
-    {
-      "ticker": "FTNT",
-      "company": "Fortinet",
-      "reason": "Rose ~5.5% after Scotiabank upgraded to Sector Outperform and raised target to $240 from $140; cybersecurity bucking the broader tech selloff",
-      "category": "upgrade",
-      "sources": [
-        "UnusualWhales",
-        "Chartmill",
-        "DailyTradeAlert"
       ]
     },
     {
       "ticker": "MU",
       "company": "Micron Technology",
-      "reason": "Upgraded by Goldman Sachs to Buy, buying the dip after recent weakness; Goldman also cut Seagate in same semiconductor sector note",
-      "category": "upgrade",
+      "reason": "Featured on today's top downgrades list; Benzinga's Monday downgrade roundup cited analyst cutting rating amid memory chip oversupply concerns and hyperscaler capacity risks.",
+      "category": "downgrade",
       "sources": [
         "Benzinga",
-        "DailyTradeAlert"
+        "Daily Trade Alert"
       ]
     },
     {
-      "ticker": "FRHC",
-      "company": "Freedom Holding Corp",
-      "reason": "Plunged 40-54% after SEC charged Freedom Holding and its CEO with securities fraud; one of the largest single-day declines in the small-cap space",
-      "category": "news",
+      "ticker": "ASAN",
+      "company": "Asana",
+      "reason": "Upgraded today; Seeking Alpha analyst feed reported an upgrade for Asana on Monday, December 7.",
+      "category": "upgrade",
       "sources": [
-        "CNBC",
-        "Chartmill"
+        "Seeking Alpha",
+        "TradingView"
       ]
     },
     {
-      "ticker": "KR",
-      "company": "Kroger",
-      "reason": "Gained ~4% after Q3 EPS and revenue topped Street estimates; grocery chain benefiting from resilient consumer staples demand",
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "reason": "Downgraded today; Seeking Alpha analyst feed reported a downgrade for CoreWeave on Monday, December 7, adding to recent bearish analyst actions on the AI infrastructure name.",
+      "category": "downgrade",
+      "sources": [
+        "Seeking Alpha",
+        "TradingView"
+      ]
+    },
+    {
+      "ticker": "DASH",
+      "company": "DoorDash",
+      "reason": "Named among S&P 500 gainers for Monday, December 7; rose despite broad market selloff in tech.",
+      "category": "sector",
+      "sources": [
+        "ChartMill",
+        "Unusual Whales"
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "company": "Charter Communications",
+      "reason": "Named among S&P 500 gainers for Monday, December 7; telecom name bucked the tech selloff.",
+      "category": "sector",
+      "sources": [
+        "ChartMill",
+        "Unusual Whales"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "company": "Vertiv Holdings",
+      "reason": "Named among S&P 500 losers on December 7; data center infrastructure name fell sharply alongside broader tech selloff.",
+      "category": "sector",
+      "sources": [
+        "ChartMill",
+        "Unusual Whales"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale",
+      "reason": "Downgraded to Neutral today; Seeking Alpha analyst feed reported a downgrade for Costco on Monday, December 7.",
+      "category": "downgrade",
+      "sources": [
+        "Seeking Alpha",
+        "TradingView"
+      ]
+    },
+    {
+      "ticker": "MOMO",
+      "company": "Hello Group",
+      "reason": "Reported earnings before the open today, surpassing EPS estimates by \u00a510.80 while also topping revenue expectations.",
       "category": "earnings",
       "sources": [
-        "CNBC",
-        "Seeking Alpha"
+        "Kiplinger",
+        "Everhint"
       ]
     }
   ]
