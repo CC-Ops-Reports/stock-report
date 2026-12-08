@@ -1,176 +1,168 @@
 {
-  "report_date": "2026-12-07",
-  "market_tone": "Bearish",
+  "report_date": "2026-12-08",
+  "market_tone": "Bullish",
   "key_themes": [
-    "Tesla-SpaceX merger talks collapse sending TSLA down 10%+",
-    "Nvidia governance crisis: delayed 10-Q reveals material internal control weaknesses tied to CEO",
-    "AI cooling M&A: Samsung reported in $15B talks to acquire Modexus Solutions (MOD)"
+    "FOMC two-day meeting begins; futures rose ahead of Wednesday rate decision",
+    "Memory sector selloff: Bernstein warned on pricing, dragging SanDisk and Micron lower",
+    "Samsung nears $15B data-center cooling acquisition of Modexus; AI infrastructure M&A heats up",
+    "Tesla under pressure after SpaceX merger talks end; multiple analyst downgrades pile on",
+    "Mixed Q3/Q4 earnings: Synopsys and AeroVironment beat, Lululemon guidance disappoints"
   ],
   "sp500": {
-    "value": "7,222.54",
-    "change": "-1.0%"
+    "value": "7,257.00",
+    "change": "+0.5%"
   },
   "nasdaq": {
-    "value": "23,826.04",
-    "change": "-1.5%"
+    "value": "24,026.00",
+    "change": "+0.8%"
   },
   "stocks": [
     {
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "reason": "Q3 earnings after hours: guidance underwhelmed analysts and company announced exit from footwear category; shares fell in after-hours trading",
+      "category": "earnings",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "SNPS",
+      "company": "Synopsys",
+      "reason": "Fiscal Q4 earnings beat: EPS and revenue topped estimates; stock rose more than 8% after hours",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "AVAV",
+      "company": "AeroVironment",
+      "reason": "Q2 earnings beat: adjusted EPS of $0.89 vs FactSet estimate of $0.42; stock gained after hours",
+      "category": "earnings",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "AZO",
+      "company": "AutoZone",
+      "reason": "Fiscal Q1 earnings beat: net sales rose 7.2% to $5.0B; diluted EPS $37.51 vs $31.04 year ago; shares up ~2.3%",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "StockTitan"
+      ]
+    },
+    {
+      "ticker": "TOL",
+      "company": "Toll Brothers",
+      "reason": "Q4 EPS of $4.11 missed consensus of $4.86; shares fell approximately 5% intraday",
+      "category": "earnings",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "ASO",
+      "company": "Academy Sports and Outdoors",
+      "reason": "Earnings miss sent shares down approximately 12% in pre-market trading; analysts had already lowered estimates",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "Webull"
+      ]
+    },
+    {
+      "ticker": "THO",
+      "company": "Thor Industries",
+      "reason": "Earnings miss: shares fell approximately 11% on weaker-than-expected quarterly results",
+      "category": "earnings",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
       "ticker": "TSLA",
       "company": "Tesla",
-      "reason": "Tesla and SpaceX terminated merger discussions after failing to agree on valuation terms; both special committees dissolved per SEC filings. Stock fell ~10-12% on the day.",
+      "reason": "Securities filings confirmed Tesla-SpaceX merger talks ended; BNP Paribas downgraded to Underperform with $268 target; Seeking Alpha also cut rating",
       "category": "news",
       "sources": [
         "CNBC",
-        "Fox Business",
-        "CBS News",
-        "Washington Post",
-        "NBC News"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "Delayed 10-Q filing disclosed material weaknesses in internal controls; audit committee faulted management's \"tone at the top.\" Board investigating CEO Jensen Huang relationships and potential export control violations. Stock fell ~6-7%.",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "Yahoo Finance",
-        "Barchart",
-        "Investinglive"
-      ]
-    },
-    {
-      "ticker": "MOD",
-      "company": "Modexus Solutions",
-      "reason": "Reports that Samsung Electronics is in advanced talks to acquire the data center cooling specialist for ~$15 billion, roughly double its prior market value. Stock surged ~38% in Monday trading.",
-      "category": "news",
-      "sources": [
-        "Investing.com",
-        "Motley Fool",
-        "Unusual Whales",
-        "MarketBeat"
-      ]
-    },
-    {
-      "ticker": "SM",
-      "company": "SM Energy",
-      "reason": "Filed 8-K today announcing agreement to sell remaining ~95,000 net acres of South Texas assets to BKV for $2 billion in cash; proceeds earmarked for debt reduction.",
-      "category": "news",
-      "sources": [
-        "SEC EDGAR",
-        "ChartMill",
-        "Offshore Technology"
+        "TipRanks",
+        "Seeking Alpha"
       ]
     },
     {
       "ticker": "SNDK",
-      "company": "Sandisk",
-      "reason": "Worst S&P 500 performer on the day, dropping ~11.4% to $90.83; fell alongside broader tech/AI memory sector selloff.",
-      "category": "sector",
+      "company": "SanDisk Corp",
+      "reason": "Fell 11.35% after Bernstein warned on memory pricing; memory supercycle concerns weighed on the broader sector",
+      "category": "downgrade",
       "sources": [
-        "ChartMill",
-        "Unusual Whales"
-      ]
-    },
-    {
-      "ticker": "COIN",
-      "company": "Coinbase Global",
-      "reason": "Rose ~6.7-7.9%, outperforming the broader market selloff; crypto-related buying amid continued digital asset momentum.",
-      "category": "sector",
-      "sources": [
-        "ChartMill",
-        "Unusual Whales"
-      ]
-    },
-    {
-      "ticker": "IONQ",
-      "company": "IonQ",
-      "reason": "Rose on fresh quantum computer deal announcements; Motley Fool market recap headline cited IonQ gains following new quantum computing deployment agreements.",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "Yahoo Finance"
+        "Yahoo Finance",
+        "ChartMill"
       ]
     },
     {
       "ticker": "MU",
       "company": "Micron Technology",
-      "reason": "Featured on today's top downgrades list; Benzinga's Monday downgrade roundup cited analyst cutting rating amid memory chip oversupply concerns and hyperscaler capacity risks.",
+      "reason": "Dropped ~9% on Bernstein downgrade citing memory pricing pressure; dragged lower alongside SanDisk and Western Digital",
       "category": "downgrade",
       "sources": [
-        "Benzinga",
-        "Daily Trade Alert"
+        "Yahoo Finance",
+        "Bernstein"
       ]
     },
     {
-      "ticker": "ASAN",
-      "company": "Asana",
-      "reason": "Upgraded today; Seeking Alpha analyst feed reported an upgrade for Asana on Monday, December 7.",
+      "ticker": "MOD",
+      "company": "Modexus Solutions",
+      "reason": "Shares surged 50%+ after Bloomberg reported Samsung is nearing a $15B all-cash acquisition deal; would be largest overseas takeover by a South Korean company",
+      "category": "news",
+      "sources": [
+        "Bloomberg",
+        "CNBC",
+        "StockTitan"
+      ]
+    },
+    {
+      "ticker": "UBER",
+      "company": "Uber Technologies",
+      "reason": "MoffettNathanson downgraded to Neutral and cut price target from $97 to $82, citing fewer near-term catalysts",
+      "category": "downgrade",
+      "sources": [
+        "TipRanks",
+        "DailyTradeAlert"
+      ]
+    },
+    {
+      "ticker": "LYFT",
+      "company": "Lyft",
+      "reason": "MoffettNathanson downgraded to Sell and cut price target from $19 to $13 alongside Uber downgrade",
+      "category": "downgrade",
+      "sources": [
+        "TipRanks",
+        "DailyTradeAlert"
+      ]
+    },
+    {
+      "ticker": "ULTA",
+      "company": "Ulta Beauty",
+      "reason": "William Blair upgraded to Outperform following strong Q3 earnings report",
       "category": "upgrade",
       "sources": [
-        "Seeking Alpha",
-        "TradingView"
+        "TipRanks",
+        "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "CRWV",
-      "company": "CoreWeave",
-      "reason": "Downgraded today; Seeking Alpha analyst feed reported a downgrade for CoreWeave on Monday, December 7, adding to recent bearish analyst actions on the AI infrastructure name.",
+      "ticker": "ZTS",
+      "company": "Zoetis",
+      "reason": "Morgan Stanley downgraded to Equal Weight from Overweight with $87 price target, citing less visible path back to growth",
       "category": "downgrade",
       "sources": [
-        "Seeking Alpha",
-        "TradingView"
-      ]
-    },
-    {
-      "ticker": "DASH",
-      "company": "DoorDash",
-      "reason": "Named among S&P 500 gainers for Monday, December 7; rose despite broad market selloff in tech.",
-      "category": "sector",
-      "sources": [
-        "ChartMill",
-        "Unusual Whales"
-      ]
-    },
-    {
-      "ticker": "CHTR",
-      "company": "Charter Communications",
-      "reason": "Named among S&P 500 gainers for Monday, December 7; telecom name bucked the tech selloff.",
-      "category": "sector",
-      "sources": [
-        "ChartMill",
-        "Unusual Whales"
-      ]
-    },
-    {
-      "ticker": "VRT",
-      "company": "Vertiv Holdings",
-      "reason": "Named among S&P 500 losers on December 7; data center infrastructure name fell sharply alongside broader tech selloff.",
-      "category": "sector",
-      "sources": [
-        "ChartMill",
-        "Unusual Whales"
-      ]
-    },
-    {
-      "ticker": "COST",
-      "company": "Costco Wholesale",
-      "reason": "Downgraded to Neutral today; Seeking Alpha analyst feed reported a downgrade for Costco on Monday, December 7.",
-      "category": "downgrade",
-      "sources": [
-        "Seeking Alpha",
-        "TradingView"
-      ]
-    },
-    {
-      "ticker": "MOMO",
-      "company": "Hello Group",
-      "reason": "Reported earnings before the open today, surpassing EPS estimates by \u00a510.80 while also topping revenue expectations.",
-      "category": "earnings",
-      "sources": [
-        "Kiplinger",
-        "Everhint"
+        "TipRanks",
+        "DailyTradeAlert"
       ]
     }
   ]
