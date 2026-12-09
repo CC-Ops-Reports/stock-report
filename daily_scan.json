@@ -1,134 +1,116 @@
 {
-  "report_date": "2026-12-08",
-  "market_tone": "Bullish",
+  "report_date": "2026-12-09",
+  "market_tone": "Mixed",
   "key_themes": [
-    "FOMC two-day meeting begins; futures rose ahead of Wednesday rate decision",
-    "Memory sector selloff: Bernstein warned on pricing, dragging SanDisk and Micron lower",
-    "Samsung nears $15B data-center cooling acquisition of Modexus; AI infrastructure M&A heats up",
-    "Tesla under pressure after SpaceX merger talks end; multiple analyst downgrades pile on",
-    "Mixed Q3/Q4 earnings: Synopsys and AeroVironment beat, Lululemon guidance disappoints"
+    "Fed raises rates to 4.00%-4.25%, signals two more hikes in 2027",
+    "AI semiconductor surge \u2014 Micron buyback restriction expires, Broadcom AI chip beat",
+    "Consumer sector split \u2014 Chewy surges on earnings beat, Petco collapses on guidance cut"
   ],
   "sp500": {
-    "value": "7,257.00",
-    "change": "+0.5%"
+    "value": "7,258.07",
+    "change": "+0.01%"
   },
   "nasdaq": {
-    "value": "24,026.00",
-    "change": "+0.8%"
+    "value": "24,063.38",
+    "change": "+0.16%"
   },
   "stocks": [
     {
-      "ticker": "LULU",
-      "company": "Lululemon Athletica",
-      "reason": "Q3 earnings after hours: guidance underwhelmed analysts and company announced exit from footwear category; shares fell in after-hours trading",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "reason": "Shares surged ~11% as a two-year CHIPS Act restriction on stock repurchases expired, triggering renewed buyback expectations and a broader semiconductor sector rally of 3%+",
+      "category": "news",
+      "sources": [
+        "Swingfolio",
+        "Motley Fool",
+        "ChartMill"
+      ]
+    },
+    {
+      "ticker": "CHWY",
+      "company": "Chewy",
+      "reason": "Jumped ~28-32% after Q3 earnings beat, raised full-year sales outlook, and announced a $1.25 billion share repurchase authorization",
       "category": "earnings",
       "sources": [
-        "CNBC"
+        "Motley Fool",
+        "Vista Partners",
+        "StockTitan"
+      ]
+    },
+    {
+      "ticker": "WOOF",
+      "company": "Petco Health and Wellness",
+      "reason": "Plunged ~26% after missing Q3 revenue estimates and cutting its full-year guidance, in stark contrast to sector peer Chewy",
+      "category": "earnings",
+      "sources": [
+        "Motley Fool",
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "reason": "Rose ~1.6-1.9% after-hours after reporting fiscal Q4 revenue of $35.4B with AI chip revenue of $22.3B beating expectations; Q1 revenue guidance set at $38.7B",
+      "category": "earnings",
+      "sources": [
+        "Tickeron",
+        "Investing.com",
+        "Vista Partners"
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "company": "Adobe",
+      "reason": "Fell ~5-7% after-hours despite Q4 EPS beat ($6.38 vs $6.33 est); FY27 revenue guidance of $27.9-28.1B missed analyst estimate of ~$29B; new CEO presenting first outlook",
+      "category": "earnings",
+      "sources": [
+        "Tickeron",
+        "StreetInsider",
+        "Investing.com"
       ]
     },
     {
       "ticker": "SNPS",
       "company": "Synopsys",
-      "reason": "Fiscal Q4 earnings beat: EPS and revenue topped estimates; stock rose more than 8% after hours",
+      "reason": "Led S&P 500 gainers with ~8.7% rally following fiscal Q4 results released December 8 that exceeded expectations",
       "category": "earnings",
       "sources": [
-        "CNBC",
-        "Investing.com"
+        "ChartMill"
       ]
     },
     {
       "ticker": "AVAV",
       "company": "AeroVironment",
-      "reason": "Q2 earnings beat: adjusted EPS of $0.89 vs FactSet estimate of $0.42; stock gained after hours",
+      "reason": "Surged ~34% after reporting fiscal Q2 2027 results with raised full-year guidance, continuing strong defense drone demand",
       "category": "earnings",
       "sources": [
-        "CNBC"
+        "Seeking Alpha",
+        "Motley Fool"
       ]
     },
     {
-      "ticker": "AZO",
-      "company": "AutoZone",
-      "reason": "Fiscal Q1 earnings beat: net sales rose 7.2% to $5.0B; diluted EPS $37.51 vs $31.04 year ago; shares up ~2.3%",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "StockTitan"
-      ]
-    },
-    {
-      "ticker": "TOL",
-      "company": "Toll Brothers",
-      "reason": "Q4 EPS of $4.11 missed consensus of $4.86; shares fell approximately 5% intraday",
-      "category": "earnings",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "ASO",
-      "company": "Academy Sports and Outdoors",
-      "reason": "Earnings miss sent shares down approximately 12% in pre-market trading; analysts had already lowered estimates",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "Webull"
-      ]
-    },
-    {
-      "ticker": "THO",
-      "company": "Thor Industries",
-      "reason": "Earnings miss: shares fell approximately 11% on weaker-than-expected quarterly results",
-      "category": "earnings",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla",
-      "reason": "Securities filings confirmed Tesla-SpaceX merger talks ended; BNP Paribas downgraded to Underperform with $268 target; Seeking Alpha also cut rating",
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "reason": "Fell ~4% as EU regulators announced increased scrutiny of its Azure cloud business, adding to antitrust concerns",
       "category": "news",
       "sources": [
-        "CNBC",
-        "TipRanks",
-        "Seeking Alpha"
+        "StockTitan",
+        "Vista Partners"
       ]
     },
     {
-      "ticker": "SNDK",
-      "company": "SanDisk Corp",
-      "reason": "Fell 11.35% after Bernstein warned on memory pricing; memory supercycle concerns weighed on the broader sector",
-      "category": "downgrade",
+      "ticker": "OKTA",
+      "company": "Okta",
+      "reason": "Among the top S&P 500 decliners, falling ~6% on Wednesday amid broader tech selloff following the Fed hawkish rate signals",
+      "category": "sector",
       "sources": [
-        "Yahoo Finance",
         "ChartMill"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "reason": "Dropped ~9% on Bernstein downgrade citing memory pricing pressure; dragged lower alongside SanDisk and Western Digital",
-      "category": "downgrade",
-      "sources": [
-        "Yahoo Finance",
-        "Bernstein"
-      ]
-    },
-    {
-      "ticker": "MOD",
-      "company": "Modexus Solutions",
-      "reason": "Shares surged 50%+ after Bloomberg reported Samsung is nearing a $15B all-cash acquisition deal; would be largest overseas takeover by a South Korean company",
-      "category": "news",
-      "sources": [
-        "Bloomberg",
-        "CNBC",
-        "StockTitan"
       ]
     },
     {
       "ticker": "UBER",
       "company": "Uber Technologies",
-      "reason": "MoffettNathanson downgraded to Neutral and cut price target from $97 to $82, citing fewer near-term catalysts",
+      "reason": "Downgraded to Sell from Neutral by Arete Research with a $46 target, citing decelerating U.S. growth as insurance tailwinds lap and rising autonomous vehicle competition",
       "category": "downgrade",
       "sources": [
         "TipRanks",
@@ -138,7 +120,7 @@
     {
       "ticker": "LYFT",
       "company": "Lyft",
-      "reason": "MoffettNathanson downgraded to Sell and cut price target from $19 to $13 alongside Uber downgrade",
+      "reason": "Downgraded to Sell from Neutral by Arete Research with a $7 target, flagging heightened exposure to autonomous vehicle disruption",
       "category": "downgrade",
       "sources": [
         "TipRanks",
@@ -146,23 +128,22 @@
       ]
     },
     {
-      "ticker": "ULTA",
-      "company": "Ulta Beauty",
-      "reason": "William Blair upgraded to Outperform following strong Q3 earnings report",
-      "category": "upgrade",
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "reason": "Named among Wednesday's biggest stock movers amid high trading volume; company in focus ahead of upcoming holiday quarter guidance",
+      "category": "news",
       "sources": [
-        "TipRanks",
-        "DailyTradeAlert"
+        "Seeking Alpha"
       ]
     },
     {
-      "ticker": "ZTS",
-      "company": "Zoetis",
-      "reason": "Morgan Stanley downgraded to Equal Weight from Overweight with $87 price target, citing less visible path back to growth",
-      "category": "downgrade",
+      "ticker": "COIN",
+      "company": "Coinbase Global",
+      "reason": "Crypto stocks highlighted as key December 9 market movers; Coinbase in focus alongside Bitcoin price action on the Fed rate decision day",
+      "category": "sector",
       "sources": [
-        "TipRanks",
-        "DailyTradeAlert"
+        "Seeking Alpha",
+        "Vista Partners"
       ]
     }
   ]
