@@ -1,149 +1,151 @@
 {
-  "report_date": "2026-12-09",
-  "market_tone": "Mixed",
+  "report_date": "2026-12-10",
+  "market_tone": "Bearish",
   "key_themes": [
-    "Fed raises rates to 4.00%-4.25%, signals two more hikes in 2027",
-    "AI semiconductor surge \u2014 Micron buyback restriction expires, Broadcom AI chip beat",
-    "Consumer sector split \u2014 Chewy surges on earnings beat, Petco collapses on guidance cut"
+    "Sticky CPI (3.7% YoY, unchanged) and hawkish Fed projecting 2 more 2027 hikes trigger broad selloff; Dow posts worst day since Nov. 5",
+    "Nvidia CEO Jensen Huang testifies in closed-door House Intelligence hearing over alleged AI chip diversion to China",
+    "AI infrastructure funding concerns \u2014 Nscale pauses West Virginia data center \u2014 drag semiconductor and equipment stocks lower"
   ],
   "sp500": {
-    "value": "7,258.07",
-    "change": "+0.01%"
+    "value": "7,046.57",
+    "change": "-2.91%"
   },
   "nasdaq": {
-    "value": "24,063.38",
-    "change": "+0.16%"
+    "value": "23,334.34",
+    "change": "-3.03%"
   },
   "stocks": [
     {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "reason": "Shares surged ~11% as a two-year CHIPS Act restriction on stock repurchases expired, triggering renewed buyback expectations and a broader semiconductor sector rally of 3%+",
-      "category": "news",
-      "sources": [
-        "Swingfolio",
-        "Motley Fool",
-        "ChartMill"
-      ]
-    },
-    {
-      "ticker": "CHWY",
-      "company": "Chewy",
-      "reason": "Jumped ~28-32% after Q3 earnings beat, raised full-year sales outlook, and announced a $1.25 billion share repurchase authorization",
-      "category": "earnings",
-      "sources": [
-        "Motley Fool",
-        "Vista Partners",
-        "StockTitan"
-      ]
-    },
-    {
-      "ticker": "WOOF",
-      "company": "Petco Health and Wellness",
-      "reason": "Plunged ~26% after missing Q3 revenue estimates and cutting its full-year guidance, in stark contrast to sector peer Chewy",
-      "category": "earnings",
-      "sources": [
-        "Motley Fool",
-        "Seeking Alpha"
-      ]
-    },
-    {
       "ticker": "AVGO",
-      "company": "Broadcom",
-      "reason": "Rose ~1.6-1.9% after-hours after reporting fiscal Q4 revenue of $35.4B with AI chip revenue of $22.3B beating expectations; Q1 revenue guidance set at $38.7B",
+      "company": "Broadcom Inc.",
+      "reason": "Q4 FY2026 earnings beat: revenue $35.4B (+97% YoY), AI chip revenue $22.3B (+245% YoY); Q1 FY2027 guidance of ~$38.7B above consensus; stock gapped up at open",
       "category": "earnings",
       "sources": [
-        "Tickeron",
-        "Investing.com",
-        "Vista Partners"
+        "Motley Fool",
+        "StockTitan",
+        "MarketBeat"
       ]
     },
     {
       "ticker": "ADBE",
-      "company": "Adobe",
-      "reason": "Fell ~5-7% after-hours despite Q4 EPS beat ($6.38 vs $6.33 est); FY27 revenue guidance of $27.9-28.1B missed analyst estimate of ~$29B; new CEO presenting first outlook",
+      "company": "Adobe Inc.",
+      "reason": "FY2027 revenue guidance fell below consensus; Bernstein downgraded to Market Perform from Outperform (PT cut from $373 to $215); stock fell ~6%",
       "category": "earnings",
       "sources": [
-        "Tickeron",
-        "StreetInsider",
+        "Seeking Alpha",
+        "Benzinga"
+      ]
+    },
+    {
+      "ticker": "BIRK",
+      "company": "Birkenstock Holding plc",
+      "reason": "Q4 FY2026 beat estimates but FY2027 guidance severely missed (EPS e2.15-2.30 vs est. e2.45; revenue growth guided 5-6% vs prior 15%); US holiday demand weak; stock fell ~14% to 52-week low",
+      "category": "earnings",
+      "sources": [
+        "Investing.com",
+        "Benzinga",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "CIEN",
+      "company": "Ciena Corporation",
+      "reason": "Q4 FY2026 earnings miss driven by $128M noncash inventory charge on routing/switching and legacy products; also announced $5B share repurchase; stock fell ~8-12%",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "Benzinga",
         "Investing.com"
       ]
     },
     {
-      "ticker": "SNPS",
-      "company": "Synopsys",
-      "reason": "Led S&P 500 gainers with ~8.7% rally following fiscal Q4 results released December 8 that exceeded expectations",
-      "category": "earnings",
-      "sources": [
-        "ChartMill"
-      ]
-    },
-    {
-      "ticker": "AVAV",
-      "company": "AeroVironment",
-      "reason": "Surged ~34% after reporting fiscal Q2 2027 results with raised full-year guidance, continuing strong defense drone demand",
-      "category": "earnings",
-      "sources": [
-        "Seeking Alpha",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "company": "Microsoft",
-      "reason": "Fell ~4% as EU regulators announced increased scrutiny of its Azure cloud business, adding to antitrust concerns",
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "reason": "CEO Jensen Huang testified in closed-door House Intelligence Committee hearing on alleged AI chip diversion to China; ongoing export control scrutiny; stock fell ~5% near 2026 low",
       "category": "news",
       "sources": [
-        "StockTitan",
-        "Vista Partners"
+        "NBC News",
+        "Axios",
+        "CNBC"
       ]
     },
     {
-      "ticker": "OKTA",
-      "company": "Okta",
-      "reason": "Among the top S&P 500 decliners, falling ~6% on Wednesday amid broader tech selloff following the Fed hawkish rate signals",
+      "ticker": "CAT",
+      "company": "Caterpillar Inc.",
+      "reason": "Fell ~6% after Nscale paused construction of a West Virginia data center, raising concerns about billions in Caterpillar equipment order backlog; Barclays flagged the exposure",
+      "category": "news",
+      "sources": [
+        "Investing.com",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "MSTR",
+      "company": "Strategy (MicroStrategy)",
+      "reason": "Fell ~9% as Bitcoin slid more than 3%; led Nasdaq 100 laggards; broad risk-off across crypto-linked equities amid Fed hawkishness",
+      "category": "news",
+      "sources": [
+        "Investing.com",
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "reason": "Fell ~5.9% in AI chip sector-wide selloff amplified by Nvidia China-exposure concerns and broader AI infrastructure funding worries",
       "category": "sector",
       "sources": [
-        "ChartMill"
+        "Investing.com",
+        "CNBC"
       ]
     },
     {
-      "ticker": "UBER",
-      "company": "Uber Technologies",
-      "reason": "Downgraded to Sell from Neutral by Arete Research with a $46 target, citing decelerating U.S. growth as insurance tailwinds lap and rising autonomous vehicle competition",
+      "ticker": "TGT",
+      "company": "Target Corporation",
+      "reason": "Goldman Sachs downgraded to Sell from Neutral with $138 PT (down from $168), citing higher labor and merchandising costs pressuring margins",
       "category": "downgrade",
       "sources": [
-        "TipRanks",
+        "Seeking Alpha",
         "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "LYFT",
-      "company": "Lyft",
-      "reason": "Downgraded to Sell from Neutral by Arete Research with a $7 target, flagging heightened exposure to autonomous vehicle disruption",
-      "category": "downgrade",
-      "sources": [
-        "TipRanks",
-        "DailyTradeAlert"
-      ]
-    },
-    {
-      "ticker": "LULU",
-      "company": "Lululemon Athletica",
-      "reason": "Named among Wednesday's biggest stock movers amid high trading volume; company in focus ahead of upcoming holiday quarter guidance",
+      "ticker": "LAES",
+      "company": "SEALSQ Corp",
+      "reason": "Rose ~29% after announcing supply and licensing agreements with Texas Instruments; among the top percentage gainers on the session",
       "category": "news",
       "sources": [
         "Seeking Alpha"
       ]
     },
     {
-      "ticker": "COIN",
-      "company": "Coinbase Global",
-      "reason": "Crypto stocks highlighted as key December 9 market movers; Coinbase in focus alongside Bitcoin price action on the Fed rate decision day",
-      "category": "sector",
+      "ticker": "FIVE",
+      "company": "Five Below Inc.",
+      "reason": "Loop Capital upgraded to Buy, arguing the market underappreciates the company's FY2027 recovery prospects",
+      "category": "upgrade",
       "sources": [
         "Seeking Alpha",
-        "Vista Partners"
+        "TipRanks"
+      ]
+    },
+    {
+      "ticker": "VRSK",
+      "company": "Verisk Analytics",
+      "reason": "Morgan Stanley upgraded to Overweight with a price target raised to $242 from $225, citing improving data analytics demand outlook",
+      "category": "upgrade",
+      "sources": [
+        "DailyTradeAlert",
+        "Finwire"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale Corporation",
+      "reason": "Reported Q1 FY2027 earnings after the bell; analysts expected EPS of $4.95 (+10% YoY); results closely watched given consumer spending backdrop amid Fed tightening",
+      "category": "earnings",
+      "sources": [
+        "TheStreet",
+        "TipRanks"
       ]
     }
   ]
