@@ -1,151 +1,181 @@
 {
-  "report_date": "2026-12-10",
-  "market_tone": "Bearish",
+  "report_date": "2026-12-11",
+  "market_tone": "Mixed",
   "key_themes": [
-    "Sticky CPI (3.7% YoY, unchanged) and hawkish Fed projecting 2 more 2027 hikes trigger broad selloff; Dow posts worst day since Nov. 5",
-    "Nvidia CEO Jensen Huang testifies in closed-door House Intelligence hearing over alleged AI chip diversion to China",
-    "AI infrastructure funding concerns \u2014 Nscale pauses West Virginia data center \u2014 drag semiconductor and equipment stocks lower"
+    "Broadcom Q4 earnings beat and raised AI chip revenue guidance drove Nasdaq rebound",
+    "Oil price crash (Brent -6%) on Middle East de-escalation sent energy stocks down ~5% while airlines surged 9-11%",
+    "Fed rate hike + AI infrastructure funding worries weighed on broader market all week; S&P 500 fell 3.17% for the week"
   ],
   "sp500": {
-    "value": "7,046.57",
-    "change": "-2.91%"
+    "value": "7,066.17",
+    "change": "+0.28%"
   },
   "nasdaq": {
-    "value": "23,334.34",
-    "change": "-3.03%"
+    "value": "23,587.96",
+    "change": "+1.09%"
   },
   "stocks": [
     {
       "ticker": "AVGO",
       "company": "Broadcom Inc.",
-      "reason": "Q4 FY2026 earnings beat: revenue $35.4B (+97% YoY), AI chip revenue $22.3B (+245% YoY); Q1 FY2027 guidance of ~$38.7B above consensus; stock gapped up at open",
+      "reason": "Q4 earnings beat estimates; raised FY2027 AI chip revenue guidance, shares up ~8-9% \u2014 fourth straight gain",
       "category": "earnings",
       "sources": [
-        "Motley Fool",
-        "StockTitan",
-        "MarketBeat"
-      ]
-    },
-    {
-      "ticker": "ADBE",
-      "company": "Adobe Inc.",
-      "reason": "FY2027 revenue guidance fell below consensus; Bernstein downgraded to Market Perform from Outperform (PT cut from $373 to $215); stock fell ~6%",
-      "category": "earnings",
-      "sources": [
-        "Seeking Alpha",
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "BIRK",
-      "company": "Birkenstock Holding plc",
-      "reason": "Q4 FY2026 beat estimates but FY2027 guidance severely missed (EPS e2.15-2.30 vs est. e2.45; revenue growth guided 5-6% vs prior 15%); US holiday demand weak; stock fell ~14% to 52-week low",
-      "category": "earnings",
-      "sources": [
-        "Investing.com",
+        "CNBC",
+        "GuruFocus",
         "Benzinga",
         "Yahoo Finance"
       ]
     },
     {
-      "ticker": "CIEN",
-      "company": "Ciena Corporation",
-      "reason": "Q4 FY2026 earnings miss driven by $128M noncash inventory charge on routing/switching and legacy products; also announced $5B share repurchase; stock fell ~8-12%",
-      "category": "earnings",
+      "ticker": "UAL",
+      "company": "United Airlines Holdings",
+      "reason": "Oil price crash on Middle East geopolitical de-escalation; UAL led airline sector up ~11%",
+      "category": "sector",
       "sources": [
         "CNBC",
-        "Benzinga",
+        "GuruFocus",
+        "TradingKey"
+      ]
+    },
+    {
+      "ticker": "LUV",
+      "company": "Southwest Airlines",
+      "reason": "Oil price tumble on eased Iran/Israel tensions drove sector-wide airline rally; LUV up ~10%",
+      "category": "sector",
+      "sources": [
+        "GuruFocus",
+        "Finimize",
         "Investing.com"
       ]
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "reason": "CEO Jensen Huang testified in closed-door House Intelligence Committee hearing on alleged AI chip diversion to China; ongoing export control scrutiny; stock fell ~5% near 2026 low",
-      "category": "news",
-      "sources": [
-        "NBC News",
-        "Axios",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "CAT",
-      "company": "Caterpillar Inc.",
-      "reason": "Fell ~6% after Nscale paused construction of a West Virginia data center, raising concerns about billions in Caterpillar equipment order backlog; Barclays flagged the exposure",
-      "category": "news",
-      "sources": [
-        "Investing.com",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "MSTR",
-      "company": "Strategy (MicroStrategy)",
-      "reason": "Fell ~9% as Bitcoin slid more than 3%; led Nasdaq 100 laggards; broad risk-off across crypto-linked equities amid Fed hawkishness",
-      "category": "news",
-      "sources": [
-        "Investing.com",
-        "Seeking Alpha"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices",
-      "reason": "Fell ~5.9% in AI chip sector-wide selloff amplified by Nvidia China-exposure concerns and broader AI infrastructure funding worries",
+      "ticker": "AAL",
+      "company": "American Airlines Group",
+      "reason": "Broad airline sector rally on oil price drop; AAL surged ~10% alongside peers UAL and LUV",
       "category": "sector",
       "sources": [
-        "Investing.com",
-        "CNBC"
+        "GuruFocus",
+        "Seeking Alpha",
+        "TokenPost"
       ]
     },
     {
-      "ticker": "TGT",
-      "company": "Target Corporation",
-      "reason": "Goldman Sachs downgraded to Sell from Neutral with $138 PT (down from $168), citing higher labor and merchandising costs pressuring margins",
-      "category": "downgrade",
+      "ticker": "SHOP",
+      "company": "Shopify Inc.",
+      "reason": "Morningstar upgraded to wide economic moat; shares jumped ~9.3% as Nasdaq rebounded, leading Nasdaq-100",
+      "category": "upgrade",
       "sources": [
-        "Seeking Alpha",
+        "Unusual Whales",
+        "Motley Fool",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "reason": "Chip sector rebound after prior-week selloff; MU up ~6.6% as AI semiconductor names recovered",
+      "category": "sector",
+      "sources": [
+        "Swingfolio",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare Inc.",
+      "reason": "Jefferies upgraded to Buy from Hold with $500 price target (from $315) on December 11",
+      "category": "upgrade",
+      "sources": [
+        "TipRanks",
+        "MarketScreener",
         "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "LAES",
-      "company": "SEALSQ Corp",
-      "reason": "Rose ~29% after announcing supply and licensing agreements with Texas Instruments; among the top percentage gainers on the session",
-      "category": "news",
-      "sources": [
-        "Seeking Alpha"
-      ]
-    },
-    {
-      "ticker": "FIVE",
-      "company": "Five Below Inc.",
-      "reason": "Loop Capital upgraded to Buy, arguing the market underappreciates the company's FY2027 recovery prospects",
+      "ticker": "APP",
+      "company": "AppLovin Corporation",
+      "reason": "JPMorgan upgraded to Overweight from Neutral with raised price target; up ~4-5%",
       "category": "upgrade",
       "sources": [
         "Seeking Alpha",
-        "TipRanks"
+        "DailyTradeAlert",
+        "Unusual Whales"
       ]
     },
     {
-      "ticker": "VRSK",
-      "company": "Verisk Analytics",
-      "reason": "Morgan Stanley upgraded to Overweight with a price target raised to $242 from $225, citing improving data analytics demand outlook",
+      "ticker": "RBLX",
+      "company": "Roblox Corporation",
+      "reason": "JPMorgan upgraded to Overweight from Neutral, raised target from $46 to $80",
       "category": "upgrade",
       "sources": [
+        "TipRanks",
+        "MarketScreener",
+        "DailyTradeAlert"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "company": "Airbnb Inc.",
+      "reason": "Double upgrade on December 11: both JPMorgan and Piper Sandler raised to Overweight/Neutral",
+      "category": "upgrade",
+      "sources": [
+        "MarketScreener",
         "DailyTradeAlert",
         "Finwire"
       ]
     },
     {
-      "ticker": "COST",
-      "company": "Costco Wholesale Corporation",
-      "reason": "Reported Q1 FY2027 earnings after the bell; analysts expected EPS of $4.95 (+10% YoY); results closely watched given consumer spending backdrop amid Fed tightening",
-      "category": "earnings",
+      "ticker": "NFLX",
+      "company": "Netflix Inc.",
+      "reason": "Piper Sandler downgraded to Neutral from Overweight with $70 target (from $78) citing intensifying TV competition",
+      "category": "downgrade",
       "sources": [
-        "TheStreet",
-        "TipRanks"
+        "TipRanks",
+        "Seeking Alpha",
+        "DailyTradeAlert"
+      ]
+    },
+    {
+      "ticker": "HAL",
+      "company": "Halliburton Company",
+      "reason": "Energy sector rout on oil price crash; HAL dropped ~8% as Brent crude fell to 4-month low",
+      "category": "sector",
+      "sources": [
+        "Unusual Whales",
+        "LongBridge",
+        "Korea Times"
+      ]
+    },
+    {
+      "ticker": "APA",
+      "company": "APA Corporation",
+      "reason": "Oil price collapse drove APA down ~8.3%, among worst energy performers on December 11",
+      "category": "sector",
+      "sources": [
+        "Unusual Whales",
+        "OninVest"
+      ]
+    },
+    {
+      "ticker": "PFG",
+      "company": "Principal Financial Group",
+      "reason": "Third consecutive day of declines, down ~5%; cited at CNBC as notable underperformer amid broader financial sector pressure",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "Weiss Ratings",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "DUOL",
+      "company": "Duolingo Inc.",
+      "reason": "JPMorgan upgraded to Overweight from Neutral on December 11 as part of a broad consumer-tech upgrade wave",
+      "category": "upgrade",
+      "sources": [
+        "MarketScreener",
+        "DailyTradeAlert"
       ]
     }
   ]
