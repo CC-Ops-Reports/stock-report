@@ -1,181 +1,167 @@
 {
-  "report_date": "2026-12-11",
-  "market_tone": "Mixed",
+  "report_date": "2026-12-14",
+  "market_tone": "Bearish",
   "key_themes": [
-    "Broadcom Q4 earnings beat and raised AI chip revenue guidance drove Nasdaq rebound",
-    "Oil price crash (Brent -6%) on Middle East de-escalation sent energy stocks down ~5% while airlines surged 9-11%",
-    "Fed rate hike + AI infrastructure funding worries weighed on broader market all week; S&P 500 fell 3.17% for the week"
+    "Oracle Q2 earnings beat with 80% cloud revenue growth reignites AI trade after hours",
+    "Tech and financials drag S&P 500 down 1.15%; JPMorgan falls ~3%, Datadog bucks trend",
+    "Auto sector under pressure: Boeing 777X engine failure, Stellantis plant idlings, Lucid recall"
   ],
   "sp500": {
-    "value": "7,066.17",
-    "change": "+0.28%"
+    "value": "6,984.58",
+    "change": "-1.15%"
   },
   "nasdaq": {
-    "value": "23,587.96",
-    "change": "+1.09%"
+    "value": "25,860.00",
+    "change": "-1.5%"
   },
   "stocks": [
     {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "reason": "Q4 earnings beat estimates; raised FY2027 AI chip revenue guidance, shares up ~8-9% \u2014 fourth straight gain",
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
+      "reason": "Q2 FY2027 earnings beat: EPS $2.04 vs $1.89 expected, revenue $22.1B vs $21.3B est; cloud revenue +80% to $14.3B; stock +5% after hours",
       "category": "earnings",
       "sources": [
         "CNBC",
-        "GuruFocus",
         "Benzinga",
-        "Yahoo Finance"
+        "Investing.com",
+        "FinanceFeeds"
       ]
     },
     {
-      "ticker": "UAL",
-      "company": "United Airlines Holdings",
-      "reason": "Oil price crash on Middle East geopolitical de-escalation; UAL led airline sector up ~11%",
-      "category": "sector",
+      "ticker": "BA",
+      "company": "Boeing",
+      "reason": "Stock fell ~5.44% after report that engine design fix for 777X wide-body aircraft failed validation testing, adding further delay to program",
+      "category": "news",
       "sources": [
         "CNBC",
-        "GuruFocus",
-        "TradingKey"
+        "Motley Fool"
       ]
     },
     {
-      "ticker": "LUV",
-      "company": "Southwest Airlines",
-      "reason": "Oil price tumble on eased Iran/Israel tensions drove sector-wide airline rally; LUV up ~10%",
+      "ticker": "DDOG",
+      "company": "Datadog",
+      "reason": "S&P 500 top gainer of the session, rising ~6-7%; no specific catalyst cited but moved strongly against broad market weakness",
       "category": "sector",
       "sources": [
-        "GuruFocus",
-        "Finimize",
-        "Investing.com"
+        "ChartMill",
+        "Motley Fool"
       ]
     },
     {
-      "ticker": "AAL",
-      "company": "American Airlines Group",
-      "reason": "Broad airline sector rally on oil price drop; AAL surged ~10% alongside peers UAL and LUV",
-      "category": "sector",
+      "ticker": "BMY",
+      "company": "Bristol-Myers Squibb",
+      "reason": "S&P 500 biggest loser of the session, falling ~10%; heaviest-volume decliner in the index on the day",
+      "category": "news",
       "sources": [
-        "GuruFocus",
-        "Seeking Alpha",
-        "TokenPost"
+        "ChartMill",
+        "Business Upturn"
       ]
     },
     {
-      "ticker": "SHOP",
-      "company": "Shopify Inc.",
-      "reason": "Morningstar upgraded to wide economic moat; shares jumped ~9.3% as Nasdaq rebounded, leading Nasdaq-100",
-      "category": "upgrade",
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "reason": "Up ~3.84% after reports of expanded Full Self-Driving capabilities rollout in China, one of few major tech names in the green",
+      "category": "news",
       "sources": [
-        "Unusual Whales",
         "Motley Fool",
-        "Yahoo Finance"
+        "CNBC"
       ]
     },
     {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "reason": "Chip sector rebound after prior-week selloff; MU up ~6.6% as AI semiconductor names recovered",
-      "category": "sector",
+      "ticker": "RH",
+      "company": "RH (Restoration Hardware)",
+      "reason": "Fell after Guggenheim downgraded to Neutral from Buy, citing disappointing quarterly earnings report",
+      "category": "downgrade",
       "sources": [
-        "Swingfolio",
-        "Yahoo Finance"
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "STLA",
+      "company": "Stellantis",
+      "reason": "Fell ~7% after the automaker announced it will idle nine North American plants, raising concerns about restructuring depth",
+      "category": "news",
+      "sources": [
+        "CNBC"
       ]
     },
     {
       "ticker": "NET",
-      "company": "Cloudflare Inc.",
-      "reason": "Jefferies upgraded to Buy from Hold with $500 price target (from $315) on December 11",
+      "company": "Cloudflare",
+      "reason": "Jumped ~6-9% in after-hours trading following Q4 earnings beat reported after the bell; among the key after-hours movers alongside ORCL",
+      "category": "earnings",
+      "sources": [
+        "Investing.com",
+        "UnusualWhales"
+      ]
+    },
+    {
+      "ticker": "PLAY",
+      "company": "Dave & Buster's Entertainment",
+      "reason": "Surged ~16% after hours despite Q3 EPS of ($1.46) slightly missing ($1.41) estimate; revenue $449.4M; market reacted favorably to overall report",
+      "category": "earnings",
+      "sources": [
+        "Investing.com",
+        "EarningsWhispers"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "reason": "BofA Securities upgraded to Buy from Neutral, citing AI infrastructure growth tailwinds and data center opportunity",
       "category": "upgrade",
       "sources": [
-        "TipRanks",
-        "MarketScreener",
+        "Everhint",
         "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "APP",
-      "company": "AppLovin Corporation",
-      "reason": "JPMorgan upgraded to Overweight from Neutral with raised price target; up ~4-5%",
+      "ticker": "COHR",
+      "company": "Coherent Corp",
+      "reason": "BofA Securities upgraded to Buy from Neutral with price target of $325, citing AI-driven optical networking demand",
       "category": "upgrade",
       "sources": [
-        "Seeking Alpha",
-        "DailyTradeAlert",
-        "Unusual Whales"
-      ]
-    },
-    {
-      "ticker": "RBLX",
-      "company": "Roblox Corporation",
-      "reason": "JPMorgan upgraded to Overweight from Neutral, raised target from $46 to $80",
-      "category": "upgrade",
-      "sources": [
-        "TipRanks",
-        "MarketScreener",
+        "Everhint",
         "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "ABNB",
-      "company": "Airbnb Inc.",
-      "reason": "Double upgrade on December 11: both JPMorgan and Piper Sandler raised to Overweight/Neutral",
-      "category": "upgrade",
-      "sources": [
-        "MarketScreener",
-        "DailyTradeAlert",
-        "Finwire"
-      ]
-    },
-    {
-      "ticker": "NFLX",
-      "company": "Netflix Inc.",
-      "reason": "Piper Sandler downgraded to Neutral from Overweight with $70 target (from $78) citing intensifying TV competition",
+      "ticker": "APO",
+      "company": "Apollo Global Management",
+      "reason": "TD Cowen downgraded to Hold from Buy and cut price target, raising concerns about near-term private credit outlook",
       "category": "downgrade",
       "sources": [
-        "TipRanks",
-        "Seeking Alpha",
+        "Everhint",
         "DailyTradeAlert"
       ]
     },
     {
-      "ticker": "HAL",
-      "company": "Halliburton Company",
-      "reason": "Energy sector rout on oil price crash; HAL dropped ~8% as Brent crude fell to 4-month low",
-      "category": "sector",
-      "sources": [
-        "Unusual Whales",
-        "LongBridge",
-        "Korea Times"
-      ]
-    },
-    {
-      "ticker": "APA",
-      "company": "APA Corporation",
-      "reason": "Oil price collapse drove APA down ~8.3%, among worst energy performers on December 11",
-      "category": "sector",
-      "sources": [
-        "Unusual Whales",
-        "OninVest"
-      ]
-    },
-    {
-      "ticker": "PFG",
-      "company": "Principal Financial Group",
-      "reason": "Third consecutive day of declines, down ~5%; cited at CNBC as notable underperformer amid broader financial sector pressure",
+      "ticker": "LCID",
+      "company": "Lucid Group",
+      "reason": "Fell ~7.38% after announcing a recall of nearly 28,000 vehicles due to airbag defects, adding to investor concerns about EV maker",
       "category": "news",
       "sources": [
-        "CNBC",
-        "Weiss Ratings",
-        "Yahoo Finance"
+        "Motley Fool",
+        "CNBC"
       ]
     },
     {
-      "ticker": "DUOL",
-      "company": "Duolingo Inc.",
-      "reason": "JPMorgan upgraded to Overweight from Neutral on December 11 as part of a broad consumer-tech upgrade wave",
-      "category": "upgrade",
+      "ticker": "INCY",
+      "company": "Incyte Corporation",
+      "reason": "Up ~6.59%, second-biggest S&P 500 gainer of the session; moved higher alongside Datadog in a down market",
+      "category": "news",
       "sources": [
-        "MarketScreener",
-        "DailyTradeAlert"
+        "ChartMill"
+      ]
+    },
+    {
+      "ticker": "COST",
+      "company": "Costco Wholesale",
+      "reason": "Jefferies downgraded to Hold from Buy with $1,100 price target, citing stretched valuation after the stock's extended run",
+      "category": "downgrade",
+      "sources": [
+        "DailyTradeAlert",
+        "TipRanks"
       ]
     }
   ]
