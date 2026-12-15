@@ -1,167 +1,145 @@
 {
-  "report_date": "2026-12-14",
-  "market_tone": "Bearish",
+  "report_date": "2026-12-15",
+  "market_tone": "Mixed",
   "key_themes": [
-    "Oracle Q2 earnings beat with 80% cloud revenue growth reignites AI trade after hours",
-    "Tech and financials drag S&P 500 down 1.15%; JPMorgan falls ~3%, Datadog bucks trend",
-    "Auto sector under pressure: Boeing 777X engine failure, Stellantis plant idlings, Lucid recall"
+    "AI infrastructure buildout accelerates \u2014 Cloudflare lands record $8.6B AI deal",
+    "Hot core PPI (0.4% vs 0.2% expected) weighs on broad market sentiment post-Fed",
+    "Nvidia extends slide to fresh 52-week lows amid China chip halt and regulatory probes"
   ],
   "sp500": {
-    "value": "6,984.58",
-    "change": "-1.15%"
+    "value": "6,978",
+    "change": "-0.1%"
   },
   "nasdaq": {
-    "value": "25,860.00",
-    "change": "-1.5%"
+    "value": "19,820",
+    "change": "+0.4%"
   },
   "stocks": [
     {
       "ticker": "ORCL",
       "company": "Oracle Corporation",
-      "reason": "Q2 FY2027 earnings beat: EPS $2.04 vs $1.89 expected, revenue $22.1B vs $21.3B est; cloud revenue +80% to $14.3B; stock +5% after hours",
+      "reason": "Surged ~9.9% after Q2 earnings beat: revenue $22.09B vs $21.32B expected, cloud revenue up 80% YoY to $14.3B",
       "category": "earnings",
       "sources": [
         "CNBC",
-        "Benzinga",
-        "Investing.com",
-        "FinanceFeeds"
-      ]
-    },
-    {
-      "ticker": "BA",
-      "company": "Boeing",
-      "reason": "Stock fell ~5.44% after report that engine design fix for 777X wide-body aircraft failed validation testing, adding further delay to program",
-      "category": "news",
-      "sources": [
-        "CNBC",
+        "Yahoo Finance",
         "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "company": "Datadog",
-      "reason": "S&P 500 top gainer of the session, rising ~6-7%; no specific catalyst cited but moved strongly against broad market weakness",
-      "category": "sector",
-      "sources": [
-        "ChartMill",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "BMY",
-      "company": "Bristol-Myers Squibb",
-      "reason": "S&P 500 biggest loser of the session, falling ~10%; heaviest-volume decliner in the index on the day",
-      "category": "news",
-      "sources": [
-        "ChartMill",
-        "Business Upturn"
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla",
-      "reason": "Up ~3.84% after reports of expanded Full Self-Driving capabilities rollout in China, one of few major tech names in the green",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "RH",
-      "company": "RH (Restoration Hardware)",
-      "reason": "Fell after Guggenheim downgraded to Neutral from Buy, citing disappointing quarterly earnings report",
-      "category": "downgrade",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "STLA",
-      "company": "Stellantis",
-      "reason": "Fell ~7% after the automaker announced it will idle nine North American plants, raising concerns about restructuring depth",
-      "category": "news",
-      "sources": [
-        "CNBC"
       ]
     },
     {
       "ticker": "NET",
-      "company": "Cloudflare",
-      "reason": "Jumped ~6-9% in after-hours trading following Q4 earnings beat reported after the bell; among the key after-hours movers alongside ORCL",
-      "category": "earnings",
+      "company": "Cloudflare, Inc.",
+      "reason": "Up ~7.6% on record $8.6B, 7-year AI infrastructure contract with unnamed U.S. AI company; raised Q4 and full-year guidance; analysts lifted price targets",
+      "category": "news",
       "sources": [
-        "Investing.com",
-        "UnusualWhales"
+        "CNBC",
+        "Yahoo Finance",
+        "GuruFocus",
+        "Schaeffer's Investment Research"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA Corporation",
+      "reason": "Hit fresh 52-week low of $119.76 (down ~2%) as reports emerged it halted AI chip shipments to China; also facing SEC/DOJ probes and BofA/Evercore target cuts",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "GuruFocus",
+        "Yahoo Finance",
+        "Benzinga",
+        "FinanceFeeds"
       ]
     },
     {
       "ticker": "PLAY",
       "company": "Dave & Buster's Entertainment",
-      "reason": "Surged ~16% after hours despite Q3 EPS of ($1.46) slightly missing ($1.41) estimate; revenue $449.4M; market reacted favorably to overall report",
-      "category": "earnings",
-      "sources": [
-        "Investing.com",
-        "EarningsWhispers"
-      ]
-    },
-    {
-      "ticker": "MRVL",
-      "company": "Marvell Technology",
-      "reason": "BofA Securities upgraded to Buy from Neutral, citing AI infrastructure growth tailwinds and data center opportunity",
-      "category": "upgrade",
-      "sources": [
-        "Everhint",
-        "DailyTradeAlert"
-      ]
-    },
-    {
-      "ticker": "COHR",
-      "company": "Coherent Corp",
-      "reason": "BofA Securities upgraded to Buy from Neutral with price target of $325, citing AI-driven optical networking demand",
-      "category": "upgrade",
-      "sources": [
-        "Everhint",
-        "DailyTradeAlert"
-      ]
-    },
-    {
-      "ticker": "APO",
-      "company": "Apollo Global Management",
-      "reason": "TD Cowen downgraded to Hold from Buy and cut price target, raising concerns about near-term private credit outlook",
-      "category": "downgrade",
-      "sources": [
-        "Everhint",
-        "DailyTradeAlert"
-      ]
-    },
-    {
-      "ticker": "LCID",
-      "company": "Lucid Group",
-      "reason": "Fell ~7.38% after announcing a recall of nearly 28,000 vehicles due to airbag defects, adding to investor concerns about EV maker",
+      "reason": "Top percentage gainer on Tuesday, up ~13%, per SeekingAlpha and Investing.com biggest-movers roundup for Dec 15",
       "category": "news",
       "sources": [
-        "Motley Fool",
+        "SeekingAlpha",
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "company": "Comcast Corporation",
+      "reason": "JPMorgan upgraded to Overweight from Neutral, raised target to $34 from $29, citing planned NBCU separation in mid-2027 that could unlock ~31% upside",
+      "category": "upgrade",
+      "sources": [
+        "CNBC",
+        "Investing.com",
+        "SeekingAlpha",
+        "TipRanks"
+      ]
+    },
+    {
+      "ticker": "KOD",
+      "company": "Kodiak Sciences Inc.",
+      "reason": "Shares jumped after eye drug Zenkuda met primary and secondary endpoints in Phase 3 DAYBREAK trial, matching Eylea; company planning FDA submission Q4 2026",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "BioPharma Dive",
+        "FierceBiotech"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave, Inc.",
+      "reason": "New Street Research initiated at Buy with $75 price target, flagging AI infrastructure tailwinds and competitive positioning among neocloud providers",
+      "category": "upgrade",
+      "sources": [
         "CNBC"
       ]
     },
     {
-      "ticker": "INCY",
-      "company": "Incyte Corporation",
-      "reason": "Up ~6.59%, second-biggest S&P 500 gainer of the session; moved higher alongside Datadog in a down market",
-      "category": "news",
+      "ticker": "NBIS",
+      "company": "Nebius Group N.V.",
+      "reason": "New Street Research initiated at Buy with $115 price target alongside CoreWeave initiation, as AI infrastructure stocks drew fresh analyst coverage",
+      "category": "upgrade",
       "sources": [
-        "ChartMill"
+        "CNBC"
       ]
     },
     {
-      "ticker": "COST",
-      "company": "Costco Wholesale",
-      "reason": "Jefferies downgraded to Hold from Buy with $1,100 price target, citing stretched valuation after the stock's extended run",
+      "ticker": "IREN",
+      "company": "Iris Energy Limited",
+      "reason": "New Street Research initiated at Buy with $18 price target as part of broader AI infrastructure coverage expansion",
+      "category": "upgrade",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "reason": "BNP Paribas downgraded to Underperform with $268 target after Tesla and SpaceX ended merger talks on Dec 7 over valuation disagreement; merger premium has unwound",
       "category": "downgrade",
       "sources": [
-        "DailyTradeAlert",
-        "TipRanks"
+        "CNBC",
+        "Fox Business",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "MDT",
+      "company": "Medtronic plc",
+      "reason": "Raymond James upgraded to Outperform ($105 target) Monday; Morgan Stanley initiated at Overweight ($110 target) Monday, both citing durable recovery in procedure volumes",
+      "category": "upgrade",
+      "sources": [
+        "Yahoo Finance",
+        "247WallSt"
+      ]
+    },
+    {
+      "ticker": "ANT",
+      "company": "Anthropic",
+      "reason": "Unusual call options activity Tuesday with volume-to-open-interest ratio of 285.7 and $24.67M in call premiums; followed Jefferies initiation Monday",
+      "category": "news",
+      "sources": [
+        "Moomoo",
+        "Investing.com"
       ]
     }
   ]
