@@ -1,135 +1,135 @@
 {
-  "report_date": "2026-12-11",
+  "report_date": "2026-12-14",
   "batch": 1,
-  "market_tone": "Mixed",
+  "market_tone": "Bearish",
   "key_themes": [
-    "Broadcom Q4 earnings beat and raised AI chip revenue guidance drove Nasdaq rebound",
-    "Oil price crash (Brent -6%) on Middle East de-escalation sent energy stocks down ~5% while airlines surged 9-11%",
-    "Fed rate hike + AI infrastructure funding worries weighed on broader market all week; S&P 500 fell 3.17% for the week"
+    "Oracle Q2 earnings beat with 80% cloud revenue growth reignites AI trade after hours",
+    "Tech and financials drag S&P 500 down 1.15%; JPMorgan falls ~3%, Datadog bucks trend",
+    "Auto sector under pressure: Boeing 777X engine failure, Stellantis plant idlings, Lucid recall"
   ],
   "sp500": {
-    "value": "7,066.17",
-    "change": "+0.28%"
+    "value": "6,984.58",
+    "change": "-1.15%"
   },
   "nasdaq": {
-    "value": "23,587.96",
-    "change": "+1.09%"
+    "value": "25,860.00",
+    "change": "-1.5%"
   },
   "stocks": [
     {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
-      "discussion_driver": "Broadcom reported Q4 earnings well above estimates and raised FY2027 AI chip revenue guidance, sending shares up over 9% for a fourth consecutive gain. JPMorgan subsequently raised its price target to $600, citing accelerating demand from hyperscaler customers for Broadcom's custom AI ASICs and networking silicon.",
+      "ticker": "ORCL",
+      "company": "Oracle Corporation",
+      "discussion_driver": "Oracle reported Q2 FY2027 earnings after the December 14 close, beating estimates with EPS of $2.04 (vs. $1.89 expected) and revenue of $22.1B (vs. $21.3B est.). Cloud revenue surged 80% year-over-year to $14.3B, reigniting AI-trade enthusiasm. The stock gained ~5% after hours, potentially beginning a recovery from its deeply depressed levels after falling 61% from its 52-week high heading into the print.",
       "bull_case": [
-        "AI chip revenue guidance raised for FY2027, signaling accelerating hyperscaler demand for Broadcom's custom ASICs and networking silicon",
-        "Diversified portfolio across semiconductors, software, and infrastructure with JPMorgan $600 target implying significant upside"
+        "Oracle's Q2 FY2027 cloud revenue surged 80% YoY to $14.3B, demonstrating competitive standing in AI infrastructure alongside hyperscalers, with earnings momentum likely to drive analyst target revisions higher.",
+        "Stock trades at a compelling discount — 61% below its 52-week high with a trailing P/E of ~17x — while the analyst consensus of $222.45 implies over 125% upside from current levels."
       ],
       "bear_case": [
-        "Stock trades at a premium forward P/E even after recent pullback from $495 high; valuation vulnerable to any slowdown in AI capex",
-        "Shares remain ~29% below their June 2026 52-week high of $495, reflecting persistent concerns about AI infrastructure spending sustainability"
+        "Persistent competitive pressure from AWS, Azure, and Google Cloud contributed to a 61% decline from the 52-week high, raising questions about long-term market share trajectory and pricing power.",
+        "Despite the Q2 beat, Oracle's cloud business remains significantly smaller than the top-3 hyperscalers, leaving execution risk elevated and sustainability of the 80% growth rate uncertain."
       ],
       "recommendation": "Buy",
-      "current_price": "$350.80",
-      "price_target": "$518.65 (+47.9%)",
-      "pe_ratio": "34.66",
-      "rsi": "57.41",
-      "vs_52wk_high": "-29.1% below high ($495.00)",
-      "analyst_rating": "Moderate Buy",
-      "sector": "Technology - Semiconductors",
-      "sources": ["CNBC", "GuruFocus", "Benzinga", "Yahoo Finance", "MarketBeat", "StockScan"],
-      "price_history_5d": [310.22, 312.04, 316.37, 322.66, 350.80]
+      "current_price": "$98.60",
+      "price_target": "$222.45 (+125.6%)",
+      "pe_ratio": "16.80",
+      "rsi": "40",
+      "vs_52wk_high": "-60.6% below high ($250.25)",
+      "analyst_rating": "Strong Buy",
+      "sector": "Technology - Software",
+      "sources": ["StockAnalysis", "MarketChameleon", "Investing.com", "MarketBeat", "247WallSt", "CNBC"],
+      "price_history_5d": [97.18, 99.35, 96.76, 97.18, 98.60]
     },
     {
-      "ticker": "UAL",
-      "company": "United Airlines Holdings",
-      "discussion_driver": "An oil price crash of over 6% driven by Middle East de-escalation sent Brent crude to a 4-month low, sparking a broad airline sector rally. UAL led the group with an ~11% gain as lower jet fuel costs directly improve margins for the carrier, which has been benefiting from strong travel demand and improved operational performance.",
+      "ticker": "BA",
+      "company": "Boeing",
+      "discussion_driver": "Boeing fell ~3.8–5.4% on December 14 after reports emerged that the engine design fix for the 777X wide-body aircraft failed validation testing, adding further costly delays to Boeing's flagship new wide-body program. The 777X is critical to Boeing's long-term competitiveness against Airbus, and the latest setback intensifies investor concern about the company's ability to execute on its recovery roadmap.",
       "bull_case": [
-        "Oil price decline sharply reduces fuel costs — the largest airline expense — directly boosting near-term earnings and margin forecasts",
-        "Consensus target of $156.69 implies ~38% upside; Jefferies and UBS both hold Buy ratings citing operational strength and demand resilience"
+        "Analyst consensus target of $229.50 implies approximately 49% upside; long-term commercial aerospace demand remains robust with airlines globally committed to fleet expansion.",
+        "Once 777X program clarity emerges and manufacturing execution stabilizes, Boeing's dominant backlog and duopolistic market position with Airbus should drive a meaningful re-rating."
       ],
       "bear_case": [
-        "Oil price moves are volatile and can reverse quickly if geopolitical tensions re-escalate or OPEC adjusts supply",
-        "High pandemic-era debt load limits financial flexibility and amplifies downside risk during demand softness or macro shocks"
-      ],
-      "recommendation": "Buy",
-      "current_price": "$113.19",
-      "price_target": "$156.69 (+38.4%)",
-      "pe_ratio": "9.74",
-      "rsi": "N/A",
-      "vs_52wk_high": "-18.4% below high ($138.77)",
-      "analyst_rating": "Moderate Buy",
-      "sector": "Airlines - Transportation",
-      "sources": ["CNBC", "GuruFocus", "TradingKey", "Unusual Whales", "Seeking Alpha", "MarketBeat"],
-      "price_history_5d": [102.00, 101.06, 106.30, 102.15, 113.19]
-    },
-    {
-      "ticker": "LUV",
-      "company": "Southwest Airlines",
-      "discussion_driver": "Southwest shares jumped ~9-10% on the same oil price collapse that lifted peers, as lower jet fuel prices are particularly impactful for Southwest's fuel-intensive domestic point-to-point model. The carrier is also navigating ongoing operational restructuring, and TD Cowen maintained its Buy rating with a $53 target.",
-      "bull_case": [
-        "Oil price decline materially reduces fuel costs for Southwest's high-frequency domestic operations, with potential for significant margin improvement",
-        "TD Cowen Buy rating with $53 target and ongoing restructuring efforts could unlock additional shareholder value over the next 12 months"
-      ],
-      "bear_case": [
-        "Mixed analyst consensus (Hold) with average target ~$49 implies limited upside above current levels even after the oil-driven rally",
-        "Labor cost pressures and execution risk from ongoing restructuring create headwinds alongside a ~19% discount to 52-week high"
+        "The 777X engine design validation failure compounds Boeing's existing manufacturing and certification challenges, adding further cost overruns and schedule uncertainty to the program.",
+        "Stock is trading near its 52-week low with a persistent string of safety, quality, and program execution failures that have eroded investor confidence and may weigh on sentiment into 2027."
       ],
       "recommendation": "Hold",
-      "current_price": "$44.75",
-      "price_target": "$49.16 (+9.9%)",
-      "pe_ratio": "21.01",
+      "current_price": "$153.77",
+      "price_target": "$229.50 (+49.2%)",
+      "pe_ratio": "17.00",
       "rsi": "N/A",
-      "vs_52wk_high": "-18.8% below high ($55.11)",
-      "analyst_rating": "Hold",
-      "sector": "Airlines - Transportation",
-      "sources": ["GuruFocus", "Finimize", "Investing.com", "StockAnalysis", "Defense World"],
-      "price_history_5d": [45.46, 44.11, 42.84, 40.94, 44.75]
-    },
-    {
-      "ticker": "AAL",
-      "company": "American Airlines Group",
-      "discussion_driver": "American Airlines surged ~10% alongside peers on the sharp drop in oil prices driven by Middle East de-escalation. Falling jet fuel costs are especially critical for AAL, which carries a heavier debt burden from pandemic-era borrowing and operates with thin margins, making it one of the most leveraged beneficiaries of lower oil.",
-      "bull_case": [
-        "Oil price collapse provides critical near-term relief on fuel costs, AAL's largest operating expense, potentially improving quarterly profitability",
-        "Analyst consensus target of $17.06 implies ~32% upside; TD Cowen recently raised target to $17 with a Buy rating"
-      ],
-      "bear_case": [
-        "Heavily indebted balance sheet from pandemic recovery borrowing severely limits financial flexibility and magnifies downside risk",
-        "Negative trailing P/E signals the company remains unprofitable; high sensitivity to macro conditions and fuel costs makes this a speculative holding"
-      ],
-      "recommendation": "Hold",
-      "current_price": "$12.92",
-      "price_target": "$17.06 (+32.0%)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "-31.2% below high ($18.79)",
-      "analyst_rating": "Hold",
-      "sector": "Airlines - Transportation",
-      "sources": ["GuruFocus", "Seeking Alpha", "TokenPost", "MarketBeat", "Motley Fool"],
-      "price_history_5d": [11.72, 11.54, 12.10, 11.98, 12.92]
-    },
-    {
-      "ticker": "SHOP",
-      "company": "Shopify Inc.",
-      "discussion_driver": "Morningstar upgraded Shopify's economic moat rating to Wide — a rare designation awarded to companies with durable, long-term competitive advantages — citing the strength of Shopify's merchant ecosystem, payment infrastructure, and platform integrations. The upgrade sent shares up ~9-10% and reinforced the bull thesis for the leading e-commerce platform amid strong holiday season momentum.",
-      "bull_case": [
-        "Morningstar Wide moat upgrade validates durable competitive advantages from Shopify's integrated platform, merchant network effects, and Shopify Payments ecosystem",
-        "Strong holiday season merchant volume growth and international expansion driving revenue acceleration; JPMorgan reiterated Overweight with $200 target"
-      ],
-      "bear_case": [
-        "Very high P/E ratio (~85-90x trailing earnings) leaves limited margin of error; any execution miss or growth deceleration could trigger sharp valuation reset",
-        "Intensifying competition from Amazon, TikTok Shop, and other e-commerce enablers could pressure merchant acquisition and retention rates"
-      ],
-      "recommendation": "Buy",
-      "current_price": "$161.28",
-      "price_target": "$176.96 (+9.7%)",
-      "pe_ratio": "85.05",
-      "rsi": "N/A",
-      "vs_52wk_high": "-10.8% below high ($180.88)",
+      "vs_52wk_high": "-39.5% below high ($254.35)",
       "analyst_rating": "Buy",
-      "sector": "Technology - E-Commerce Software",
-      "sources": ["Unusual Whales", "Motley Fool", "Yahoo Finance", "Morningstar", "TipRanks", "TickerSpark"],
-      "price_history_5d": [147.02, 150.85, 155.17, 146.20, 161.28]
+      "sector": "Industrials - Aerospace & Defense",
+      "sources": ["Google Finance", "MarketChameleon", "StockAnalysis", "Heygotrade", "CNBC", "Motley Fool"],
+      "price_history_5d": [163.92, 162.40, 158.04, 159.87, 153.77]
+    },
+    {
+      "ticker": "DDOG",
+      "company": "Datadog",
+      "discussion_driver": "Datadog surged approximately 8.7–8.8% on December 14, 2026, closing at $179.95 and bucking the broad S&P 500 selloff to emerge as one of the index's top gainers. The move was driven by a sector-wide software rebound after DDOG had been the Nasdaq 100's worst performer on the prior Friday (-5.2%). No company-specific catalyst was identified; analysts characterize the recent pullback as a buying opportunity given strong AI-driven observability demand.",
+      "bull_case": [
+        "AI-driven observability demand is accelerating as enterprises scale complex multi-cloud and AI workloads, creating durable tailwinds for Datadog's unified monitoring and analytics platform.",
+        "Strong institutional buying evidenced by an 8.7% single-day gain against broad market weakness, with analyst consensus targets implying over 55% upside and GF Value analysis marking the stock as undervalued."
+      ],
+      "bear_case": [
+        "Trailing P/E of approximately 239x provides minimal margin for error — any quarterly miss or guidance cut could trigger severe multiple compression from these elevated levels.",
+        "Stock remains ~40% below its October 2026 52-week high of $300.68 despite the December 14 rebound, reflecting sustained tech sector multiple compression and investor skepticism about growth sustainability."
+      ],
+      "recommendation": "Hold",
+      "current_price": "$179.95",
+      "price_target": "$280.00 (+55.6%)",
+      "pe_ratio": "239.34",
+      "rsi": "N/A",
+      "vs_52wk_high": "-40.2% below high ($300.68)",
+      "analyst_rating": "Buy",
+      "sector": "Technology - Cloud Infrastructure",
+      "sources": ["GuruFocus", "Benzinga", "MarketBeat", "Google Finance", "PriceTargets.com", "Longbridge"],
+      "price_history_5d": [188.88, 184.83, 174.41, 165.35, 179.95]
+    },
+    {
+      "ticker": "BMY",
+      "company": "Bristol-Myers Squibb",
+      "discussion_driver": "Bristol-Myers Squibb was the S&P 500's biggest loser on December 14, 2026, dropping approximately 10% to $54.14 on the heaviest trading volume in the index. The magnitude of the decline and extreme volume strongly suggest a significant negative catalyst — potentially clinical trial failure, regulatory action, or guidance revision — though no specific catalyst was confirmed in available sources. The sharp move warrants caution until the underlying reason is clarified.",
+      "bull_case": [
+        "Historically attractive valuation at ~13x trailing P/E, trading 21% below its 52-week high, with analyst consensus target of $65.38 implying over 20% upside for patient investors.",
+        "Deep oncology and immunology pipeline with multiple pipeline candidates across different development stages provides potential for future revenue diversification beyond current blockbusters."
+      ],
+      "bear_case": [
+        "The ~10% single-day decline on December 14 at record volume signals a severe negative event that may fundamentally alter the investment thesis — the catalyst must be identified and assessed before re-entry.",
+        "Patent cliff risk for key assets including Opdivo, Eliquis, and ongoing Revlimid generics competition create sustained multi-year revenue headwinds that pressure the base business."
+      ],
+      "recommendation": "Hold",
+      "current_price": "$54.14",
+      "price_target": "$65.38 (+20.8%)",
+      "pe_ratio": "13.27",
+      "rsi": "N/A",
+      "vs_52wk_high": "-21.1% below high ($68.64)",
+      "analyst_rating": "Hold",
+      "sector": "Healthcare - Pharmaceuticals",
+      "sources": ["StockAnalysis", "TipRanks", "Yahoo Finance", "6ix.com", "MarketBeat"],
+      "price_history_5d": [62.08, 62.35, 61.00, 59.90, 54.14]
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "discussion_driver": "Tesla gained approximately 3.84% on December 14, 2026, standing out as one of the few major tech stocks in positive territory during a broadly bearish session. Reports of expanded Full Self-Driving capabilities rollout in China drove positive sentiment, as China represents Tesla's most critical international growth market. The gain came as the stock had been down roughly 27% from its 52-week high of $498.83 amid a broader valuation reset.",
+      "bull_case": [
+        "Expanded Full Self-Driving rollout in China opens access to the world's largest auto market; regulatory approval and commercial deployment would be a major catalyst for autonomous vehicle revenue streams.",
+        "Energy storage, AI/robotics (Optimus), and robotaxi initiatives provide substantial optionality beyond vehicle sales, supporting premium valuation arguments for long-term investors."
+      ],
+      "bear_case": [
+        "Trailing P/E of approximately 390x creates extreme vulnerability to multiple compression if EV delivery growth decelerates, FSD approval timelines extend, or macroeconomic conditions deteriorate.",
+        "BYD and domestic Chinese EV manufacturers are intensifying competition in Tesla's most important international growth market, potentially eroding market share and pricing power."
+      ],
+      "recommendation": "Hold",
+      "current_price": "$363.66",
+      "price_target": "$421.63 (+15.9%)",
+      "pe_ratio": "390.00",
+      "rsi": "N/A",
+      "vs_52wk_high": "-27.1% below high ($498.83)",
+      "analyst_rating": "Hold",
+      "sector": "Consumer Discretionary - Electric Vehicles",
+      "sources": ["Investing.com", "Yahoo Finance", "MarketBeat", "Heygotrade", "Stifel/Investing.com"],
+      "price_history_5d": [364.70, 357.18, 347.87, 349.17, 363.66]
     }
   ]
 }
