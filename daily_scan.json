@@ -1,144 +1,166 @@
 {
-  "report_date": "2026-12-15",
-  "market_tone": "Mixed",
+  "report_date": "2026-12-16",
+  "market_tone": "Bullish",
   "key_themes": [
-    "AI infrastructure buildout accelerates \u2014 Cloudflare lands record $8.6B AI deal",
-    "Hot core PPI (0.4% vs 0.2% expected) weighs on broad market sentiment post-Fed",
-    "Nvidia extends slide to fresh 52-week lows amid China chip halt and regulatory probes"
+    "US-China chip cooperation hopes (Trump-Xi talks) spark semiconductor rally",
+    "Strong earnings beats driving outsized single-day gains (Jabil +20%, Worthington +13%)",
+    "Energy infrastructure \u2014 $4.8B DOE conditional loan to Fervo Energy for geothermal expansion"
   ],
   "sp500": {
-    "value": "6,978",
-    "change": "-0.1%"
+    "value": "6,969.00",
+    "change": "+1.1%"
   },
   "nasdaq": {
-    "value": "19,820",
-    "change": "+0.4%"
+    "value": "23,430.00",
+    "change": "+1.4%"
   },
   "stocks": [
     {
-      "ticker": "ORCL",
-      "company": "Oracle Corporation",
-      "reason": "Surged ~9.9% after Q2 earnings beat: revenue $22.09B vs $21.32B expected, cloud revenue up 80% YoY to $14.3B",
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "reason": "Surged ~9% as Trump-Xi dinner produced readout on semiconductor cooperation, raising hopes for loosened China chip export rules; chipmakers led market rebound",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "Yahoo Finance",
+        "Bloomberg",
+        "GuruFocus"
+      ]
+    },
+    {
+      "ticker": "JBL",
+      "company": "Jabil Inc.",
+      "reason": "Jumped ~20% after fiscal Q1 EPS of $4.96 smashed consensus of $4.05; Q2 and full-year guidance also topped estimates",
       "category": "earnings",
       "sources": [
         "CNBC",
-        "Yahoo Finance",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "NET",
-      "company": "Cloudflare, Inc.",
-      "reason": "Up ~7.6% on record $8.6B, 7-year AI infrastructure contract with unnamed U.S. AI company; raised Q4 and full-year guidance; analysts lifted price targets",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance",
-        "GuruFocus",
-        "Schaeffer's Investment Research"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA Corporation",
-      "reason": "Hit fresh 52-week low of $119.76 (down ~2%) as reports emerged it halted AI chip shipments to China; also facing SEC/DOJ probes and BofA/Evercore target cuts",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "GuruFocus",
-        "Yahoo Finance",
-        "Benzinga",
-        "FinanceFeeds"
-      ]
-    },
-    {
-      "ticker": "PLAY",
-      "company": "Dave & Buster's Entertainment",
-      "reason": "Top percentage gainer on Tuesday, up ~13%, per SeekingAlpha and Investing.com biggest-movers roundup for Dec 15",
-      "category": "news",
-      "sources": [
-        "SeekingAlpha",
         "Investing.com"
       ]
     },
     {
-      "ticker": "CMCSA",
-      "company": "Comcast Corporation",
-      "reason": "JPMorgan upgraded to Overweight from Neutral, raised target to $34 from $29, citing planned NBCU separation in mid-2027 that could unlock ~31% upside",
-      "category": "upgrade",
-      "sources": [
-        "CNBC",
-        "Investing.com",
-        "SeekingAlpha",
-        "TipRanks"
-      ]
-    },
-    {
-      "ticker": "KOD",
-      "company": "Kodiak Sciences Inc.",
-      "reason": "Shares jumped after eye drug Zenkuda met primary and secondary endpoints in Phase 3 DAYBREAK trial, matching Eylea; company planning FDA submission Q4 2026",
+      "ticker": "FRVO",
+      "company": "Fervo Energy",
+      "reason": "Rose 20%+ after securing conditional $4.8B DOE loan commitment \u2014 largest financing in geothermal history \u2014 for 1 GW Utah Cape Station project serving Google",
       "category": "news",
       "sources": [
         "CNBC",
-        "BioPharma Dive",
-        "FierceBiotech"
+        "TechCrunch",
+        "Yahoo Finance",
+        "Investing.com"
       ]
     },
     {
-      "ticker": "CRWV",
-      "company": "CoreWeave, Inc.",
-      "reason": "New Street Research initiated at Buy with $75 price target, flagging AI infrastructure tailwinds and competitive positioning among neocloud providers",
+      "ticker": "CBRS",
+      "company": "Cerebras Systems",
+      "reason": "Climbed ~11% in midday trading after Susquehanna initiated coverage with a favorable Buy-equivalent rating on AI data center infrastructure demand",
       "category": "upgrade",
       "sources": [
         "CNBC"
       ]
     },
     {
-      "ticker": "NBIS",
-      "company": "Nebius Group N.V.",
-      "reason": "New Street Research initiated at Buy with $115 price target alongside CoreWeave initiation, as AI infrastructure stocks drew fresh analyst coverage",
-      "category": "upgrade",
+      "ticker": "LRCX",
+      "company": "Lam Research",
+      "reason": "Rose ~7.5% as semiconductor equipment makers rallied on US-China chip cooperation hopes and improved AI capex outlook",
+      "category": "sector",
       "sources": [
+        "Investing.com",
         "CNBC"
       ]
     },
     {
-      "ticker": "IREN",
-      "company": "Iris Energy Limited",
-      "reason": "New Street Research initiated at Buy with $18 price target as part of broader AI infrastructure coverage expansion",
-      "category": "upgrade",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "reason": "BNP Paribas downgraded to Underperform with $268 target after Tesla and SpaceX ended merger talks on Dec 7 over valuation disagreement; merger premium has unwound",
-      "category": "downgrade",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "reason": "Gained 6-7% ahead of quarterly earnings due Thursday; benefited from chip sector rally and Apple $8.5B memory deal announced prior day",
+      "category": "sector",
       "sources": [
         "CNBC",
-        "Fox Business",
         "Yahoo Finance"
       ]
     },
     {
-      "ticker": "MDT",
-      "company": "Medtronic plc",
-      "reason": "Raymond James upgraded to Outperform ($105 target) Monday; Morgan Stanley initiated at Overweight ($110 target) Monday, both citing durable recovery in procedure volumes",
+      "ticker": "CIEN",
+      "company": "Ciena Corporation",
+      "reason": "Jumped ~8% after Susquehanna initiated coverage with a favorable rating on fiber/optical networking demand from AI infrastructure buildout",
       "category": "upgrade",
       "sources": [
-        "Yahoo Finance",
-        "247WallSt"
+        "CNBC"
       ]
     },
     {
-      "ticker": "ANT",
-      "company": "Anthropic",
-      "reason": "Unusual call options activity Tuesday with volume-to-open-interest ratio of 285.7 and $24.67M in call premiums; followed Jefferies initiation Monday",
+      "ticker": "WOR",
+      "company": "Worthington Enterprises",
+      "reason": "Surged 13%+ after fiscal Q2 adjusted EPS of $0.90 beat the $0.71 consensus; steel processing and consumer products results outperformed",
+      "category": "earnings",
+      "sources": [
+        "Investing.com",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "LEN",
+      "company": "Lennar Corporation",
+      "reason": "Dropped ~3% intraday then fell ~9% after-hours as Q4 revenue missed estimates; homebuilder facing affordability headwinds and rising mortgage rates",
+      "category": "earnings",
+      "sources": [
+        "CNBC",
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "GM",
+      "company": "General Motors",
+      "reason": "Rose on HSBC upgrade to Buy with $105 price target; analysts cited improving EV margin trajectory and strong North America pricing power",
+      "category": "upgrade",
+      "sources": [
+        "24/7 Wall St.",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "GD",
+      "company": "General Dynamics",
+      "reason": "Declined after Morgan Stanley double-downgraded to Underweight, citing defense budget headwinds and stretched valuation relative to peers",
+      "category": "downgrade",
+      "sources": [
+        "24/7 Wall St.",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "reason": "Rose 2-3% on US-China chip export cooperation hopes after Trump-Xi talks; rebound after weeks of selling pressure from AI capex concerns",
+      "category": "sector",
+      "sources": [
+        "CNBC",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "company": "Texas Instruments",
+      "reason": "Gained ~3.7% as industrial/auto chip bellwether rallied with broader semiconductor sector on US-China trade optimism",
+      "category": "sector",
+      "sources": [
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "RKLB",
+      "company": "Rocket Lab USA",
+      "reason": "Named among biggest Wednesday movers by CNBC; space-defense stocks moved on renewed government contract and launch activity headlines",
       "category": "news",
       "sources": [
-        "Moomoo",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "CAT",
+      "company": "Caterpillar",
+      "reason": "Rose in premarket following an analyst upgrade; infrastructure and heavy equipment demand outlook cited as catalyst",
+      "category": "upgrade",
+      "sources": [
         "Investing.com"
       ]
     }
