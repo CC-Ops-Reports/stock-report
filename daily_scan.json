@@ -1,167 +1,134 @@
 {
-  "report_date": "2026-12-16",
+  "report_date": "2026-12-17",
   "market_tone": "Bullish",
   "key_themes": [
-    "US-China chip cooperation hopes (Trump-Xi talks) spark semiconductor rally",
-    "Strong earnings beats driving outsized single-day gains (Jabil +20%, Worthington +13%)",
-    "Energy infrastructure \u2014 $4.8B DOE conditional loan to Fervo Energy for geothermal expansion"
+    "AI/chip rally led by Nvidia on Anthropic chip-financing report",
+    "Micron and Nike earnings after the close",
+    "Homebuilder weakness after Lennar earnings miss"
   ],
   "sp500": {
-    "value": "6,969.00",
-    "change": "+1.1%"
+    "value": "6,974.08 (Dec 16 close; Dec 17 futures/open ~+1.3%, final close not verified)",
+    "change": "~+1.3% intraday"
   },
   "nasdaq": {
-    "value": "23,430.00",
-    "change": "+1.4%"
+    "value": "23,448.50 (Dec 16 close; Dec 17 futures ~+1.8%, final close not verified)",
+    "change": "~+1.8% intraday"
   },
   "stocks": [
     {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices",
-      "reason": "Surged ~9% as Trump-Xi dinner produced readout on semiconductor cooperation, raising hopes for loosened China chip export rules; chipmakers led market rebound",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance",
-        "Bloomberg",
-        "GuruFocus"
-      ]
-    },
-    {
-      "ticker": "JBL",
-      "company": "Jabil Inc.",
-      "reason": "Jumped ~20% after fiscal Q1 EPS of $4.96 smashed consensus of $4.05; Q2 and full-year guidance also topped estimates",
-      "category": "earnings",
-      "sources": [
-        "CNBC",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "FRVO",
-      "company": "Fervo Energy",
-      "reason": "Rose 20%+ after securing conditional $4.8B DOE loan commitment \u2014 largest financing in geothermal history \u2014 for 1 GW Utah Cape Station project serving Google",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "TechCrunch",
-        "Yahoo Finance",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "CBRS",
-      "company": "Cerebras Systems",
-      "reason": "Climbed ~11% in midday trading after Susquehanna initiated coverage with a favorable Buy-equivalent rating on AI data center infrastructure demand",
-      "category": "upgrade",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "LRCX",
-      "company": "Lam Research",
-      "reason": "Rose ~7.5% as semiconductor equipment makers rallied on US-China chip cooperation hopes and improved AI capex outlook",
-      "category": "sector",
-      "sources": [
-        "Investing.com",
-        "CNBC"
-      ]
-    },
-    {
       "ticker": "MU",
       "company": "Micron Technology",
-      "reason": "Gained 6-7% ahead of quarterly earnings due Thursday; benefited from chip sector rally and Apple $8.5B memory deal announced prior day",
-      "category": "sector",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "CIEN",
-      "company": "Ciena Corporation",
-      "reason": "Jumped ~8% after Susquehanna initiated coverage with a favorable rating on fiber/optical networking demand from AI infrastructure buildout",
-      "category": "upgrade",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "WOR",
-      "company": "Worthington Enterprises",
-      "reason": "Surged 13%+ after fiscal Q2 adjusted EPS of $0.90 beat the $0.71 consensus; steel processing and consumer products results outperformed",
+      "reason": "Reports FQ1 2027 earnings after the close Dec 17 (consensus EPS ~$38.30, rev ~$62.07B); up ~2.5% premarket on reported $8.5B Apple memory deal; options imply big move",
       "category": "earnings",
       "sources": [
-        "Investing.com",
-        "CNBC"
+        "Benzinga",
+        "Seeking Alpha",
+        "TradingNews"
       ]
     },
     {
-      "ticker": "LEN",
-      "company": "Lennar Corporation",
-      "reason": "Dropped ~3% intraday then fell ~9% after-hours as Q4 revenue missed estimates; homebuilder facing affordability headwinds and rising mortgage rates",
+      "ticker": "NKE",
+      "company": "Nike",
+      "reason": "Reports FQ2 2027 earnings after the close Dec 17 (consensus EPS ~$0.38, rev ~$11.09B); options price ~6.8% move; stock down >45% YTD",
       "category": "earnings",
       "sources": [
-        "CNBC",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "GM",
-      "company": "General Motors",
-      "reason": "Rose on HSBC upgrade to Buy with $105 price target; analysts cited improving EV margin trajectory and strong North America pricing power",
-      "category": "upgrade",
-      "sources": [
-        "24/7 Wall St.",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "GD",
-      "company": "General Dynamics",
-      "reason": "Declined after Morgan Stanley double-downgraded to Underweight, citing defense budget headwinds and stretched valuation relative to peers",
-      "category": "downgrade",
-      "sources": [
-        "24/7 Wall St.",
-        "CNBC"
+        "Benzinga",
+        "Seeking Alpha"
       ]
     },
     {
       "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "Rose 2-3% on US-China chip export cooperation hopes after Trump-Xi talks; rebound after weeks of selling pressure from AI capex concerns",
-      "category": "sector",
+      "company": "NVIDIA",
+      "reason": "Up ~5% premarket on report of Anthropic planned chip financing, leading the chip/AI rally",
+      "category": "news",
       "sources": [
-        "CNBC",
+        "Blockonomi",
+        "TradingNews",
         "Yahoo Finance"
       ]
     },
     {
-      "ticker": "TXN",
-      "company": "Texas Instruments",
-      "reason": "Gained ~3.7% as industrial/auto chip bellwether rallied with broader semiconductor sector on US-China trade optimism",
+      "ticker": "LEN",
+      "company": "Lennar",
+      "reason": "Fell ~6.8% premarket after earnings miss reported after the close Dec 16",
+      "category": "earnings",
+      "sources": [
+        "Blockonomi",
+        "Briefing.com"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "reason": "Among leaders of Dec 17 premarket chip rally alongside Nvidia",
       "category": "sector",
       "sources": [
-        "Investing.com"
+        "TradingNews",
+        "Yahoo Finance"
       ]
     },
     {
-      "ticker": "RKLB",
-      "company": "Rocket Lab USA",
-      "reason": "Named among biggest Wednesday movers by CNBC; space-defense stocks moved on renewed government contract and launch activity headlines",
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "reason": "Named among premarket risers on Dec 17 in semiconductor rally (SOX up ~5.9% cited)",
+      "category": "sector",
+      "sources": [
+        "Blockonomi",
+        "TradingNews"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "reason": "Cited as catalyst for Micron: reported $8.5B memory supply deal with Micron",
       "category": "news",
       "sources": [
-        "CNBC"
+        "Benzinga"
       ]
     },
     {
-      "ticker": "CAT",
-      "company": "Caterpillar",
-      "reason": "Rose in premarket following an analyst upgrade; infrastructure and heavy equipment demand outlook cited as catalyst",
-      "category": "upgrade",
+      "ticker": "MLKN",
+      "company": "MillerKnoll",
+      "reason": "Named among Dec 17 premarket movers after quarterly results (direction conflicting across sources; verify)",
+      "category": "earnings",
       "sources": [
-        "Investing.com"
+        "Blockonomi"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "reason": "Named in Dec 17 Seeking Alpha stocks-to-watch list and a premarket biotech rally headline referencing its cancer vaccine; specific catalyst not verified",
+      "category": "news",
+      "sources": [
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "MRK",
+      "company": "Merck",
+      "reason": "Named in Dec 17 Seeking Alpha stocks-to-watch list alongside Moderna (cancer vaccine partner); specific catalyst not verified",
+      "category": "news",
+      "sources": [
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "reason": "Named in Dec 17 Seeking Alpha stocks-to-watch list; specific catalyst not verified",
+      "category": "news",
+      "sources": [
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "company": "Exxon Mobil",
+      "reason": "In focus in Benzinga Dec 17 premarket report; specific catalyst not verified",
+      "category": "news",
+      "sources": [
+        "Benzinga"
       ]
     }
   ]
