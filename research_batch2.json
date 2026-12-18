@@ -1,157 +1,91 @@
 {
-  "report_date": "2026-12-16",
+  "report_date": "2026-12-17",
   "batch": 2,
   "stocks": [
     {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "discussion_driver": "Surged ~5.5% on December 16 as Apple's $8.5B memory chip supply deal (announced December 15) boosted Micron's revenue outlook; stock also benefiting from broader chip sector rally on US-China semiconductor cooperation hopes ahead of fiscal Q1 2027 earnings due December 17.",
-      "bull_case": [
-        "Apple's $8.5B multi-year memory deal provides high-visibility revenue anchor and validates Micron's HBM technology leadership in AI hardware.",
-        "AI-driven demand for HBM3e memory in data centers is accelerating, with analysts projecting prices to potentially double by 2027 as capacity remains constrained."
-      ],
-      "bear_case": [
-        "Bernstein downgraded to Market Perform and trimmed price target to $760, citing near-term DRAM/NAND pricing uncertainty and potential inventory buildup.",
-        "Micron remains highly cyclical with China exposure; renewed trade restrictions or a demand slowdown could compress margins quickly."
-      ],
-      "recommendation": "Buy",
-      "current_price": "$784.00",
-      "price_target": "$1,395.00 (+77.9%)",
-      "pe_ratio": "10.59",
-      "rsi": "49.56",
-      "vs_52wk_high": "-37.6% below high ($1,255.00)",
-      "analyst_rating": "Strong Buy",
-      "sector": "Technology - Semiconductors",
-      "sources": [
-        "Yahoo Finance",
-        "Benzinga",
-        "MarketBeat",
-        "StockAnalysis",
-        "Blockonomi",
-        "Blockchain.News"
-      ],
-      "price_history_5d": [709.77, 756.75, 739.65, 752.00, 784.00]
-    },
-    {
-      "ticker": "CIEN",
-      "company": "Ciena Corporation",
-      "discussion_driver": "Shares jumped 13.7% on December 16 after Susquehanna initiated coverage at Positive with a $350 price target, citing strong AI-driven fiber and optical networking demand. The catalyst follows a volatile post-earnings period in which December 10 results prompted a wave of analyst target cuts from Citigroup, Morgan Stanley, Barclays, and others.",
-      "bull_case": [
-        "Susquehanna's initiation highlights Ciena's leverage to AI infrastructure buildout — hyperscalers are rapidly expanding fiber backbone capacity to serve GPU clusters.",
-        "Fiscal Q2 2026 revenue grew 40% year-over-year to $1.57B with adjusted EPS up 290%, demonstrating strong fundamental momentum despite near-term stock volatility."
-      ],
-      "bear_case": [
-        "Stock remains -56% below its 52-week high of $637.51, with seven analysts cutting price targets in the week of December 10, signaling persistent skepticism about the near-term earnings path.",
-        "Morgan Stanley holds an Equal Weight rating with a $305 target, and B. Riley sits at Neutral with a $289 target, both below the current price — meaningful divergence from bullish consensus."
-      ],
-      "recommendation": "Hold",
-      "current_price": "$279.42",
-      "price_target": "$427.00 (+52.8%)",
-      "pe_ratio": "41.83",
-      "rsi": "N/A",
-      "vs_52wk_high": "-56.2% below high ($637.51)",
-      "analyst_rating": "Moderate Buy",
-      "sector": "Technology - Optical Networking",
-      "sources": [
-        "GuruFocus",
-        "MarketBeat",
-        "StockAnalysis",
-        "Tickeron",
-        "Benzinga",
-        "Morningstar"
-      ],
-      "price_history_5d": [252.99, 247.00, 245.00, 245.79, 279.42]
-    },
-    {
-      "ticker": "WOR",
-      "company": "Worthington Enterprises",
-      "discussion_driver": "Shares surged ~16% on December 16 after Worthington's fiscal Q2 2027 earnings crushed estimates — adjusted EPS of $0.90 beat the $0.71 consensus (up 38% year-over-year) and revenue of $381M topped the $356M estimate. CEO commentary on a 24-month data center project cycle gave investors confidence in sustained infrastructure demand.",
-      "bull_case": [
-        "Strong Q2 earnings beat with EPS up 38% from a year ago signals operational leverage and improving pricing in steel processing and consumer products segments.",
-        "CEO's data center project cycle commentary suggests a multi-year infrastructure demand tailwind that could support above-trend growth through 2027."
-      ],
-      "bear_case": [
-        "Post-earnings surge brings the stock within 6.5% of its 52-week high, reducing near-term upside and creating execution risk if subsequent quarters disappoint.",
-        "Steel price volatility and input cost swings could pressure margins if the broader industrial cycle weakens in 2027."
-      ],
-      "recommendation": "Buy",
-      "current_price": "$63.17",
-      "price_target": "$70.40 (+11.4%)",
-      "pe_ratio": "17.70",
-      "rsi": "N/A",
-      "vs_52wk_high": "-6.5% below high ($67.54)",
-      "analyst_rating": "Buy",
-      "sector": "Industrials - Steel / Building Products",
-      "sources": [
-        "Benzinga",
-        "StockAnalysis",
-        "Morningstar",
-        "Canaccord Genuity",
-        "Worthington Enterprises IR",
-        "WallStreetZen"
-      ],
-      "price_history_5d": [56.28, 56.20, 55.22, 54.30, 63.17]
-    },
-    {
-      "ticker": "LEN",
-      "company": "Lennar Corporation",
-      "discussion_driver": "Lennar posted a catastrophic Q4 FY2026 miss: EPS of $0.79 vs $1.43 expected and revenue of $7.65B vs $8.74B estimated, with net income plummeting 97% to just $14M and new orders falling 20%. Stock dropped ~3% intraday on December 16 and fell an additional ~9% in after-hours trading to ~$63.81 as affordability headwinds and elevated mortgage rates continue to weigh on homebuilder demand.",
-      "bull_case": [
-        "Lennar remains the largest U.S. homebuilder by deliveries (77,670 homes in FY2026), with unmatched scale and land positioning to benefit when the housing cycle eventually turns.",
-        "Long-term U.S. housing supply deficit persists — demographic demand from millennials and historically low existing home inventory remain structural tailwinds once mortgage rates moderate."
-      ],
-      "bear_case": [
-        "Q4 net income fell 97% to just $14M and new orders dropped 20% — the magnitude of the miss signals serious demand deterioration and potentially worsening fundamentals into Q1 FY2027.",
-        "With mortgage rates elevated and housing affordability at multi-decade lows, the near-term demand outlook remains under sustained pressure; soft Q1 guidance failed to reassure investors."
-      ],
-      "recommendation": "Sell",
-      "current_price": "$69.93",
-      "price_target": "$78.27 (+11.9%)",
-      "pe_ratio": "13.50",
-      "rsi": "N/A",
-      "vs_52wk_high": "-43.7% below high ($124.16)",
-      "analyst_rating": "Reduce",
-      "sector": "Consumer Discretionary - Homebuilding",
-      "sources": [
-        "Zacks",
-        "GuruFocus",
-        "StockAnalysis",
-        "Benzinga",
-        "Yahoo Finance",
-        "Watch List News",
-        "Tickeron"
-      ],
-      "price_history_5d": [75.84, 75.91, 73.69, 71.46, 69.93]
-    },
-    {
-      "ticker": "GM",
-      "company": "General Motors",
-      "discussion_driver": "HSBC upgraded General Motors from Hold to Buy on December 16 and raised its price target to $105 from $75, citing GM's limited China and Europe exposure, strong capital return via buybacks, and an upcoming pickup truck refresh. Stock moved approximately 1% higher on the news, with 22 of 25 sell-side analysts now holding Buy or Strong Buy ratings.",
-      "bull_case": [
-        "HSBC's upgrade highlights GM's North American pricing power and improving EV margin trajectory, with HSBC projecting 2027 EPS of $15.57 — a 13% increase year-over-year.",
-        "GM's aggressive share buyback program and disciplined capital allocation provide a compelling capital-return story at a low forward multiple relative to earnings power."
-      ],
-      "bear_case": [
-        "Automotive cycles are inherently volatile; any softening in U.S. consumer spending or a resurgence of tariff risk could quickly pressure North American pricing power and volumes.",
-        "EV transition costs remain substantial, and execution risks around new EV model launches and charging infrastructure expansion could weigh on margins and investor sentiment."
-      ],
-      "recommendation": "Buy",
-      "current_price": "$81.70",
-      "price_target": "$102.08 (+24.9%)",
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "discussion_driver": "Named among Dec 17 premarket semiconductor risers as the chip/AI rally broadened. Bank of America upgraded the stock to Buy on Dec 14 with a $200 target, citing data-center and custom-silicon momentum.",
+      "bull_case": ["BofA upgrade to Buy (target $200); Barclays Overweight with $320 target and KeyBanc also bullish", "Data-center and custom AI chip demand; stock far below its June high, leaving room for re-rating"],
+      "bear_case": ["Stock down ~53% from its June 4 closing high, showing heavy momentum damage and volatility", "Mixed Street views: Goldman Neutral ($195) and TD Cowen Hold ($245)"],
+      "recommendation": "Speculative Buy",
+      "current_price": "$148.86 (Dec 11 close; Dec 17 price not verified)",
+      "price_target": "~$279-286 consensus per sources (unverified vs current)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "-12.8% below high ($93.70)",
+      "vs_52wk_high": "~-53% below June 4 closing high (dollar figure not verified)",
       "analyst_rating": "Buy",
-      "sector": "Consumer Discretionary - Automotive",
-      "sources": [
-        "CNBC",
-        "Investing.com",
-        "MarketBeat",
-        "StockAnalysis",
-        "24/7 Wall St.",
-        "GMAuthority"
-      ],
-      "price_history_5d": [81.73, 84.13, 82.51, 80.89, 81.70]
+      "sector": "Technology - Semiconductors",
+      "sources": ["TIKR", "Nasdaq", "Cryptobriefing (BofA upgrade)", "Yahoo Finance"],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc.",
+      "discussion_driver": "Cited as the catalyst behind Micron's gains: a reported $8.5B memory supply deal between Apple and Micron. Morgan Stanley raised its target to $373 on Dec 7 and kept Overweight.",
+      "bull_case": ["Morgan Stanley target $373 (Overweight); mean Street target reportedly ~$349", "Secured memory supply via reported Micron deal, supporting product roadmap"],
+      "bear_case": ["Premium valuation: trailing P/E reported around 39-45 in recent months", "Memory cost inflation could pressure margins"],
+      "recommendation": "Hold",
+      "current_price": "N/A (Dec 17 close not verified)",
+      "price_target": "$349 mean per TIKR (unverified vs current)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A (52-wk high was $344.27 as of September; likely higher now)",
+      "analyst_rating": "Buy",
+      "sector": "Technology - Consumer Electronics",
+      "sources": ["TIKR", "Yahoo Finance", "247WallSt", "Benzinga"],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "MLKN",
+      "company": "MillerKnoll",
+      "discussion_driver": "Named among Dec 17 premarket movers after quarterly results; the earnings release and direction of the move could not be verified, and sources conflict.",
+      "bull_case": ["Shares trade in the high teens, well below most analyst targets", "Restructuring and global retail expansion narrative"],
+      "bear_case": ["Recent analyst downgrade and trimmed price targets", "Office furniture demand remains cyclical and soft"],
+      "recommendation": "Hold",
+      "current_price": "$18.64 (Dec 11 close; Dec 17 price not verified)",
+      "price_target": "N/A (sources range $24-$35; thinly covered)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A",
+      "analyst_rating": "Hold",
+      "sector": "Industrials - Business Equipment (Office Furniture)",
+      "sources": ["Yahoo Finance", "AAII", "Simply Wall St", "Investing.com"],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "discussion_driver": "Appeared on Dec 17 watch lists and in a biotech rally tied to its personalized cancer vaccine intismeran, developed with Merck, which met goals in a late-stage high-risk melanoma study.",
+      "bull_case": ["Positive Phase 3 melanoma data for intismeran with Merck", "Multiple upgrades and target raises after the data"],
+      "bear_case": ["Stock far above the consensus target (~$123 vs ~$224 in October), implying downside", "Most analysts rate Hold (5 Buy, 16 Hold, 1 Sell per S&P); commercial uncertainty"],
+      "recommendation": "Hold",
+      "current_price": "N/A (last found ~$223.60 on Oct 15; Dec 17 not verified)",
+      "price_target": "$122.67 consensus (as of Oct; unverified vs current)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A",
+      "analyst_rating": "Hold",
+      "sector": "Healthcare - Biotechnology",
+      "sources": ["247WallSt", "Stocktwits", "Barchart", "Yahoo Finance"],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "MRK",
+      "company": "Merck & Co.",
+      "discussion_driver": "Named on Dec 17 watch lists alongside Moderna, its partner on the intismeran personalized cancer vaccine; no other specific catalyst was verified.",
+      "bull_case": ["Keytruda growth and pipeline (e.g., sac-TMT, Winrevair) support the outlook", "Cancer-vaccine partnership with Moderna adds optionality; Street targets ~$130-135 above the share price"],
+      "bear_case": ["Keytruda patent-expiry concentration risk", "Near-term headwinds noted by analysts"],
+      "recommendation": "Buy",
+      "current_price": "~$113 (undated; Dec 17 close not verified)",
+      "price_target": "~$130-135 consensus (undated)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A",
+      "analyst_rating": "Buy",
+      "sector": "Healthcare - Drug Manufacturers",
+      "sources": ["Barchart", "Investing.com", "Yahoo Finance"],
+      "price_history_5d": []
     }
   ]
 }
