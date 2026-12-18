@@ -1,121 +1,40 @@
 {
-  "report_date": "2026-12-16",
+  "report_date": "2026-12-17",
   "batch": 3,
   "stocks": [
     {
-      "ticker": "GD",
-      "company": "General Dynamics Corporation",
-      "discussion_driver": "Morgan Stanley double-downgraded GD to Underweight on Dec 16, cutting its price target to $400 from $480, citing defense budget headwinds and valuation stretched versus peers. The stock fell ~2.8% on the news, adding to concerns about federal spending constraints under the new administration.",
-      "bull_case": [
-        "Gulfstream business jet unit carries a multi-year backlog providing predictable, high-margin cash flows even amid defense budget pressure",
-        "Diversified revenue across Combat Systems, Marine Systems, and IT/C4ISR reduces single-contract risk and smooths earnings"
-      ],
-      "bear_case": [
-        "Morgan Stanley double-downgrade to Underweight with a $400 target signals growing institutional bearishness on near-term valuation",
-        "Defense budget headwinds — including continuing resolutions and DOGE-driven fiscal pressure — may squeeze contractor margins and delay programs"
-      ],
-      "recommendation": "Hold",
-      "current_price": "$359.00",
-      "price_target": "$403.74 (+12.5%)",
-      "pe_ratio": "21.4",
-      "rsi": "N/A",
-      "vs_52wk_high": "-10.3% below high ($400.00)",
-      "analyst_rating": "Hold",
-      "sector": "Industrials - Defense & Aerospace",
-      "sources": ["GuruFocus", "MarketBeat", "Trendonify", "24/7 Wall St."],
-      "price_history_5d": [372.24, 372.88, 363.65, 359.00]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia Corporation",
-      "discussion_driver": "NVDA recovered ~3.4% on Dec 16 as Trump-Xi dinner raised hopes for eased China chip export restrictions, partially reversing a 3.6% selloff the prior day triggered by reports of an AI chip shipment halt to China. The stock is near its 52-week low, down ~49% from its October 2026 highs, with RSI at 31 — just above oversold territory.",
-      "bull_case": [
-        "Secular AI infrastructure buildout demand remains intact — hyperscalers continue to plan massive GPU-cluster capex with NVDA as the dominant supplier",
-        "Any easing of US-China chip restrictions could unlock significant revenue from the world's second-largest semiconductor market"
-      ],
-      "bear_case": [
-        "Export restrictions on AI chips to China remain a structural growth ceiling, with BofA slashing its target to $180 from $280 reflecting the ongoing overhang",
-        "Rising competition from AMD MI300, Google TPUs, and Amazon Trainium custom ASICs could compress NVDA's pricing power and market share over time"
-      ],
-      "recommendation": "Speculative Buy",
-      "current_price": "$123.28",
-      "price_target": "$232.07 (+88.3%)",
-      "pe_ratio": "12.81",
-      "rsi": "31",
-      "vs_52wk_high": "-49.3% below high ($243.37)",
-      "analyst_rating": "Buy",
-      "sector": "Technology - Semiconductors",
-      "sources": ["StockAnalysis", "Blockchain.News", "Benzinga", "Primexbt", "Investizo"],
-      "price_history_5d": [125.57, 127.53, 123.62, 119.22, 123.28]
-    },
-    {
-      "ticker": "TXN",
-      "company": "Texas Instruments Incorporated",
-      "discussion_driver": "Texas Instruments surged 3.8% on Dec 16 as industrial and automotive chip stocks rallied broadly on US-China semiconductor cooperation hopes from Trump-Xi talks. TXN is a bellwether for the industrial chip cycle, and signs of thawing trade relations could accelerate its recovery from a multi-quarter downturn in automotive and industrial end-markets.",
-      "bull_case": [
-        "Dominant analog and embedded chip franchise across auto and industrial markets positions TXN well for outsized earnings recovery when end-market demand reaccelerates",
-        "Recent upgrades — Goldman Sachs to Neutral, Cantor Fitzgerald to Overweight with $385 target — signal growing analyst conviction in a cycle bottom"
-      ],
-      "bear_case": [
-        "Auto and industrial semiconductor demand remains sluggish, prolonging the inventory correction that has weighed on revenue and margins for multiple quarters",
-        "Stock is still -19.5% below its 52-week high with earnings visibility limited until end-market demand recovers more decisively"
-      ],
-      "recommendation": "Hold",
-      "current_price": "$268.88",
-      "price_target": "$341.55 (+27.0%)",
+      "ticker": "AMZN",
+      "company": "Amazon.com, Inc.",
+      "discussion_driver": "Amazon was named in Dec 17 stocks-to-watch lists; a specific catalyst was not verified. Recent news flow includes Wells Fargo raising its target to $360 from $326 (Overweight) on Dec 14 and continued AWS/AI demand optimism, against AI-financing concerns weighing on tech. Price data is as of the Dec 11 close; Dec 15-17 closes could not be found.",
+      "bull_case": ["AWS growth driven by AI demand, with multiple analysts (Wells Fargo, Citi, JPMorgan, Evercore) raising or reiterating targets", "Profitability upside from retail/advertising margin expansion; consensus is heavily Buy-rated"],
+      "bear_case": ["AI capex and financing concerns have pressured large-cap tech", "Stock trades well below its 52-week high and near its 50-day average, with broad market volatility"],
+      "recommendation": "Buy",
+      "current_price": "$252.39 (Dec 11 close)",
+      "price_target": "$326.65 (+29.4%)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "-19.5% below high ($334.03)",
-      "analyst_rating": "Buy",
-      "sector": "Technology - Semiconductors (Industrial/Auto)",
-      "sources": ["StockAnalysis", "Benzinga", "JKN News", "StockInvest.us", "Investing.com"],
-      "price_history_5d": [269.79, 275.85, 259.04, 268.88]
+      "vs_52wk_high": "-12.1% below high ($287.20)",
+      "analyst_rating": "Strong Buy",
+      "sector": "Consumer Discretionary - E-commerce/Cloud",
+      "sources": ["Seeking Alpha", "24/7 Wall St.", "Gotrade", "Longbridge", "Yahoo Finance"],
+      "price_history_5d": []
     },
     {
-      "ticker": "RKLB",
-      "company": "Rocket Lab USA Inc.",
-      "discussion_driver": "Rocket Lab dropped ~5.7% on Dec 16 amid volatility in space-defense stocks on government contract and launch activity headlines. The stock has fallen ~64% from its May 2026 52-week high of $151, leaving it in extreme oversold territory for a company still in heavy investment mode ahead of its Neutron medium-lift rocket program.",
-      "bull_case": [
-        "Growing backlog including a $591M satellite deal and recurring launch contracts with NASA and commercial clients provides diversifying, recurring revenue runway",
-        "Neutron medium-lift rocket development positions RKLB to compete directly with SpaceX Falcon 9 in the multi-billion dollar commercial launch market"
-      ],
-      "bear_case": [
-        "Company remains loss-making (EPS: -$0.37) with no near-term path to profitability; continued cash burn may require dilutive capital raises",
-        "High beta (3.16) and extreme 52-week range ($42–$151) underscore significant sentiment-driven volatility risk for retail investors"
-      ],
-      "recommendation": "Speculative Buy",
-      "current_price": "$53.79",
-      "price_target": "$90.32 (+67.9%)",
+      "ticker": "XOM",
+      "company": "Exxon Mobil Corporation",
+      "discussion_driver": "Exxon was in focus in Benzinga's Dec 17 premarket report; a specific catalyst was not verified. Shares fell about 5% on Dec 11 as oil prices dropped, while Scotiabank initiated at Sector Outperform ($188 target) on Dec 14 and Morgan Stanley kept Overweight with a $182 target. Price data is as of Dec 11; later closes were not found.",
+      "bull_case": ["Analysts including Scotiabank and Morgan Stanley see roughly 19-24% upside with Overweight/Outperform ratings", "Stock is up strongly year over year with a large integrated, cash-generative portfolio"],
+      "bear_case": ["Sensitivity to falling oil prices, as seen in the sharp Dec 11 drop", "Wall Street is split, with some analysts (e.g. Citi) at Neutral and consensus targets that vary widely"],
+      "recommendation": "Hold",
+      "current_price": "$152.54 (Dec 11 close)",
+      "price_target": "$166.69 (+9.3%)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "-64.4% below high ($151.00)",
+      "vs_52wk_high": "-19.1% below high ($188.50)",
       "analyst_rating": "Buy",
-      "sector": "Industrials - Aerospace & Space",
-      "sources": ["StockAnalysis", "MarketBeat", "Benzinga", "Tickeron", "24/7 Wall St."],
-      "price_history_5d": [56.67, 55.84, 56.58, 57.02, 53.79]
-    },
-    {
-      "ticker": "CAT",
-      "company": "Caterpillar Inc.",
-      "discussion_driver": "Caterpillar rallied ~1.9% on Dec 16 after Barclays upgraded it to Overweight (cutting its target to $625 from $900), adding to bullish signals from JPMorgan's maintained Overweight stance. CAT has fallen ~50% from its 52-week high amid an AI data center construction slowdown that undercut equipment demand expectations, with multiple analysts now flagging deep-value potential.",
-      "bull_case": [
-        "Multiple analyst upgrades (Barclays Overweight, JPMorgan Overweight) point to deep value — $868 average target implies ~61% upside at current levels",
-        "Global infrastructure spending, energy transition projects, and mining capex provide durable multi-year demand independent of AI-specific catalysts"
-      ],
-      "bear_case": [
-        "AI data center construction setback fundamentally changed the near-term demand thesis; insider selling of $219M in shares near current levels signals internal caution",
-        "Stock has lost ~50% from its 52-week high with weak equipment ordering data from construction and industrial end-markets persisting into Q4 2026"
-      ],
-      "recommendation": "Hold",
-      "current_price": "$538.59",
-      "price_target": "$868.73 (+61.3%)",
-      "pe_ratio": "20.8",
-      "rsi": "46.2",
-      "vs_52wk_high": "-49.8% below high ($1,073.46)",
-      "analyst_rating": "Buy",
-      "sector": "Industrials - Construction & Mining Equipment",
-      "sources": ["GuruFocus", "Investing.com", "MarketBeat", "247wallst.com", "Tickeron", "TradingPedia"],
-      "price_history_5d": [530.20, 530.00, 530.00, 528.50, 538.59]
+      "sector": "Energy - Integrated Oil & Gas",
+      "sources": ["Benzinga", "TIKR", "Schwab", "Money365"],
+      "price_history_5d": []
     }
   ]
 }
