@@ -1,134 +1,164 @@
 {
-  "report_date": "2026-12-17",
+  "report_date": "2026-12-18",
   "market_tone": "Bullish",
   "key_themes": [
-    "AI/chip rally led by Nvidia on Anthropic chip-financing report",
-    "Micron and Nike earnings after the close",
-    "Homebuilder weakness after Lennar earnings miss"
+    "Quadruple witching (record ~$7.6-9T expiry) and third straight rally, S&P 500 back above 7,300",
+    "Quantum computing surge on JPMorgan post-quantum encryption timeline and reported US-China chip export easing",
+    "Cybersecurity rally; Micron falls on export-control/China demand warning despite record earnings; Nike hits multi-year lows"
   ],
   "sp500": {
-    "value": "6,974.08 (Dec 16 close; Dec 17 futures/open ~+1.3%, final close not verified)",
-    "change": "~+1.3% intraday"
+    "value": "7,301",
+    "change": "+1.46%"
   },
   "nasdaq": {
-    "value": "23,448.50 (Dec 16 close; Dec 17 futures ~+1.8%, final close not verified)",
-    "change": "~+1.8% intraday"
+    "value": "24,888.18",
+    "change": "+1.91%"
   },
   "stocks": [
     {
       "ticker": "MU",
       "company": "Micron Technology",
-      "reason": "Reports FQ1 2027 earnings after the close Dec 17 (consensus EPS ~$38.30, rev ~$62.07B); up ~2.5% premarket on reported $8.5B Apple memory deal; options imply big move",
-      "category": "earnings",
+      "reason": "Fell ~6-8% after record earnings as outlook flagged export controls, softer China demand and data-center rules; Wells Fargo cut to Hold",
+      "category": "downgrade",
       "sources": [
-        "Benzinga",
-        "Seeking Alpha",
-        "TradingNews"
+        "CNBC",
+        "Unusual Whales",
+        "Reuters"
       ]
     },
     {
       "ticker": "NKE",
       "company": "Nike",
-      "reason": "Reports FQ2 2027 earnings after the close Dec 17 (consensus EPS ~$0.38, rev ~$11.09B); options price ~6.8% move; stock down >45% YTD",
+      "reason": "Dropped ~6.6% to ~$31.75, five-year low, after FQ2 results showed gross margin decline and persistent China weakness",
       "category": "earnings",
       "sources": [
-        "Benzinga",
-        "Seeking Alpha"
+        "CNBC",
+        "Investing.com"
       ]
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "reason": "Up ~5% premarket on report of Anthropic planned chip financing, leading the chip/AI rally",
-      "category": "news",
+      "ticker": "BB",
+      "company": "BlackBerry",
+      "reason": "Rose ~10-14% intraday to highest since 2021 after earnings and raised full-year outlook on QNX software growth",
+      "category": "earnings",
       "sources": [
-        "Blockonomi",
-        "TradingNews",
+        "Motley Fool",
         "Yahoo Finance"
       ]
     },
     {
-      "ticker": "LEN",
-      "company": "Lennar",
-      "reason": "Fell ~6.8% premarket after earnings miss reported after the close Dec 16",
-      "category": "earnings",
-      "sources": [
-        "Blockonomi",
-        "Briefing.com"
-      ]
-    },
-    {
-      "ticker": "AMD",
-      "company": "Advanced Micro Devices",
-      "reason": "Among leaders of Dec 17 premarket chip rally alongside Nvidia",
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "reason": "Up ~5.8% to ~$255 as cybersecurity stocks rallied",
       "category": "sector",
       "sources": [
-        "TradingNews",
-        "Yahoo Finance"
+        "Investing.com",
+        "GazeWire"
       ]
     },
     {
-      "ticker": "MRVL",
-      "company": "Marvell Technology",
-      "reason": "Named among premarket risers on Dec 17 in semiconductor rally (SOX up ~5.9% cited)",
+      "ticker": "RGTI",
+      "company": "Rigetti Computing",
+      "reason": "Surged ~17% as quantum computing rally extended on JPMorgan post-quantum encryption target and US-China chip export reports",
       "category": "sector",
       "sources": [
-        "Blockonomi",
-        "TradingNews"
+        "Finexus",
+        "Motley Fool"
       ]
     },
     {
-      "ticker": "AAPL",
-      "company": "Apple",
-      "reason": "Cited as catalyst for Micron: reported $8.5B memory supply deal with Micron",
-      "category": "news",
+      "ticker": "IONQ",
+      "company": "IonQ",
+      "reason": "Gained ~11% in the quantum computing surge",
+      "category": "sector",
       "sources": [
-        "Benzinga"
+        "Finexus",
+        "Motley Fool"
       ]
     },
     {
-      "ticker": "MLKN",
-      "company": "MillerKnoll",
-      "reason": "Named among Dec 17 premarket movers after quarterly results (direction conflicting across sources; verify)",
+      "ticker": "QBTS",
+      "company": "D-Wave Quantum",
+      "reason": "Up roughly 10-12% in the quantum stock rally",
+      "category": "sector",
+      "sources": [
+        "Finexus"
+      ]
+    },
+    {
+      "ticker": "CCL",
+      "company": "Carnival",
+      "reason": "Rose ~7% after beating adjusted EPS (24c vs 22c est.) and raising dividend",
       "category": "earnings",
       "sources": [
-        "Blockonomi"
+        "CNBC",
+        "Zacks"
       ]
     },
     {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "reason": "Named in Dec 17 Seeking Alpha stocks-to-watch list and a premarket biotech rally headline referencing its cancer vaccine; specific catalyst not verified",
-      "category": "news",
+      "ticker": "DRI",
+      "company": "Darden Restaurants",
+      "reason": "Higher (~3-6%) after fiscal Q2 results despite mixed report",
+      "category": "earnings",
       "sources": [
-        "Seeking Alpha"
+        "CNBC",
+        "Zacks"
       ]
     },
     {
-      "ticker": "MRK",
-      "company": "Merck",
-      "reason": "Named in Dec 17 Seeking Alpha stocks-to-watch list alongside Moderna (cancer vaccine partner); specific catalyst not verified",
-      "category": "news",
+      "ticker": "GEV",
+      "company": "GE Vernova",
+      "reason": "Citi upgrade and dividend doubled",
+      "category": "upgrade",
       "sources": [
-        "Seeking Alpha"
+        "Unusual Whales",
+        "CNBC"
       ]
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "reason": "Named in Dec 17 Seeking Alpha stocks-to-watch list; specific catalyst not verified",
-      "category": "news",
+      "ticker": "OKTA",
+      "company": "Okta",
+      "reason": "Up ~6.4% to ~$226 after Wells Fargo raised target to $245 in 2027 software outlook",
+      "category": "upgrade",
       "sources": [
-        "Seeking Alpha"
+        "GuruFocus"
       ]
     },
     {
-      "ticker": "XOM",
-      "company": "Exxon Mobil",
-      "reason": "In focus in Benzinga Dec 17 premarket report; specific catalyst not verified",
+      "ticker": "STT",
+      "company": "State Street",
+      "reason": "BMO downgraded to Market Perform on weaker servicing sales wins",
+      "category": "downgrade",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "STLA",
+      "company": "Stellantis",
+      "reason": "JPMorgan downgraded to Underweight; shares down ~4-5% premarket",
+      "category": "downgrade",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "NVO",
+      "company": "Novo Nordisk",
+      "reason": "FDA approval for next-generation obesity treatment Glemway; shares up ~1.3% premarket",
       "category": "news",
       "sources": [
-        "Benzinga"
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "WFC",
+      "company": "Wells Fargo",
+      "reason": "Oppenheimer upgraded to Outperform (with Citigroup); bank upgrades also hit GS and MS",
+      "category": "upgrade",
+      "sources": [
+        "CNBC",
+        "Unusual Whales"
       ]
     }
   ]
