@@ -1,40 +1,11 @@
 {
-  "report_date": "2026-12-17",
+  "report_date": "2026-12-18",
   "batch": 3,
   "stocks": [
-    {
-      "ticker": "AMZN",
-      "company": "Amazon.com, Inc.",
-      "discussion_driver": "Amazon was named in Dec 17 stocks-to-watch lists; a specific catalyst was not verified. Recent news flow includes Wells Fargo raising its target to $360 from $326 (Overweight) on Dec 14 and continued AWS/AI demand optimism, against AI-financing concerns weighing on tech. Price data is as of the Dec 11 close; Dec 15-17 closes could not be found.",
-      "bull_case": ["AWS growth driven by AI demand, with multiple analysts (Wells Fargo, Citi, JPMorgan, Evercore) raising or reiterating targets", "Profitability upside from retail/advertising margin expansion; consensus is heavily Buy-rated"],
-      "bear_case": ["AI capex and financing concerns have pressured large-cap tech", "Stock trades well below its 52-week high and near its 50-day average, with broad market volatility"],
-      "recommendation": "Buy",
-      "current_price": "$252.39 (Dec 11 close)",
-      "price_target": "$326.65 (+29.4%)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "-12.1% below high ($287.20)",
-      "analyst_rating": "Strong Buy",
-      "sector": "Consumer Discretionary - E-commerce/Cloud",
-      "sources": ["Seeking Alpha", "24/7 Wall St.", "Gotrade", "Longbridge", "Yahoo Finance"],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "XOM",
-      "company": "Exxon Mobil Corporation",
-      "discussion_driver": "Exxon was in focus in Benzinga's Dec 17 premarket report; a specific catalyst was not verified. Shares fell about 5% on Dec 11 as oil prices dropped, while Scotiabank initiated at Sector Outperform ($188 target) on Dec 14 and Morgan Stanley kept Overweight with a $182 target. Price data is as of Dec 11; later closes were not found.",
-      "bull_case": ["Analysts including Scotiabank and Morgan Stanley see roughly 19-24% upside with Overweight/Outperform ratings", "Stock is up strongly year over year with a large integrated, cash-generative portfolio"],
-      "bear_case": ["Sensitivity to falling oil prices, as seen in the sharp Dec 11 drop", "Wall Street is split, with some analysts (e.g. Citi) at Neutral and consensus targets that vary widely"],
-      "recommendation": "Hold",
-      "current_price": "$152.54 (Dec 11 close)",
-      "price_target": "$166.69 (+9.3%)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "-19.1% below high ($188.50)",
-      "analyst_rating": "Buy",
-      "sector": "Energy - Integrated Oil & Gas",
-      "sources": ["Benzinga", "TIKR", "Schwab", "Money365"],
-      "price_history_5d": []
-    }
+    {"ticker":"OKTA","company":"Okta","discussion_driver":"Okta rallied about 5-6% to roughly $224 after Wells Fargo raised its target to $245 in a 2027 software outlook, lifting cybersecurity peers. The stock recently set a new 52-week high after other analyst upgrades.","bull_case":["Multiple Street targets sit above the current price (Jefferies $260, Morgan Stanley $245)","Sector momentum in cybersecurity and identity software"],"bear_case":["Trades above the ~$209 consensus target after a big run-up","Elevated trailing P/E (~96) leaves little room for execution misses"],"recommendation":"Hold","current_price":"$223.98","price_target":"$208.85 (-6.8%)","pe_ratio":"96.6","rsi":"N/A","vs_52wk_high":"-8.6% below high ($244.99)","analyst_rating":"Buy","sector":"Technology - Identity Security Software","sources":["GuruFocus","Seeking Alpha","MarketBeat"],"price_history_5d":[]},
+    {"ticker":"STT","company":"State Street","discussion_driver":"BMO Capital downgraded State Street to Market Perform from Outperform and cut its target to $165 from $185. BMO cited servicing sales wins tracking below plan and elevated equity exposure in assets under custody.","bull_case":["Consensus target (~$195) implies meaningful upside from current levels","KBW raised its target to $230 citing buybacks"],"bear_case":["Servicing sales wins are tracking below plan again","Fee revenue is sensitive to equity market exposure in custody assets"],"recommendation":"Hold","current_price":"$154.72","price_target":"$195.20 (+26.2%)","pe_ratio":"N/A","rsi":"N/A","vs_52wk_high":"N/A","analyst_rating":"Buy","sector":"Financials - Asset Servicing","sources":["CNBC","Investing.com","MarketBeat","GuruFocus"],"price_history_5d":[]},
+    {"ticker":"STLA","company":"Stellantis","discussion_driver":"JPMorgan downgraded Stellantis to Underweight from Neutral and cut its target to EUR 2 from EUR 6, sending shares down about 5%. The bank expects 2027 to be a transitional year with North American plant idling and cut its EPS forecasts by roughly 18%.","bull_case":["Roughly EUR 43B in industrial liquidity at end of Q3 2026","Stock is near its 52-week low, so a turnaround could bring a sharp rebound"],"bear_case":["Planned North American plant idling and cost savings offset by supplier payments and inflation","Wave of downgrades (UBS Sell, Barclays Underweight, JPMorgan Underweight)"],"recommendation":"Sell","current_price":"$2.76","price_target":"N/A","pe_ratio":"N/A","rsi":"N/A","vs_52wk_high":"N/A (near 52-week low of $2.70)","analyst_rating":"Sell","sector":"Consumer Discretionary - Automobiles","sources":["CNBC","Yahoo Finance","GuruFocus","MarketBeat"],"price_history_5d":[]},
+    {"ticker":"NVO","company":"Novo Nordisk","discussion_driver":"Novo Nordisk received FDA approval for its next-generation obesity treatment Glemway, per CNBC, and shares rose about 1.3% premarket. The approval could not be independently confirmed in follow-up searches.","bull_case":["New obesity treatment approval widens the product pipeline","Consensus target implies about 10% upside"],"bear_case":["Analyst sentiment mixed, with Morgan Stanley at Underweight and BMO at Market Perform","Competition in the obesity drug market and target cuts"],"recommendation":"Hold","current_price":"$38.29","price_target":"$42.33 (+10.6%)","pe_ratio":"N/A","rsi":"N/A","vs_52wk_high":"N/A","analyst_rating":"Hold","sector":"Healthcare - Pharmaceuticals","sources":["CNBC","StockAnalysis","Benzinga"],"price_history_5d":[]},
+    {"ticker":"WFC","company":"Wells Fargo","discussion_driver":"Oppenheimer upgraded Wells Fargo to Outperform from Perform with a $105 target as part of a bank-sector upgrade that also covered Citigroup. Bank stocks bounced after a record losing streak made valuations cheap.","bull_case":["Consensus target (~$97) and Oppenheimer's $105 imply significant upside","Commercial banking mix and cheap valuations after the sector selloff"],"bear_case":["Oppenheimer warns trading profits may be unsustainably high","Bank stocks just endured a record losing streak, so volatility remains elevated"],"recommendation":"Buy","current_price":"$77.67","price_target":"$97.00 (+24.9%)","pe_ratio":"N/A","rsi":"N/A","vs_52wk_high":"N/A","analyst_rating":"Buy","sector":"Financials - Banks","sources":["CNBC","Unusual Whales","GuruFocus","MarketBeat"],"price_history_5d":[]}
   ]
 }
