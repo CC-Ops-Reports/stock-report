@@ -2,355 +2,375 @@
 
 <div style="display:flex;gap:0.5rem;justify-content:center;margin:0.5rem 0 1.5rem;flex-wrap:wrap;"><a href="leaderboard.html" style="display:inline-flex;align-items:center;gap:0.4rem;background:#0f1729;color:white;padding:0.45rem 0.9rem;border-radius:6px;font-weight:500;font-size:0.82rem;text-decoration:none;letter-spacing:0.01em;">📊 Leaderboard</a><a href="tracker.html" style="display:inline-flex;align-items:center;gap:0.4rem;background:#0f1729;color:white;padding:0.45rem 0.9rem;border-radius:6px;font-weight:500;font-size:0.82rem;text-decoration:none;letter-spacing:0.01em;">📈 Tracker</a><a href="estimator.html" style="display:inline-flex;align-items:center;gap:0.4rem;background:#0f1729;color:white;padding:0.45rem 0.9rem;border-radius:6px;font-weight:500;font-size:0.82rem;text-decoration:none;letter-spacing:0.01em;">💰 Estimator</a></div>
 
-**DATE:** 2026-12-18
+**DATE:** 2026-12-21
 **TOTAL STOCKS TRACKED:** 15
 **MARKET TONE:** Bullish
-**KEY THEMES:** Quadruple witching (record ~$7.6-9T expiry) and third straight rally, S&P 500 back above 7,300, Quantum computing surge on JPMorgan post-quantum encryption timeline and reported US-China chip export easing, Cybersecurity rally; Micron falls on export-control/China demand warning despite record earnings; Nike hits multi-year lows
+**KEY THEMES:** Anthropic joins Nasdaq-100, CoreWeave removed, Alphabet Gemini Helium AI model rally, Nuclear/SMR power deals (Vistra, X-Energy, Amazon), M&A: Capital One/Cars.com, Trane/Baltimore Aircoil, Pre-holiday rally; Trump calls for Fed cuts
 
-**S&P 500:** 7,301 (+1.46%) • **NASDAQ:** 24,888.18 (+1.91%)
+**S&P 500:** 7,349.16 (+0.66%) • **NASDAQ:** 25,017.28 (+0.52%)
 
 ---
 
-## MICRON TECHNOLOGY (MU) ⭐
+## ALPHABET (GOOGL) ⭐
 
-**Discussion Driver:** Fell roughly 6-8% after record earnings as the outlook flagged export controls, softer China demand and data-center rules; Wells Fargo cut to Hold per the scan. Web research could not independently confirm the post-earnings close or the Wells Fargo move.
+**Discussion Driver:** Shares rose roughly 4% after the launch of the Gemini Helium AI model, lifting the Nasdaq at midday. Analyst targets have been trending to record highs on AI and cloud momentum. Live price data could not be verified for this run.
 
 **Bull Case:**
-- Record earnings and strong AI/HBM memory demand
-- Wall Street consensus is overwhelmingly Buy (44 of ~48 analysts Buy/Strong Buy, none Sell as of mid-Dec)
+- Gemini model launches reinforce Alphabet's position in frontier AI
+- Strong analyst consensus with targets clustering around $420-$430 and a Street-high near $515
 
 **Bear Case:**
-- Export controls and softer China demand flagged in the outlook
-- Analyst target cuts (e.g. Bernstein to $760, BNP Paribas downgrade to Neutral) and concerns hyperscaler orders are getting ahead of demand
+- Valuation has expanded after a big run; stock sensitive to AI sentiment shifts
+- Search and ad business faces AI-driven disruption and regulatory scrutiny
+
+**Recommendation:** Buy
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$428 consensus (older snapshot; unverified vs current price)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (52-wk high reported ~ $408.61 in a Sept 2026 snapshot)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#a7f3d0;color:#064e3b;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Strong Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Communication Services - Internet Content & Information</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,5.8 55.0,3.0 110.0,32.8 165.0,33.0 220.0,28.2" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="28.2" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-14.8% • 5 reports</div></div></div>
+
+**Sources:** CNBC, Motley Fool, TipRanks, Benzinga, Investing.com
+
+---
+
+## ANTHROPIC (ANT) ⭐
+
+**Discussion Driver:** Joined the Nasdaq-100 before the open on Dec 21 via the fast-entry rule, about a month after its IPO. Shares reportedly fell ~6-8% as index funds rebalanced. JPMorgan estimated more than $12B in passive demand, but only a small free float limits its index weight.
+
+**Bull Case:**
+- Index inclusion brings passive buying, liquidity and a firmer demand base
+- Leading frontier-AI franchise with strong growth profile
+
+**Bear Case:**
+- Volatile post-IPO trading, including trading below IPO price at points; lock-up/share unlock selling pressure
+- Small free float and index-entry 'sell the news' dynamics (e.g., SpaceX fell ~7% on its Nasdaq-100 entry)
+
+**Recommendation:** Speculative Buy
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#f1f5f9;color:#64748b;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">N/A</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Artificial Intelligence</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,26.7 55.0,33.0 110.0,30.6 165.0,19.9 220.0,3.0" fill="none" stroke="#065f46" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="3.0" r="2.2" fill="#065f46"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#065f46;font-weight:600;margin-top:0.15rem;">+33.0% • 5 reports</div></div></div>
+
+**Sources:** CNBC, Motley Fool, Bloomberg, Finimize
+
+---
+
+## COREWEAVE (CRWV) ⭐
+
+**Discussion Driver:** Removed from the Nasdaq-100 effective Dec 21 after roughly six months, replaced by Anthropic. Index deletion can create forced passive selling pressure.
+
+**Bull Case:**
+- Strong AI cloud demand and large contracted backlog
+- Wide analyst targets (consensus ~$134-$138 in Oct 2026 snapshots) imply significant upside
+
+**Bear Case:**
+- Index removal drives passive selling and near-term pressure
+- Heavy debt load and capex needs; customer concentration risk
 
 **Recommendation:** Hold
 
 **Metrics:**
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (last verified ~$740 on Dec 14, pre-earnings)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$1,394.58 avg (48 analysts, mid-Dec; % vs current N/A)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (record high ~$1,255 cited in Dec 2026 report)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Semiconductors</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,33.0 55.0,14.7 110.0,10.1 165.0,3.0 220.0,14.4" fill="none" stroke="#065f46" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="14.4" r="2.2" fill="#065f46"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#065f46;font-weight:600;margin-top:0.15rem;">+10.7% • 5 reports</div></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$134-$138 consensus (Oct 2026 snapshots; unverified vs current price)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (52-wk high reported ~ $141.79)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - AI Cloud Infrastructure</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,11.2 110.0,16.1 165.0,21.9 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-22.4% • 5 reports</div></div></div>
 
-**Sources:** CNBC, Motley Fool, 24/7 Wall St, Unusual Whales
+**Sources:** CNBC, StockAnalysis, Benzinga, 247WallSt
+
+---
+
+## CARS.COM (CARS)
+
+**Discussion Driver:** Jumped 30%+ after Capital One agreed to acquire Cars.com for $17.00 per share in cash (about $993M equity value) via a tender offer. Closing requires Canadian Competition Act clearance and a majority tender.
+
+**Bull Case:**
+- Definitive all-cash deal at $17.00/share with unanimous board backing
+- Limited downside while the deal is pending; merger-arb spread to $17
+
+**Bear Case:**
+- Upside is capped at the deal price
+- Regulatory or tender-condition failure could send shares back toward pre-deal levels (~$13 area)
+
+**Recommendation:** Hold
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$17.00 (cash deal price)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Communication Services - Internet Content / Auto Marketplace</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** SEC 8-K, Chartmill, Motley Fool
+
+---
+
+## CAPITAL ONE FINANCIAL (COF) ⭐
+
+**Discussion Driver:** Agreed to acquire Cars.com in an all-cash deal at $17.00/share (~$993M), extending its auto-finance franchise. The deal is small relative to Capital One's size.
+
+**Bull Case:**
+- Strengthens auto-lending ecosystem and data/customer funnel
+- Low forward P/E (~9x in one 2026 snapshot) and consensus targets ~$255-$275
+
+**Bear Case:**
+- Integration risk after the large Discover and Brex acquisitions
+- Consumer credit and macro uncertainty weigh on card lenders
+
+**Recommendation:** Buy
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$259-$275 consensus (older snapshots; unverified vs current price)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (52-wk high reported ~ $259.64)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Financial Services - Credit Services</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-0.1% • 2 reports</div></div></div>
+
+**Sources:** Motley Fool, Chartmill, SEC 8-K, Investing.com
+
+---
+
+## X-ENERGY (XE) ⭐
+
+**Discussion Driver:** Shares rose 6%+ on a plan with Vistra and Amazon for a 12-unit SMR facility at a Pennsylvania plant. The news reinforces demand for nuclear power for AI data centers.
+
+**Bull Case:**
+- Amazon-backed SMR developer with large-scale deployment plans tied to AI power demand
+- Majority Buy analyst ratings with consensus targets well above recent trading levels
+
+**Bear Case:**
+- Pre-revenue/early-stage nuclear technology with execution and licensing risk
+- Wide analyst dispersion (Piper Sandler Underweight, $9 target) and volatile post-IPO trading
+
+**Recommendation:** Speculative Buy
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (consensus ~$36-40 per some sources, unverified)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Energy - Nuclear / Small Modular Reactors</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** CNBC, StockAnalysis, Yahoo Finance, TipRanks
+
+---
+
+## VISTRA CORP. (VST) ⭐
+
+**Discussion Driver:** Rose nearly 7% on an Amazon energy/SMR partnership with X-Energy at a Pennsylvania plant. Market is rewarding independent power producers tied to AI data-center demand.
+
+**Bull Case:**
+- Amazon/SMR partnership strengthens long-term AI-driven power demand narrative
+- Consensus Buy with average targets ~$197-$230, above recent levels
+
+**Bear Case:**
+- Premium valuation (trailing P/E in the high 20s) leaves little room for error
+- Power-price and regulatory sensitivity; stock has been volatile over the past year
+
+**Recommendation:** Buy
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$230 consensus (StockAnalysis, % vs current N/A)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">27.2</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (52-wk high ~$219.82 per Google Finance)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Utilities - Independent Power Producers</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,18.0 73.3,3.0 146.7,33.0 220.0,29.8" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="29.8" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-11.2% • 4 reports</div></div></div>
+
+**Sources:** CNBC, Google Finance, StockAnalysis, MarketScreener
+
+---
+
+## VIKING THERAPEUTICS (VKTX) ⭐
+
+**Discussion Driver:** Fell ~15% premarket Monday; specific catalyst not confirmed in research. The stock has been under pressure from obesity-drug competition and a late-September equity/convertible offering.
+
+**Bull Case:**
+- Strong analyst support: ~16 of 17 Buy ratings with average target ~$92
+- Late-stage obesity pipeline with large market potential
+
+**Bear Case:**
+- Intensifying GLP-1 competition and pricing pressure (Truist cut target to $75)
+- Dilution from $500M offering and heavy recent share price decline
+
+**Recommendation:** Speculative Buy
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$92.19 avg (Google Finance snapshot, % vs current N/A)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (July 2026 high ~$42.79, unconfirmed as 52-wk high)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Healthcare - Biotechnology</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** CNBC, Google Finance, TipRanks, AAII
+
+---
+
+## TRANE TECHNOLOGIES (TT)
+
+**Discussion Driver:** Agreed to buy Baltimore Aircoil Company from Amsted for $6.75B, expanding its data-center and industrial cooling exposure.
+
+**Bull Case:**
+- Acquisition adds cooling capacity aligned with data-center demand
+- Consensus targets (~$524) sit above recent trading levels
+
+**Bear Case:**
+- Rich valuation (trailing P/E mid-30s)
+- Large $6.75B deal adds integration and leverage risk
+
+**Recommendation:** Hold
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$523.75 avg (Investing.com, July 2026; % vs current N/A)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">33.5</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (52-wk range $348.06-$505.87 per snapshot)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Industrials - Building Products / HVAC</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** Motley Fool, Investing.com, Fintel, Benzinga
+
+---
+
+## KNOT OFFSHORE PARTNERS (KNOP)
+
+**Discussion Driver:** Scan reported units up ~17% premarket on a $12.50/unit cash buyout offer from Knutsen NYK. Research found only a $10/unit offer from Oct 2025, with discussions terminated Mar 2026, so the $12.50 figure is unverified; a Dec 2026 proxy fight is ongoing.
+
+**Bull Case:**
+- Takeout interest from the sponsor could set a valuation floor
+- Contracted shuttle-tanker fleet provides income stability
+
+**Bear Case:**
+- Prior buyout talks collapsed in March 2026 (units fell ~9%)
+- Governance/proxy contest creates uncertainty; offer details unverified
+
+**Recommendation:** Hold
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#f1f5f9;color:#64748b;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">N/A</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Energy - Marine Shipping / Shuttle Tankers</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** Motley Fool, SEC 6-K, Business Wire, Seeking Alpha
 
 ---
 
 ## NIKE (NKE) ⭐
 
-**Discussion Driver:** Dropped ~6.6% to ~$31.75, a five-year low, after FQ2 results showed gross margin decline and persistent China weakness.
+**Discussion Driver:** Nike was flagged in the scan for a downgrade to Sell by Williams Trading with a $21 target, though I could not independently confirm that note. Other recent coverage shows a wave of target cuts and downgrades tied to a slower China and global turnaround, with the consensus at Hold.
 
 **Bull Case:**
-- Very depressed valuation after a ~75% drawdown from highs leaves room for a turnaround rerating
-- Cost-cutting and China reset efforts could improve margins if sales stabilize
+- Turnaround and cost-cutting story could recover if China stabilizes
+- Heavily de-rated stock leaves room for upside if execution improves
 
 **Bear Case:**
-- Gross margin pressure and ongoing sales declines
-- Persistent China weakness and a multi-quarter reset; repeated analyst target cuts
+- Analysts keep cutting targets as the recovery timeline extends
+- China weakness and margin pressure persist
 
 **Recommendation:** Hold
 
 **Metrics:**
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$31.75 (per scan)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (recent cuts: BofA $24, Wells Fargo $30; dates unverified)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Consumer Cyclical - Footwear & Accessories</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,7.4 55.0,24.0 110.0,18.2 165.0,3.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-10.8% • 5 reports</div></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Consumer Discretionary - Apparel & Footwear</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,7.4 55.0,24.0 110.0,18.2 165.0,3.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-10.8% • 5 reports</div></div></div>
 
-**Sources:** CNBC, Investing.com, Stocktwits
-
----
-
-## BLACKBERRY (BB) ⭐
-
-**Discussion Driver:** Rose roughly 10-14% intraday to its highest since 2021 after earnings and a raised full-year outlook on QNX software growth (per scan; December 2026 coverage not found in web search).
-
-**Bull Case:**
-- QNX automotive software growth with record revenue and raised guidance
-- Improving profitability and cybersecurity/IoT momentum
-
-**Bear Case:**
-- Small-cap volatility after a sharp run to multi-year highs
-- Consensus was only Hold with targets that lagged the price (June 2026 data)
-
-**Recommendation:** Speculative Buy
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Software</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
-
-**Sources:** Motley Fool, Yahoo Finance, StockAnalysis
+**Sources:** TipRanks, Benzinga, Stocktwits
 
 ---
 
-## CROWDSTRIKE (CRWD) ⭐
+## DOLLAR GENERAL (DG) ⭐
 
-**Discussion Driver:** Up ~5.8% to ~$255 as cybersecurity stocks rallied; early-December target hikes cited post-quantum encryption themes and the Zscaler integration.
+**Discussion Driver:** Dollar General was upgraded to Buy, with the scan citing Stifel (PT $170). Searches also showed a Citi upgrade to Buy with a $165 target on Dec 17 and Piper Sandler at $170 in November, reflecting turnaround momentum.
 
 **Bull Case:**
-- Multiple December target raises to $281-$300 (Mizuho, Wedbush, Piper Sandler, Jefferies, BTIG, KeyBanc)
-- Sector tailwind from cybersecurity rally and AI/platform expansion
+- Turnaround momentum and self-help initiatives driving earnings
+- Multiple analysts raising targets as trade-down shoppers support traffic
 
 **Bear Case:**
-- Premium valuation relative to software peers
-- Stock is well below the prior year's highs and sensitive to software sector sentiment
+- Stock trades near the consensus target, limiting upside
+- Low-income consumer pressure and execution risk
 
 **Recommendation:** Buy
 
 **Metrics:**
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$255 (per scan)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$260.00 median (41 analysts, Quiver) (+2.0%); recent raises to $300</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Cybersecurity</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,33.0 55.0,31.3 110.0,19.5 165.0,3.0 220.0,10.6" fill="none" stroke="#065f46" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="10.6" r="2.2" fill="#065f46"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#065f46;font-weight:600;margin-top:0.15rem;">+24.0% • 5 reports</div></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$141.21</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$143.65 (+1.7%)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Consumer Staples - Discount Retail</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,33.0 55.0,28.9 110.0,18.8 165.0,11.9 220.0,3.0" fill="none" stroke="#065f46" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="3.0" r="2.2" fill="#065f46"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#065f46;font-weight:600;margin-top:0.15rem;">+34.4% • 5 reports</div></div></div>
 
-**Sources:** Investing.com, Motley Fool, Stocktwits, Quiver Quantitative
+**Sources:** Benzinga, TipRanks, Financial Modeling Prep
 
 ---
 
-## RIGETTI COMPUTING (RGTI) ⭐
+## CUBESMART (CUBE)
 
-**Discussion Driver:** Surged ~17% as the quantum computing rally extended on a JPMorgan post-quantum encryption target and US-China chip export reports (per scan; not independently confirmed).
+**Discussion Driver:** The scan lists an upgrade to Outperform by Mizuho (PT $47 from $41). I could not confirm this; Mizuho's last confirmed action was a Neutral-rated target cut to $41 in September.
 
 **Bull Case:**
-- Quantum sector momentum and heavy retail/analyst attention
-- Analyst consensus Buy with targets well above recent trading levels (e.g. Cantor Fitzgerald $30 in Dec)
+- Potential recovery in self-storage demand
+- Several analysts rate it Outperform, with targets up to $47
 
 **Bear Case:**
-- Pre-revenue-scale business with heavy losses and dilution risk
-- Extreme volatility; sector rallies have repeatedly reversed
+- Elevated mortgage rates keep housing-related storage demand muted
+- Consensus rating is Hold
+
+**Recommendation:** Hold
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$43.33 (consensus; % vs current N/A)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Real Estate - Self-Storage REIT</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** Benzinga, MarketBeat, TipRanks
+
+---
+
+## PERSHING SQUARE (PS)
+
+**Discussion Driver:** The scan reports a Citi upgrade to Buy from Sell with a $45 target. I could not confirm the upgrade; earlier coverage shows Citi moving from Buy to Neutral to Sell ($45 target) and BofA cutting to Underperform with a $38 target.
+
+**Bull Case:**
+- Citi now reportedly at Buy with a $45 target
+- Strong asset-management model per initiating analysts
+
+**Bear Case:**
+- Valuation concerns prompted downgrades from Citi and BofA
+- Shares fell sharply from the October peak
+
+**Recommendation:** Hold
+
+**Metrics:**
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$45.00 (Citi; % vs current N/A)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Financials - Asset Management</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><div style="height:36px;display:flex;align-items:center;color:#cbd5e1;font-size:0.7rem;font-style:italic;">Insufficient history</div></div></div>
+
+**Sources:** Benzinga, Motley Fool, TIKR
+
+---
+
+## NEBIUS GROUP (NBIS) ⭐
+
+**Discussion Driver:** Nebius has faced analyst downgrades, including Baird cutting to Neutral with a $110 target (from $200) on Dec 16 over funding risk and Vineland data-center delays, and a Seeking Alpha Sell. Canaccord initiated at Buy with a $190 target on Dec 9.
+
+**Bull Case:**
+- Canaccord initiated at Buy with a $190 target
+- AI infrastructure demand supports capacity growth
+
+**Bear Case:**
+- Funding challenges could affect 2027 plans
+- Data-center delays and weaker neocloud spending forecasts
 
 **Recommendation:** Speculative Buy
 
 **Metrics:**
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (~$15.76 as of Sep 20, 2026)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$30.00 (Cantor Fitzgerald, Dec 2026); consensus avg ~$28.81 (Sep)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Quantum Computing</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,4.3 110.0,20.5 165.0,31.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-41.7% • 5 reports</div></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - AI Cloud Infrastructure</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,3.1 110.0,18.3 165.0,20.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-34.4% • 5 reports</div></div></div>
 
-**Sources:** Finexus, Motley Fool, Investing.com
-
----
-
-## IONQ (IONQ) ⭐
-
-**Discussion Driver:** IonQ gained roughly 11% as quantum computing stocks rallied together. The move looks sector-driven rather than company-specific, and the stock remains well below its earlier highs.
-
-**Bull Case:**
-- Wall Street targets are well above recent trading levels (consensus roughly $69-$79, Jefferies $100)
-- Leading publicly traded pure-play in trapped-ion quantum computing with strong sector momentum
-
-**Bear Case:**
-- Unprofitable with no meaningful P/E and heavy cash burn
-- Highly volatile and sentiment-driven; quantum rallies have reversed quickly
-
-**Recommendation:** Speculative Buy
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$68.79 consensus (MarketScreener); N/A vs current</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Quantum Computing</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,21.7 110.0,32.5 165.0,23.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-30.4% • 5 reports</div></div></div>
-
-**Sources:** MarketScreener, TipRanks, Benzinga, Finexus, Motley Fool
-
----
-
-## D-WAVE QUANTUM (QBTS) ⭐
-
-**Discussion Driver:** D-Wave rose about 10-12% in the broad quantum stock rally. Shares are still down roughly 70% from their 52-week high, so the bounce comes off a deeply depressed base.
-
-**Bull Case:**
-- Average analyst target (~$24) implies large upside from ~$9
-- Commercial quantum annealing products and strong analyst support (Rosenblatt Buy, $30 target)
-
-**Bear Case:**
-- Stock down ~71% from its 52-week high; momentum has been sharply negative
-- Unprofitable with a speculative valuation that depends on sector sentiment
-
-**Recommendation:** Speculative Buy
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$9.24 (Dec 10 per TIKR; not confirmed for Dec 18)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$24.00 (+159.7% vs $9.24)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">-71.5% below high ($32.39)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Quantum Computing</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,6.2 110.0,8.2 165.0,20.6 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-68.6% • 5 reports</div></div></div>
-
-**Sources:** TIKR, Tickeron, Finexus
-
----
-
-## CARNIVAL CORPORATION (CCL) ⭐
-
-**Discussion Driver:** Carnival rose about 7% after beating adjusted EPS estimates (24c vs 22c) and raising its dividend. Investors are reading the results as confirmation of strong cruise demand and bookings.
-
-**Bull Case:**
-- EPS beat and dividend increase signal strong cash generation and confidence
-- Consensus target (~$34) sits above recent levels, with a Buy consensus
-
-**Bear Case:**
-- Heavy debt load and sensitivity to fuel costs and consumer spending
-- Record bookings raise the bar for future results
-
-**Recommendation:** Buy
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$29.46 (Dec 12, pre-earnings; not post-earnings)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$34.04 (+15.5% vs $29.46)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Consumer Cyclical - Travel Services (Cruise Lines)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,30.2 110.0,33.0 165.0,33.0 220.0,10.7" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="10.7" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-4.8% • 5 reports</div></div></div>
-
-**Sources:** CNBC, Zacks, Barchart, TipRanks
-
----
-
-## DARDEN RESTAURANTS (DRI) ⭐
-
-**Discussion Driver:** Darden traded higher (about 3-6%) after fiscal Q2 results, even though the report was mixed. Investors appear to have welcomed the outlook and results being less bad than feared.
-
-**Bull Case:**
-- Diversified restaurant portfolio (Olive Garden, LongHorn) with steady cash flow
-- Analyst consensus target (~$228) above recent trading levels with mostly Buy ratings
-
-**Bear Case:**
-- Mixed quarterly results and cost pressures on margins
-- Consumer pullback on dining out could hurt traffic
-
-**Recommendation:** Hold
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$228.54 consensus (Investing.com); N/A vs current</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Consumer Cyclical - Restaurants</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,33.0 220.0,3.0" fill="none" stroke="#065f46" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="3.0" r="2.2" fill="#065f46"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#065f46;font-weight:600;margin-top:0.15rem;">+10.9% • 2 reports</div></div></div>
-
-**Sources:** CNBC, Zacks, Investing.com
-
----
-
-## GE VERNOVA (GEV) ⭐
-
-**Discussion Driver:** Citi upgraded GE Vernova to Buy from Neutral on Dec 14 with a $988 target, saying the stock discounts materially slower growth. The company also doubled its dividend.
-
-**Bull Case:**
-- Citi sees roughly 36-44% upside to its $988 target
-- Strong AI-driven power demand and large turbine backlog; dividend doubled
-
-**Bear Case:**
-- Stock is ~38% below its record close amid pressure on AI-related names
-- Redburn warns gas turbine supply may exceed demand (target cut to $590)
-
-**Recommendation:** Buy
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">~$726.59 (Dec 14 per reports; not confirmed for Dec 18)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$988.00 (+36.0% vs $726.59)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">-38.2% below record close ($1,174.86)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Industrials - Power Generation Equipment</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,18.0 110.0,26.4 165.0,23.9 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-20.9% • 5 reports</div></div></div>
-
-**Sources:** TIKR, 247WallSt, TipRanks, Unusual Whales, CNBC
-
----
-
-## OKTA (OKTA) ⭐
-
-**Discussion Driver:** Okta rallied about 5-6% to roughly $224 after Wells Fargo raised its target to $245 in a 2027 software outlook, lifting cybersecurity peers. The stock recently set a new 52-week high after other analyst upgrades.
-
-**Bull Case:**
-- Multiple Street targets sit above the current price (Jefferies $260, Morgan Stanley $245)
-- Sector momentum in cybersecurity and identity software
-
-**Bear Case:**
-- Trades above the ~$209 consensus target after a big run-up
-- Elevated trailing P/E (~96) leaves little room for execution misses
-
-**Recommendation:** Hold
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$223.98</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$208.85 (-6.8%)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">96.6</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">-8.6% below high ($244.99)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Technology - Identity Security Software</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,33.0 55.0,22.9 110.0,13.0 165.0,11.2 220.0,3.0" fill="none" stroke="#065f46" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="3.0" r="2.2" fill="#065f46"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#065f46;font-weight:600;margin-top:0.15rem;">+29.4% • 5 reports</div></div></div>
-
-**Sources:** GuruFocus, Seeking Alpha, MarketBeat
-
----
-
-## STATE STREET (STT) ⭐
-
-**Discussion Driver:** BMO Capital downgraded State Street to Market Perform from Outperform and cut its target to $165 from $185. BMO cited servicing sales wins tracking below plan and elevated equity exposure in assets under custody.
-
-**Bull Case:**
-- Consensus target (~$195) implies meaningful upside from current levels
-- KBW raised its target to $230 citing buybacks
-
-**Bear Case:**
-- Servicing sales wins are tracking below plan again
-- Fee revenue is sensitive to equity market exposure in custody assets
-
-**Recommendation:** Hold
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$154.72</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$195.20 (+26.2%)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Financials - Asset Servicing</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-16.0% • 2 reports</div></div></div>
-
-**Sources:** CNBC, Investing.com, MarketBeat, GuruFocus
-
----
-
-## STELLANTIS (STLA) ⭐
-
-**Discussion Driver:** JPMorgan downgraded Stellantis to Underweight from Neutral and cut its target to EUR 2 from EUR 6, sending shares down about 5%. The bank expects 2027 to be a transitional year with North American plant idling and cut its EPS forecasts by roughly 18%.
-
-**Bull Case:**
-- Roughly EUR 43B in industrial liquidity at end of Q3 2026
-- Stock is near its 52-week low, so a turnaround could bring a sharp rebound
-
-**Bear Case:**
-- Planned North American plant idling and cost savings offset by supplier payments and inflation
-- Wave of downgrades (UBS Sell, Barclays Underweight, JPMorgan Underweight)
-
-**Recommendation:** Sell
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$2.76</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A (near 52-week low of $2.70)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fee2e2;color:#991b1b;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Sell</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Consumer Discretionary - Automobiles</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-10.1% • 2 reports</div></div></div>
-
-**Sources:** CNBC, Yahoo Finance, GuruFocus, MarketBeat
-
----
-
-## NOVO NORDISK (NVO) ⭐
-
-**Discussion Driver:** Novo Nordisk received FDA approval for its next-generation obesity treatment Glemway, per CNBC, and shares rose about 1.3% premarket. The approval could not be independently confirmed in follow-up searches.
-
-**Bull Case:**
-- New obesity treatment approval widens the product pipeline
-- Consensus target implies about 10% upside
-
-**Bear Case:**
-- Analyst sentiment mixed, with Morgan Stanley at Underweight and BMO at Market Perform
-- Competition in the obesity drug market and target cuts
-
-**Recommendation:** Hold
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$38.29</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$42.33 (+10.6%)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#fef3c7;color:#92400e;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Hold</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Healthcare - Pharmaceuticals</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 73.3,33.0 146.7,9.8 220.0,31.1" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="31.1" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-11.8% • 4 reports</div></div></div>
-
-**Sources:** CNBC, StockAnalysis, Benzinga
-
----
-
-## WELLS FARGO (WFC) ⭐
-
-**Discussion Driver:** Oppenheimer upgraded Wells Fargo to Outperform from Perform with a $105 target as part of a bank-sector upgrade that also covered Citigroup. Bank stocks bounced after a record losing streak made valuations cheap.
-
-**Bull Case:**
-- Consensus target (~$97) and Oppenheimer's $105 imply significant upside
-- Commercial banking mix and cheap valuations after the sector selloff
-
-**Bear Case:**
-- Oppenheimer warns trading profits may be unsustainably high
-- Bank stocks just endured a record losing streak, so volatility remains elevated
-
-**Recommendation:** Buy
-
-**Metrics:**
-
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.55rem;margin:0.75rem 0 1rem;"><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Current Price</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$77.67</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Target</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">$97.00 (+24.9%)</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">RSI</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">P/E Ratio</div><div style="font-family:'JetBrains Mono',monospace;font-size:1.05rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">vs 52-Wk High</div><div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;font-weight:600;color:#0f1729;margin-top:0.25rem;">N/A</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Analyst Rating</div><div style="margin-top:0.25rem;"><span style="background:#d1fae5;color:#065f46;padding:0.2rem 0.6rem;border-radius:4px;font-size:0.78rem;font-weight:600;font-family:'Inter',sans-serif;letter-spacing:0.02em;">Buy</span></div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Sector</div><div style="font-size:0.85rem;font-weight:500;color:#475569;margin-top:0.25rem;">Financials - Banks</div></div><div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:0.65rem 0.85rem;grid-column:span 2;"><div style="font-size:0.68rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em;font-weight:500;">Price Trend</div><svg width="220" height="36" viewBox="0 0 220 36" style="display:block;"><polyline points="0.0,3.0 55.0,16.8 110.0,4.7 165.0,20.5 220.0,33.0" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="220.0" cy="33.0" r="2.2" fill="#991b1b"/></svg><div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:#991b1b;font-weight:600;margin-top:0.15rem;">-8.7% • 5 reports</div></div></div>
-
-**Sources:** CNBC, Unusual Whales, GuruFocus, MarketBeat
+**Sources:** Stocktwits, TIKR, Unusual Whales, Benzinga
 
 ---
 
 ## DAILY INSIGHTS
 
-- **Most Bullish Sector:** Technology - Quantum Computing
-- **Most Bearish Sector:** Technology - Semiconductors
-- **Most Mentioned Stock:** IONQ — appeared in 5 sources
+- **Most Bullish Sector:** Communication Services - Internet Content & Information
+- **Most Bearish Sector:** Technology - AI Cloud Infrastructure
+- **Most Mentioned Stock:** GOOGL — appeared in 5 sources
 - **Sentiment Shift:** Market tone is Bullish
 
 ---
 
 ## REPORT ARCHIVE
+
+### 2026-12-21 | Bullish | Anthropic joins Nasdaq-100, CoreWeave removed, Alphabet Gemini Helium AI model rally, Nuclear/SMR power deals (Vistra, X-Energy, Amazon), M&A: Capital One/Cars.com, Trane/Baltimore Aircoil, Pre-holiday rally; Trump calls for Fed cuts
+
+| Stock | Rec | Price | Target | vs 52-Wk High |
+|-------|-----|-------|--------|---------------|
+| GOOGL ⭐ | Buy | N/A | ~$428 consensus (older snapshot; unverified vs current price) | N/A (52-wk high reported ~ $408.61 in a Sept 2026 snapshot) |
+| ANT ⭐ | Spec. Buy | N/A | N/A | N/A |
+| CRWV ⭐ | Hold | N/A | ~$134-$138 consensus (Oct 2026 snapshots; unverified vs current price) | N/A (52-wk high reported ~ $141.79) |
+| CARS | Hold | N/A | $17.00 (cash deal price) | N/A |
+| COF ⭐ | Buy | N/A | ~$259-$275 consensus (older snapshots; unverified vs current price) | N/A (52-wk high reported ~ $259.64) |
+| XE ⭐ | Spec. Buy | N/A | N/A (consensus ~$36-40 per some sources, unverified) | N/A |
+| VST ⭐ | Buy | N/A | ~$230 consensus (StockAnalysis, % vs current N/A) | N/A (52-wk high ~$219.82 per Google Finance) |
+| VKTX ⭐ | Spec. Buy | N/A | $92.19 avg (Google Finance snapshot, % vs current N/A) | N/A (July 2026 high ~$42.79, unconfirmed as 52-wk high) |
+| TT | Hold | N/A | ~$523.75 avg (Investing.com, July 2026; % vs current N/A) | N/A (52-wk range $348.06-$505.87 per snapshot) |
+| KNOP | Hold | N/A | N/A | N/A |
+| NKE ⭐ | Hold | N/A | N/A | N/A |
+| DG ⭐ | Buy | $141.21 | $143.65 (+1.7%) | N/A |
+| CUBE | Hold | N/A | $43.33 (consensus; % vs current N/A) | N/A |
+| PS | Hold | N/A | $45.00 (Citi; % vs current N/A) | N/A |
+| NBIS ⭐ | Spec. Buy | N/A | N/A | N/A |
 
 ### 2026-12-18 | Bullish | Quadruple witching (record ~$7.6-9T expiry) and third straight rally, S&P 500 back above 7,300, Quantum computing surge on JPMorgan post-quantum encryption timeline and reported US-China chip export easing, Cybersecurity rally; Micron falls on export-control/China demand warning despite record earnings; Nike hits multi-year lows
 
