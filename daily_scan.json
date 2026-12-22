@@ -1,164 +1,110 @@
 {
-  "report_date": "2026-12-21",
-  "market_tone": "Bullish",
+  "report_date": "2026-12-22",
+  "market_tone": "Mixed",
   "key_themes": [
-    "Anthropic joins Nasdaq-100, CoreWeave removed",
-    "Alphabet Gemini Helium AI model rally",
-    "Nuclear/SMR power deals (Vistra, X-Energy, Amazon)",
-    "M&A: Capital One/Cars.com, Trane/Baltimore Aircoil",
-    "Pre-holiday rally; Trump calls for Fed cuts"
+    "China chip export restrictions bill hits AI/semiconductor stocks",
+    "Activist investors (Elliott, Hestia) driving single-stock moves",
+    "Index rebalancing: GM joins Nasdaq-100",
+    "Crypto-linked stocks weak as bitcoin slides"
   ],
   "sp500": {
-    "value": "7,349.16",
-    "change": "+0.66%"
+    "value": "N/A (close not verified)",
+    "change": "~+0.6% (one unverified report)"
   },
   "nasdaq": {
-    "value": "25,017.28",
-    "change": "+0.52%"
+    "value": "N/A (close not verified)",
+    "change": "N/A"
   },
   "stocks": [
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "reason": "Up ~4% after launch of Gemini Helium AI model; lifted Nasdaq at midday",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Motley Fool",
-        "TipRanks"
-      ]
-    },
-    {
-      "ticker": "ANT",
-      "company": "Anthropic",
-      "reason": "Joined Nasdaq-100 before the open Dec 21 via fast entry; shares fell ~6-8% as index funds rebalanced",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "company": "CoreWeave",
-      "reason": "Removed from Nasdaq-100 effective Dec 21 after six months, replaced by Anthropic",
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "reason": "Fell ~4.6% on Congress passing tighter China advanced-chip export limits plus an S&P Global credit rating downgrade",
       "category": "sector",
       "sources": [
-        "CNBC",
-        "StockAnalysis"
-      ]
-    },
-    {
-      "ticker": "CARS",
-      "company": "Cars.com",
-      "reason": "Jumped 30%+ on cash acquisition by Capital One Financial",
-      "category": "news",
-      "sources": [
-        "Chartmill",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "COF",
-      "company": "Capital One Financial",
-      "reason": "Agreed to acquire Cars.com in cash deal",
-      "category": "news",
-      "sources": [
         "Motley Fool",
-        "Chartmill"
+        "Seeking Alpha"
       ]
     },
     {
-      "ticker": "XE",
-      "company": "X-Energy",
-      "reason": "Up 6%+ on plan with Vistra and Amazon for 12-unit SMR facility at Pennsylvania plant",
+      "ticker": "CDNS",
+      "company": "Cadence Design Systems",
+      "reason": "Dropped ~13.9% in the chip-sector selloff tied to China chip restrictions",
+      "category": "sector",
+      "sources": [
+        "Seeking Alpha"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "reason": "Down ~6.4% premarket on China chip export bill",
+      "category": "sector",
+      "sources": [
+        "Premarket Daily"
+      ]
+    },
+    {
+      "ticker": "ARM",
+      "company": "Arm Holdings",
+      "reason": "Down ~5.5% premarket on China chip export bill",
+      "category": "sector",
+      "sources": [
+        "Premarket Daily"
+      ]
+    },
+    {
+      "ticker": "FLO",
+      "company": "Flowers Foods",
+      "reason": "Surged ~16.9% after activist Hestia Capital pushed for board and strategy changes",
       "category": "news",
       "sources": [
-        "CNBC"
+        "Seeking Alpha"
       ]
     },
     {
-      "ticker": "VST",
-      "company": "Vistra",
-      "reason": "Up nearly 7% on Amazon energy/SMR partnership",
+      "ticker": "AMRZ",
+      "company": "Amrize",
+      "reason": "Rose ~4.8% after Elliott Management disclosed a stake",
       "category": "news",
       "sources": [
-        "CNBC",
-        "Motley Fool"
+        "Seeking Alpha"
       ]
     },
     {
-      "ticker": "VKTX",
-      "company": "Viking Therapeutics",
-      "reason": "Fell ~15% premarket Monday",
+      "ticker": "VOYG",
+      "company": "Voyager Technologies",
+      "reason": "Gained ~4.6% on a $160M NASA award",
       "category": "news",
       "sources": [
-        "CNBC"
+        "Seeking Alpha"
       ]
     },
     {
-      "ticker": "TT",
-      "company": "Trane Technologies",
-      "reason": "Agreed to buy Baltimore Aircoil Company from Amsted for $6.75B",
+      "ticker": "GM",
+      "company": "General Motors",
+      "reason": "Up ~7.4% after joining the Nasdaq-100",
       "category": "news",
       "sources": [
-        "Motley Fool"
+        "Motley Fool/aggregators"
       ]
     },
     {
-      "ticker": "KNOP",
-      "company": "KNOT Offshore Partners",
-      "reason": "Units up ~17% premarket on $12.50/unit cash buyout offer from Knutsen NYK",
+      "ticker": "MARA",
+      "company": "MARA Holdings",
+      "reason": "Fell ~9.3% as bitcoin dropped ~3.75%",
+      "category": "sector",
+      "sources": [
+        "Daily market report"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "company": "Coinbase Global",
+      "reason": "Reported up ~3.4% on the session despite bitcoin decline",
       "category": "news",
       "sources": [
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "NKE",
-      "company": "Nike",
-      "reason": "Downgraded to Sell from Hold by Williams Trading, PT $21 from $28",
-      "category": "downgrade",
-      "sources": [
-        "TipRanks",
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "DG",
-      "company": "Dollar General",
-      "reason": "Upgraded to Buy from Hold by Stifel, PT $170 from $145",
-      "category": "upgrade",
-      "sources": [
-        "Benzinga",
-        "TipRanks"
-      ]
-    },
-    {
-      "ticker": "CUBE",
-      "company": "CubeSmart",
-      "reason": "Upgraded to Outperform by Mizuho, PT $47 from $41",
-      "category": "upgrade",
-      "sources": [
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "PS",
-      "company": "Pershing Square",
-      "reason": "Upgraded to Buy from Sell by Citi, $45 target",
-      "category": "upgrade",
-      "sources": [
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "NBIS",
-      "company": "Nebius Group",
-      "reason": "Analyst downgrade reported Monday per Benzinga top-5 downgrades",
-      "category": "downgrade",
-      "sources": [
-        "Benzinga"
+        "Daily market report"
       ]
     }
   ]
