@@ -1,143 +1,128 @@
 {
-  "report_date": "2026-12-23",
+  "report_date": "2026-12-24",
   "market_tone": "Bullish",
   "key_themes": [
-    "Dow tops 50,000 as falling oil prices fuel holiday rebound",
-    "AI/chip stocks rebound after Dec 22 selloff",
-    "Rare-earth miners surge on report China weighing export restrictions",
-    "US-China trade truce extension late in session"
+    "Christmas Eve half-day (1pm ET close) Santa Claus rally on US-China trade truce extension",
+    "Take-private / buyout deals (XPLR, Commerce.com)",
+    "Chip/optical AI names mixed after Dec 22 export-control selloff; Bitcoin rebound lifts crypto-linked stocks"
   ],
   "sp500": {
-    "value": "7,378.44",
-    "change": "+0.8%"
+    "value": "n/a (not confirmed)",
+    "change": "+0.71%"
   },
   "nasdaq": {
-    "value": "25,028.96",
-    "change": "+1.1%"
+    "value": "n/a (not confirmed)",
+    "change": "n/a"
   },
   "stocks": [
     {
-      "ticker": "ANT",
-      "company": "Anthropic",
-      "reason": "Shares surged ~10.9% to $152.89 (largest dollar gain of the day) after a bullish Jefferies note reiterating it as a top pick",
-      "category": "upgrade",
+      "ticker": "XIFR",
+      "company": "XPLR Infrastructure",
+      "reason": "Nearly doubled after an Ares Management-managed fund agreed to buy all public units for $11.00/unit in cash",
+      "category": "news",
       "sources": [
-        "CNBC",
-        "FourWeekMBA"
+        "Motley Fool",
+        "Stocktitan"
       ]
     },
     {
-      "ticker": "HUBG",
-      "company": "Hub Group",
-      "reason": "Fell 18%+ to a 52-week low after Ernst & Young said it would no longer audit its books; Raymond James downgrade",
+      "ticker": "CMRC",
+      "company": "Commerce.com",
+      "reason": "Up ~28% after Haveli Investments agreed to acquire it for $4.15/share in cash",
+      "category": "news",
+      "sources": [
+        "Stocktitan"
+      ]
+    },
+    {
+      "ticker": "RGP",
+      "company": "Resources Connection",
+      "reason": "Surged ~42% following announcement of a $74M asset sale",
+      "category": "news",
+      "sources": [
+        "Stocktitan"
+      ]
+    },
+    {
+      "ticker": "GNRC",
+      "company": "Generac Holdings",
+      "reason": "Up ~6-7% on optimism around proposed Department of Energy rulemaking",
+      "category": "news",
+      "sources": [
+        "Stocktitan"
+      ]
+    },
+    {
+      "ticker": "WYFI",
+      "company": "WhiteFiber",
+      "reason": "Fell ~11% after a revenue warning and a $500M shelf registration filing",
       "category": "downgrade",
       "sources": [
-        "CNBC",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "MDXG",
-      "company": "MiMedx Group",
-      "reason": "Jumped ~19.9% after FTC clearance of its acquisition of Sanara MedTech",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "ChartMill"
-      ]
-    },
-    {
-      "ticker": "NSANY",
-      "company": "Nissan Motor",
-      "reason": "Rose ~14% on reports of potential cooperation with Toyota Motor",
-      "category": "news",
-      "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "CRML",
-      "company": "Critical Metals Corp.",
-      "reason": "Up ~16% as rare-earth stocks surged after Reuters reported China is considering export restrictions",
-      "category": "sector",
-      "sources": [
-        "CNBC",
-        "Reuters"
+        "Stocktitan"
       ]
     },
     {
       "ticker": "NVDA",
       "company": "Nvidia",
-      "reason": "Up ~3-4% as chip stocks rebounded after prior day losses; led the Nasdaq rally",
+      "reason": "Gained ~1% as AI stocks recovered on easing US-China trade friction after the Dec 22 export-control selloff",
       "category": "sector",
       "sources": [
         "Motley Fool",
-        "CNBC"
+        "Stocktitan"
       ]
     },
     {
-      "ticker": "DIS",
-      "company": "Walt Disney",
-      "reason": "Hit new 52-week high after Morgan Stanley named it an AI-safe stock",
-      "category": "upgrade",
-      "sources": [
-        "Motley Fool",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "CRWV",
-      "company": "CoreWeave",
-      "reason": "Among the S&P 500 top gainers as AI infrastructure names rebounded",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "reason": "Slipped at midday as semiconductor index fell ~0.9% despite broad rally",
       "category": "sector",
       "sources": [
-        "ChartMill"
+        "Stocktitan"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "company": "Broadcom",
+      "reason": "Slipped at midday alongside weakness in the PHLX Semiconductor index",
+      "category": "sector",
+      "sources": [
+        "Stocktitan"
+      ]
+    },
+    {
+      "ticker": "COIN",
+      "company": "Coinbase Global",
+      "reason": "Higher as Bitcoin rose ~4% toward the $50,000 level",
+      "category": "sector",
+      "sources": [
+        "Stocktitan"
+      ]
+    },
+    {
+      "ticker": "HOOD",
+      "company": "Robinhood Markets",
+      "reason": "Higher with crypto rebound as Bitcoin approached $50,000",
+      "category": "sector",
+      "sources": [
+        "Stocktitan"
       ]
     },
     {
       "ticker": "COHR",
-      "company": "Coherent",
-      "reason": "Up ~3.7%, among S&P 500 top gainers in the AI chip/optical rebound",
+      "company": "Coherent Corp",
+      "reason": "Gapped down at the open among S&P 500 downward gap movers; AI-optical/chip weakness",
       "category": "sector",
       "sources": [
-        "ChartMill"
+        "Chartmill"
       ]
     },
     {
-      "ticker": "BE",
-      "company": "Bloom Energy",
-      "reason": "Among the S&P 500 top gainers in the AI-linked rebound",
+      "ticker": "LITE",
+      "company": "Lumentum Holdings",
+      "reason": "Gapped down at the open among S&P 500 downward gap movers; AI-optical/chip weakness",
       "category": "sector",
       "sources": [
-        "ChartMill"
-      ]
-    },
-    {
-      "ticker": "LUV",
-      "company": "Southwest Airlines",
-      "reason": "Up ~3.6% as oil fell ~3.7%, helping airlines",
-      "category": "sector",
-      "sources": [
-        "ChartMill",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "CSGP",
-      "company": "CoStar Group",
-      "reason": "Down ~3.5%, among the S&P 500 worst performers",
-      "category": "news",
-      "sources": [
-        "ChartMill"
-      ]
-    },
-    {
-      "ticker": "RGTI",
-      "company": "Rigetti Computing",
-      "reason": "Down ~6% as quantum computing stocks fell for a second day",
-      "category": "sector",
-      "sources": [
-        "CNBC"
+        "Chartmill"
       ]
     }
   ]
