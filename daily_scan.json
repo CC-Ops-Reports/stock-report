@@ -1,128 +1,160 @@
 {
-  "report_date": "2026-12-24",
-  "market_tone": "Bullish",
+  "report_date": "2026-12-29",
+  "market_tone": "Bearish",
   "key_themes": [
-    "Christmas Eve half-day (1pm ET close) Santa Claus rally on US-China trade truce extension",
-    "Take-private / buyout deals (XPLR, Commerce.com)",
-    "Chip/optical AI names mixed after Dec 22 export-control selloff; Bitcoin rebound lifts crypto-linked stocks"
+    "Big tech and chip selloff on China chip-curb legislation and rising Treasury yields",
+    "Cybersecurity rally after Google cyber intrusion disclosure",
+    "Moderna wins patent appeal vs Arbutus/Genevant",
+    "Rare earth/China export fears"
   ],
   "sp500": {
-    "value": "n/a (not confirmed)",
-    "change": "+0.71%"
+    "value": "7,393.40",
+    "change": "-0.3%"
   },
   "nasdaq": {
-    "value": "n/a (not confirmed)",
-    "change": "n/a"
+    "value": "24,936.33",
+    "change": "-0.6%"
   },
   "stocks": [
     {
-      "ticker": "XIFR",
-      "company": "XPLR Infrastructure",
-      "reason": "Nearly doubled after an Ares Management-managed fund agreed to buy all public units for $11.00/unit in cash",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "reason": "Closed up ~6.9%, top S&P 500 gainer, after appeals court ruled for Moderna in COVID vaccine patent case, removing up to $1.3B liability",
       "category": "news",
       "sources": [
-        "Motley Fool",
-        "Stocktitan"
+        "CNBC",
+        "AP",
+        "StockTitan"
       ]
     },
     {
-      "ticker": "CMRC",
-      "company": "Commerce.com",
-      "reason": "Up ~28% after Haveli Investments agreed to acquire it for $4.15/share in cash",
+      "ticker": "ABUS",
+      "company": "Arbutus Biopharma",
+      "reason": "Closed down ~18% after the same appeals court patent ruling went against Arbutus/Genevant",
       "category": "news",
       "sources": [
-        "Stocktitan"
-      ]
-    },
-    {
-      "ticker": "RGP",
-      "company": "Resources Connection",
-      "reason": "Surged ~42% following announcement of a $74M asset sale",
-      "category": "news",
-      "sources": [
-        "Stocktitan"
-      ]
-    },
-    {
-      "ticker": "GNRC",
-      "company": "Generac Holdings",
-      "reason": "Up ~6-7% on optimism around proposed Department of Energy rulemaking",
-      "category": "news",
-      "sources": [
-        "Stocktitan"
-      ]
-    },
-    {
-      "ticker": "WYFI",
-      "company": "WhiteFiber",
-      "reason": "Fell ~11% after a revenue warning and a $500M shelf registration filing",
-      "category": "downgrade",
-      "sources": [
-        "Stocktitan"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "Gained ~1% as AI stocks recovered on easing US-China trade friction after the Dec 22 export-control selloff",
-      "category": "sector",
-      "sources": [
-        "Motley Fool",
-        "Stocktitan"
+        "StockTitan",
+        "CNBC"
       ]
     },
     {
       "ticker": "MU",
       "company": "Micron Technology",
-      "reason": "Slipped at midday as semiconductor index fell ~0.9% despite broad rally",
+      "reason": "Fell ~4.5%, worst S&P 500 stock, on chip-curb concerns and China CXMT competition; led chip stocks lower",
       "category": "sector",
       "sources": [
-        "Stocktitan"
+        "Yahoo Finance",
+        "StockTitan",
+        "Investing.com"
       ]
     },
     {
-      "ticker": "AVGO",
-      "company": "Broadcom",
-      "reason": "Slipped at midday alongside weakness in the PHLX Semiconductor index",
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "reason": "Down ~1.2-1.6% as Congress-approved legislation restricting China access to advanced US chips weighed on semis",
       "category": "sector",
       "sources": [
-        "Stocktitan"
+        "AP",
+        "Investing.com"
       ]
     },
     {
-      "ticker": "COIN",
-      "company": "Coinbase Global",
-      "reason": "Higher as Bitcoin rose ~4% toward the $50,000 level",
-      "category": "sector",
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "reason": "Fell ~1.6% after 8-K disclosing a cyber intrusion at Google (Gemini testing system)",
+      "category": "news",
       "sources": [
-        "Stocktitan"
+        "CNBC",
+        "AP",
+        "Benzinga"
       ]
     },
     {
-      "ticker": "HOOD",
-      "company": "Robinhood Markets",
-      "reason": "Higher with crypto rebound as Bitcoin approached $50,000",
+      "ticker": "NFLX",
+      "company": "Netflix",
+      "reason": "Dropped ~2.4% as high-valuation big tech pulled back",
       "category": "sector",
       "sources": [
-        "Stocktitan"
+        "AP"
       ]
     },
     {
-      "ticker": "COHR",
-      "company": "Coherent Corp",
-      "reason": "Gapped down at the open among S&P 500 downward gap movers; AI-optical/chip weakness",
+      "ticker": "OKTA",
+      "company": "Okta",
+      "reason": "Rose ~4% as cybersecurity names rallied after Google intrusion disclosure",
       "category": "sector",
       "sources": [
-        "Chartmill"
+        "Benzinga",
+        "AP"
       ]
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum Holdings",
-      "reason": "Gapped down at the open among S&P 500 downward gap movers; AI-optical/chip weakness",
+      "ticker": "FTNT",
+      "company": "Fortinet",
+      "reason": "Up ~2.8% in cybersecurity rally after Google intrusion disclosure; named among CNBC top movers",
       "category": "sector",
       "sources": [
-        "Chartmill"
+        "CNBC",
+        "Benzinga"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "reason": "Rose ~1.4% on AI-fueled cyberattack concerns and sector rally",
+      "category": "sector",
+      "sources": [
+        "Moomoo",
+        "Benzinga"
+      ]
+    },
+    {
+      "ticker": "S",
+      "company": "SentinelOne",
+      "reason": "Hit 52-week high as AI-fueled cyberattacks ignited sector rally",
+      "category": "news",
+      "sources": [
+        "Benzinga"
+      ]
+    },
+    {
+      "ticker": "IONQ",
+      "company": "IonQ",
+      "reason": "Jumped as much as 16% (about 9% later) on news it will join the S&P MidCap 400 on Jan. 4, 2027",
+      "category": "news",
+      "sources": [
+        "Motley Fool",
+        "TheStreet"
+      ]
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA Rare Earth",
+      "reason": "Surged 12%+ early (pared to ~4-7%) on China export fears and new US Export Controls Modernization Act",
+      "category": "news",
+      "sources": [
+        "Motley Fool",
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line",
+      "reason": "Travel stocks weak; NCLH lower in AP market wrap as travel names weighed on the market",
+      "category": "sector",
+      "sources": [
+        "AP",
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "SPCX",
+      "company": "SpaceX",
+      "reason": "Named in CNBC top movers; Musk said SpaceX pays Nvidia the same chip price as other buyers; stock near $154",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "FinanceFeeds"
       ]
     }
   ]
