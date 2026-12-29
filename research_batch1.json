@@ -7,92 +7,153 @@
     "Take-private / buyout deals (XPLR, Commerce.com)",
     "Chip/optical AI names mixed after Dec 22 export-control selloff; Bitcoin rebound lifts crypto-linked stocks"
   ],
-  "sp500": {"value": "n/a (not confirmed)", "change": "+0.71%"},
-  "nasdaq": {"value": "n/a (not confirmed)", "change": "n/a"},
+  "sp500": {
+    "value": "n/a (not confirmed)",
+    "change": "+0.71%"
+  },
+  "nasdaq": {
+    "value": "n/a (not confirmed)",
+    "change": "n/a"
+  },
   "stocks": [
     {
       "ticker": "XIFR",
       "company": "XPLR Infrastructure",
-      "discussion_driver": "Scan reports shares nearly doubled after an Ares Management-managed fund agreed to buy all public units for $11.00/unit in cash. Research could not independently confirm the take-private terms; the only Ares transaction found was the 2025 $1.1B pipeline asset sale. Verify against the SEC filing.",
-      "bull_case": ["Reported $11.00/unit cash buyout offers a defined exit price (unconfirmed in research)", "Sizable renewable-energy asset base with institutional sponsor interest"],
-      "bear_case": ["Upside is capped near the deal price and subject to closing/approval risk", "Highly leveraged yieldco with a history of distribution cuts and funding stress"],
+      "discussion_driver": "An Ares Management-managed fund agreed on Dec 23-24 to buy all public units for $11.00/unit in cash, a ~100% premium to the prior close of $5.51. The stock nearly doubled and closed at $10.78 on Dec 24. Closing is expected in Q2 2027, and XPLR withdrew guidance and expects no distributions before closing.",
+      "bull_case": [
+        "All-cash $11.00/unit offer gives a defined payout about 2% above the $10.78 close",
+        "Ares is also investing ~$1.5B in XPLR OpCo, which supports deal financing credibility"
+      ],
+      "bear_case": [
+        "Upside is capped near $11, and closing risk runs until Q2 2027",
+        "No distributions expected before closing, and the pre-deal fundamentals were weak (guidance withdrawn)"
+      ],
       "recommendation": "Hold",
-      "current_price": "N/A",
-      "price_target": "N/A (last found Hold consensus ~$10-11.46, stale)",
+      "current_price": "$10.78 (Dec 24 close)",
+      "price_target": "$11.71 consensus, pre-deal, Benzinga (+8.6%); deal price $11.00 (+2.0%)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A (a 52-week range of 7.53-18.67 appeared on an undated quote page)",
+      "vs_52wk_high": "N/A (52-wk high not retrieved)",
       "analyst_rating": "Hold",
-      "sector": "Utilities - Renewable Energy",
-      "sources": ["Motley Fool", "Stocktitan", "TipRanks", "Yahoo Finance"],
+      "sector": "Utilities - Renewable Utilities (yieldco)",
+      "sources": [
+        "Motley Fool",
+        "TIKR",
+        "Benzinga",
+        "Finimize"
+      ],
       "price_history_5d": []
     },
     {
       "ticker": "CMRC",
       "company": "Commerce.com",
-      "discussion_driver": "Haveli Investments agreed on Dec 23 to acquire Commerce.com for $4.15/share in cash (~$380M), a ~28% premium to the $3.25 close. Closing is expected in Q1 2027. Shares traded around $4.03 after hours on Dec 23, just under the offer.",
-      "bull_case": ["All-cash $4.15 offer is a ~28% premium to the prior close", "Stock pinned near offer gives merger-arbitrage spread with a defined timeline (Q1 2027)"],
-      "bear_case": ["Upside is capped at the deal price; limited room for a competing bid", "Closing conditions and shareholder/regulatory approval risk"],
+      "discussion_driver": "Haveli Investments agreed on Dec 23 to acquire Commerce.com for $4.15/share in cash (~$380M enterprise value), a ~28% premium to the Dec 23 close and ~34% over the 90-day VWAP. Shares rose ~27% to about $4.12. The deal is expected to close in Q1 2027.",
+      "bull_case": [
+        "All-cash $4.15 offer, board unanimously recommends it, and the stock trades only ~1% below the offer",
+        "Closing expected quickly in Q1 2027 via tender offer"
+      ],
+      "bear_case": [
+        "Upside is capped at the offer price, and the deal could fail or be delayed",
+        "A $14M termination fee applies in some cases, and an earlier unsolicited Rezolve AI proposal shows contested value"
+      ],
       "recommendation": "Hold",
-      "current_price": "N/A (~$4.03 after hours Dec 23; offer $4.15)",
-      "price_target": "$4.15 (deal price)",
+      "current_price": "$4.12 (Dec 24, ~10am ET)",
+      "price_target": "N/A (Barclays Underweight pre-deal; deal price $4.15, +0.7%)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A",
-      "analyst_rating": "Hold",
-      "sector": "Technology - Software (E-commerce)",
-      "sources": ["GlobeNewswire", "Unusual Whales", "Stocktitan", "Quiver Quant"],
+      "vs_52wk_high": "N/A (52-wk high not retrieved)",
+      "analyst_rating": "Sell (only rating found: Barclays Underweight, Aug 2026)",
+      "sector": "Technology - Software (E-commerce platforms)",
+      "sources": [
+        "Stocktitan",
+        "RTTNews",
+        "Insidearbitrage",
+        "Quiver Quantitative"
+      ],
       "price_history_5d": []
     },
     {
       "ticker": "RGP",
       "company": "Resources Connection",
-      "discussion_driver": "On Dec 23 RGP agreed to sell its Countsy business to Venning Advisors Group for $74M (about $60M net cash), closing by end of January 2027. Shares surged roughly 40%. Management will outline a cost-structure plan with Q2 results on Jan 6, 2027.",
-      "bull_case": ["~$60M net cash proceeds strengthens the balance sheet", "Planned cost realignment could improve margins"],
-      "bear_case": ["Divestiture shrinks revenue base and core consulting demand remains weak", "Sharp one-day rally may fade ahead of Jan 6 results"],
-      "recommendation": "Hold",
-      "current_price": "N/A",
-      "price_target": "N/A (Google Finance showed $6.00 target, undated)",
+      "discussion_driver": "RGP agreed to sell its Countsy unit to Venning Advisors Group for $74M in cash, expecting ~$60M net proceeds, close to its ~$70M market cap at the Dec 23 close of $2.02. Sources reported intraday gains of roughly 24-47%. It will report fiscal Q2 results on Jan 6, 2027.",
+      "bull_case": [
+        "Net cash proceeds of ~$60M are nearly equal to the entire pre-deal market value",
+        "Deal closing expected by end of Jan 2027, and management will detail cost actions on Jan 6"
+      ],
+      "bear_case": [
+        "The sale shrinks the business and may remove a growth/profit contributor",
+        "Micro-cap with weak fundamentals, and reported post-announcement prices are inconsistent between sources"
+      ],
+      "recommendation": "Speculative Buy",
+      "current_price": "N/A (reports vary: ~$2.50-$2.97 on Dec 24; prior close $2.02)",
+      "price_target": "N/A",
       "pe_ratio": "N/A",
       "rsi": "N/A",
       "vs_52wk_high": "N/A",
-      "analyst_rating": "Hold",
+      "analyst_rating": "N/A",
       "sector": "Industrials - Consulting Services",
-      "sources": ["Business Wire", "Unusual Whales", "Stocktitan", "Panabee"],
+      "sources": [
+        "Stocktitan",
+        "Morningstar/Business Wire",
+        "Finviz",
+        "Kalkine"
+      ],
       "price_history_5d": []
     },
     {
       "ticker": "GNRC",
       "company": "Generac Holdings",
-      "discussion_driver": "Shares rose ~6-7% on optimism around proposed Department of Energy rulemaking, per the scan. Research could not tie a specific DOE rule to analyst notes. Recent analyst actions in 2026 were mostly Buy-rated with targets of $220-$333.",
-      "bull_case": ["Data-center and backup-power demand tailwinds", "Analysts (UBS, Cantor) maintain Buy ratings with targets of $305-$333"],
-      "bear_case": ["Residential demand is tied to storm activity and is volatile", "Regulatory/DOE outcomes are uncertain and the rally may be sentiment-driven"],
-      "recommendation": "Buy",
-      "current_price": "N/A",
-      "price_target": "N/A (individual targets $220-$333; no confirmed consensus)",
+      "discussion_driver": "Generac rose ~6-7% on Dec 24 on optimism around proposed Department of Energy rulemaking. Current price data could not be retrieved; the latest figures found are stale (May 2026: ~$218.63, 52-wk range $134.80-$296.44).",
+      "bull_case": [
+        "Consensus rating Buy with a ~$283.88 average target (undated StockAnalysis snapshot), 21 analysts",
+        "Potential regulatory tailwind from DOE rulemaking, and analysts expected FY2026 EPS growth of ~40% to $8.91"
+      ],
+      "bear_case": [
+        "Targets and prices are stale and the stock is volatile, so valuation may differ from the figures found",
+        "Regulatory proposals are not final and residential demand is cyclical"
+      ],
+      "recommendation": "Hold",
+      "current_price": "N/A (stale: ~$218.63 as of May 2026)",
+      "price_target": "$283.88 (undated snapshot; ~+30% vs stale price)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A",
+      "vs_52wk_high": "N/A (stale 52-wk high $296.44, May 2026)",
       "analyst_rating": "Buy",
       "sector": "Industrials - Electrical Equipment",
-      "sources": ["Stocktitan", "Barchart", "TipRanks", "Investing.com"],
+      "sources": [
+        "Stocktitan",
+        "StockAnalysis",
+        "Investing.com",
+        "Barchart"
+      ],
       "price_history_5d": []
     },
     {
       "ticker": "WYFI",
       "company": "WhiteFiber",
-      "discussion_driver": "Fell ~11% after a Dec 23 filing of a $500M primary shelf (including a $200M ATM program) and a resale shelf for 27.0M shares held by Bit Digital, alongside a shift in cloud plans. A distinct revenue warning could not be confirmed. Management expects a revenue ramp in 2027.",
-      "bull_case": ["Management expects a substantial 2027 revenue ramp from new cloud contracts", "AI infrastructure demand with Bit Digital backing"],
-      "bear_case": ["Shelf and ATM raise dilution risk", "Repeated revenue misses (Q3 $24.0M vs $29.8M est.) and shifting cloud plans"],
-      "recommendation": "Speculative Buy",
-      "current_price": "N/A",
-      "price_target": "N/A",
+      "discussion_driver": "WhiteFiber fell ~11% to about $8.17 on Dec 24 after lowering its Cloud Services contract value and full-deployment revenue outlook, citing tighter credit and new regulatory requirements. It also filed a $500M shelf, including a $200M ATM and a resale of up to 27.0M shares by parent Bit Digital.",
+      "bull_case": [
+        "Cantor and Barclays targets of $12 and $17 sit well above the ~$8.17 price",
+        "Management says no ATM sales before Q4 results, and Bit Digital has no immediate plans to sell"
+      ],
+      "bear_case": [
+        "Revenue outlook cut sharply from the earlier ~$365M annualized full-deployment estimate",
+        "Dilution risk from the $500M shelf, and customer prepayments spent on hardware could limit refund capacity"
+      ],
+      "recommendation": "Hold",
+      "current_price": "$8.17 (Dec 24)",
+      "price_target": "$12-$17 (Cantor $12, Barclays $17; ~+47% to +108%); consensus N/A",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A",
+      "vs_52wk_high": "N/A (52-wk high not retrieved)",
       "analyst_rating": "Hold",
-      "sector": "Technology - AI Cloud Infrastructure",
-      "sources": ["Stocktitan", "Panabee", "Motley Fool"],
+      "sector": "Technology - AI Cloud / Data Center Infrastructure",
+      "sources": [
+        "Benzinga",
+        "StockStory",
+        "PrimeXBT",
+        "Kalkine"
+      ],
       "price_history_5d": []
     }
   ]
