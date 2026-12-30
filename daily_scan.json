@@ -1,160 +1,145 @@
 {
-  "report_date": "2026-12-29",
+  "report_date": "2026-12-30",
   "market_tone": "Bearish",
   "key_themes": [
-    "Big tech and chip selloff on China chip-curb legislation and rising Treasury yields",
-    "Cybersecurity rally after Google cyber intrusion disclosure",
-    "Moderna wins patent appeal vs Arbutus/Genevant",
-    "Rare earth/China export fears"
+    "Cybersecurity rally after hacker stole code for two Google Gemini AI models",
+    "Hawkish Fed minutes point to more 2027 rate hikes; Dow slips below 50,000",
+    "Megacap tech weakness (Nvidia, Meta, Alphabet) drags S&P 500 to a third straight loss",
+    "Airlines rise on cooling fuel prices"
   ],
   "sp500": {
-    "value": "7,393.40",
-    "change": "-0.3%"
+    "value": "7,331.44",
+    "change": "-0.84%"
   },
   "nasdaq": {
-    "value": "24,936.33",
-    "change": "-0.6%"
+    "value": "24,729.82",
+    "change": "-0.83%"
   },
   "stocks": [
     {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "reason": "Closed up ~6.9%, top S&P 500 gainer, after appeals court ruled for Moderna in COVID vaccine patent case, removing up to $1.3B liability",
-      "category": "news",
+      "ticker": "RBRK",
+      "company": "Rubrik",
+      "reason": "Jumped ~10% to a record high as cybersecurity stocks rallied on the Google Gemini code-theft breach",
+      "category": "sector",
       "sources": [
         "CNBC",
-        "AP",
-        "StockTitan"
-      ]
-    },
-    {
-      "ticker": "ABUS",
-      "company": "Arbutus Biopharma",
-      "reason": "Closed down ~18% after the same appeals court patent ruling went against Arbutus/Genevant",
-      "category": "news",
-      "sources": [
-        "StockTitan",
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "reason": "Fell ~4.5%, worst S&P 500 stock, on chip-curb concerns and China CXMT competition; led chip stocks lower",
-      "category": "sector",
-      "sources": [
-        "Yahoo Finance",
-        "StockTitan",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "Down ~1.2-1.6% as Congress-approved legislation restricting China access to advanced US chips weighed on semis",
-      "category": "sector",
-      "sources": [
-        "AP",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "reason": "Fell ~1.6% after 8-K disclosing a cyber intrusion at Google (Gemini testing system)",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "AP",
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "NFLX",
-      "company": "Netflix",
-      "reason": "Dropped ~2.4% as high-valuation big tech pulled back",
-      "category": "sector",
-      "sources": [
-        "AP"
+        "Swingfolio"
       ]
     },
     {
       "ticker": "OKTA",
       "company": "Okta",
-      "reason": "Rose ~4% as cybersecurity names rallied after Google intrusion disclosure",
-      "category": "sector",
-      "sources": [
-        "Benzinga",
-        "AP"
-      ]
-    },
-    {
-      "ticker": "FTNT",
-      "company": "Fortinet",
-      "reason": "Up ~2.8% in cybersecurity rally after Google intrusion disclosure; named among CNBC top movers",
+      "reason": "Rose ~5-8% to a new 52-week high near $264 on the AI breach-driven cyber rally",
       "category": "sector",
       "sources": [
         "CNBC",
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
-      "reason": "Rose ~1.4% on AI-fueled cyberattack concerns and sector rally",
-      "category": "sector",
-      "sources": [
-        "Moomoo",
-        "Benzinga"
+        "Motley Fool"
       ]
     },
     {
       "ticker": "S",
       "company": "SentinelOne",
-      "reason": "Hit 52-week high as AI-fueled cyberattacks ignited sector rally",
-      "category": "news",
-      "sources": [
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "IONQ",
-      "company": "IonQ",
-      "reason": "Jumped as much as 16% (about 9% later) on news it will join the S&P MidCap 400 on Jan. 4, 2027",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "TheStreet"
-      ]
-    },
-    {
-      "ticker": "USAR",
-      "company": "USA Rare Earth",
-      "reason": "Surged 12%+ early (pared to ~4-7%) on China export fears and new US Export Controls Modernization Act",
-      "category": "news",
-      "sources": [
-        "Motley Fool",
-        "Investing.com"
-      ]
-    },
-    {
-      "ticker": "NCLH",
-      "company": "Norwegian Cruise Line",
-      "reason": "Travel stocks weak; NCLH lower in AP market wrap as travel names weighed on the market",
+      "reason": "Surged ~8% as cyber names rallied after Alphabet disclosed theft of Gemini model code",
       "category": "sector",
       "sources": [
-        "AP",
-        "CNBC"
+        "CNBC",
+        "Swingfolio"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "reason": "Gained ~3.4% in the cybersecurity rally tied to the Alphabet AI breach",
+      "category": "sector",
+      "sources": [
+        "CNBC",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "BB",
+      "company": "BlackBerry",
+      "reason": "Surged ~11.7% as security software stocks rallied",
+      "category": "sector",
+      "sources": [
+        "Swingfolio",
+        "Morningstar"
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "reason": "Fell ~1.6%, biggest Dow drag, after disclosing a hacker stole code for versions of two Gemini AI models",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "Yahoo Finance"
       ]
     },
     {
       "ticker": "SPCX",
       "company": "SpaceX",
-      "reason": "Named in CNBC top movers; Musk said SpaceX pays Nvidia the same chip price as other buyers; stock near $154",
+      "reason": "Fell ~3% after NYT report that engineers were cut off from Anthropic models allegedly used to help train Grok",
       "category": "news",
       "sources": [
         "CNBC",
-        "FinanceFeeds"
+        "Benzinga"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "company": "Nvidia",
+      "reason": "Fell 2.46% to ~$136.67 as chip and megacap tech weighed on the S&P 500 amid hawkish Fed minutes",
+      "category": "downgrade",
+      "sources": [
+        "Swingfolio",
+        "Motley Fool"
+      ]
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms",
+      "reason": "Lost ~2.3% after its AI chief apologized for remarks about human intelligence",
+      "category": "news",
+      "sources": [
+        "Swingfolio",
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "company": "Palantir",
+      "reason": "Rose over 3% to a fresh all-time high near $216",
+      "category": "news",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "SNAP",
+      "company": "Snap",
+      "reason": "Gained ~3% after disclosing a settlement of up to $500M with state attorneys general over teen use",
+      "category": "news",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "UAL",
+      "company": "United Airlines",
+      "reason": "Airlines (United, American, Delta, Southwest) rose 2%+ as fuel prices cooled",
+      "category": "sector",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "reason": "Rose ~3% in the cybersecurity rally after the Alphabet breach",
+      "category": "sector",
+      "sources": [
+        "CNBC"
       ]
     }
   ]
