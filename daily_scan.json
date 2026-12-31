@@ -1,124 +1,61 @@
 {
-  "report_date": "2026-12-30",
+  "report_date": "2026-12-31",
   "market_tone": "Bearish",
   "key_themes": [
-    "Cybersecurity rally after hacker stole code for two Google Gemini AI models",
-    "Hawkish Fed minutes point to more 2027 rate hikes; Dow slips below 50,000",
-    "Megacap tech weakness (Nvidia, Meta, Alphabet) drags S&P 500 to a third straight loss",
-    "Airlines rise on cooling fuel prices"
+    "New Year's Eve risk-off: AI trade sold again, S&P 500 headed for 4-day losing streak to end 2026",
+    "Reported 15% US tariff on refined copper lifts copper miners",
+    "Iran strike headlines push oil up: energy rallies, airlines slip",
+    "Year-end winners/losers: Moderna up ~700% in 2026 but fading in final session"
   ],
   "sp500": {
-    "value": "7,331.44",
-    "change": "-0.84%"
+    "value": "7,265.61",
+    "change": "-0.90% (Dec 30 close, per CNBC; Dec 31 close not yet available)"
   },
   "nasdaq": {
-    "value": "24,729.82",
-    "change": "-0.83%"
+    "value": "N/A",
+    "change": "N/A (not verified; Dec 29 close was 24,936.33, -0.6%)"
   },
   "stocks": [
     {
-      "ticker": "RBRK",
-      "company": "Rubrik",
-      "reason": "Jumped ~10% to a record high as cybersecurity stocks rallied on the Google Gemini code-theft breach",
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan",
+      "reason": "Premarket move; up 10%+ after reported 15% US tariff on refined copper.",
       "category": "sector",
       "sources": [
-        "CNBC",
-        "Swingfolio"
+        "CNBC"
       ]
     },
     {
-      "ticker": "OKTA",
-      "company": "Okta",
-      "reason": "Rose ~5-8% to a new 52-week high near $264 on the AI breach-driven cyber rally",
+      "ticker": "SCCO",
+      "company": "Southern Copper",
+      "reason": "Premarket move; up ~7% on the refined-copper tariff news.",
       "category": "sector",
       "sources": [
-        "CNBC",
-        "Motley Fool"
+        "CNBC"
       ]
     },
     {
-      "ticker": "S",
-      "company": "SentinelOne",
-      "reason": "Surged ~8% as cyber names rallied after Alphabet disclosed theft of Gemini model code",
+      "ticker": "TECK",
+      "company": "Teck Resources",
+      "reason": "Premarket move; up ~6% on the refined-copper tariff news.",
       "category": "sector",
       "sources": [
-        "CNBC",
-        "Swingfolio"
+        "CNBC"
       ]
     },
     {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
-      "reason": "Gained ~3.4% in the cybersecurity rally tied to the Alphabet AI breach",
-      "category": "sector",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "BB",
-      "company": "BlackBerry",
-      "reason": "Surged ~11.7% as security software stocks rallied",
-      "category": "sector",
-      "sources": [
-        "Swingfolio",
-        "Morningstar"
-      ]
-    },
-    {
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "reason": "Fell ~1.6%, biggest Dow drag, after disclosing a hacker stole code for versions of two Gemini AI models",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "SPCX",
-      "company": "SpaceX",
-      "reason": "Fell ~3% after NYT report that engineers were cut off from Anthropic models allegedly used to help train Grok",
-      "category": "news",
-      "sources": [
-        "CNBC",
-        "Benzinga"
-      ]
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia",
-      "reason": "Fell 2.46% to ~$136.67 as chip and megacap tech weighed on the S&P 500 amid hawkish Fed minutes",
-      "category": "downgrade",
-      "sources": [
-        "Swingfolio",
-        "Motley Fool"
-      ]
-    },
-    {
-      "ticker": "META",
-      "company": "Meta Platforms",
-      "reason": "Lost ~2.3% after its AI chief apologized for remarks about human intelligence",
-      "category": "news",
-      "sources": [
-        "Swingfolio",
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir",
-      "reason": "Rose over 3% to a fresh all-time high near $216",
+      "ticker": "ANT",
+      "company": "Anthropic",
+      "reason": "Premarket move; down 6%+ as traders shun the AI trade in a risk-off New Year's Eve; extends December slump since Nasdaq-100 debut.",
       "category": "news",
       "sources": [
         "CNBC"
       ]
     },
     {
-      "ticker": "SNAP",
-      "company": "Snap",
-      "reason": "Gained ~3% after disclosing a settlement of up to $500M with state attorneys general over teen use",
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "reason": "Slipping in the final session of 2026 after a ~700% year, the best performer in the S&P 500.",
       "category": "news",
       "sources": [
         "CNBC"
@@ -127,16 +64,34 @@
     {
       "ticker": "UAL",
       "company": "United Airlines",
-      "reason": "Airlines (United, American, Delta, Southwest) rose 2%+ as fuel prices cooled",
+      "reason": "Premarket move; shares slipped as oil rose on reports Trump is weighing another strike on Iran.",
       "category": "sector",
       "sources": [
         "CNBC"
       ]
     },
     {
-      "ticker": "PANW",
-      "company": "Palo Alto Networks",
-      "reason": "Rose ~3% in the cybersecurity rally after the Alphabet breach",
+      "ticker": "EOG",
+      "company": "EOG Resources",
+      "reason": "Premarket move; up 3%+ with higher oil on Iran strike reports.",
+      "category": "sector",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "COP",
+      "company": "ConocoPhillips",
+      "reason": "Premarket move; up 2%+ with higher oil on Iran strike reports.",
+      "category": "sector",
+      "sources": [
+        "CNBC"
+      ]
+    },
+    {
+      "ticker": "APA",
+      "company": "APA Corp",
+      "reason": "Premarket move; up 2%+ with higher oil on Iran strike reports.",
       "category": "sector",
       "sources": [
         "CNBC"
