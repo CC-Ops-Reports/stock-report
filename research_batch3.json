@@ -1,73 +1,80 @@
 {
-  "report_date": "2026-12-29",
+  "report_date": "2026-12-30",
   "batch": 3,
   "stocks": [
     {
-      "ticker": "IONQ",
-      "company": "IonQ",
-      "discussion_driver": "IonQ jumped as much as 16% intraday (about 9% later) on news it will join the S&P MidCap 400 on Jan. 4, 2027, which should force index-fund buying. Quantum names remain highly volatile and sentiment-driven.",
-      "bull_case": ["S&P MidCap 400 inclusion brings index-fund demand and broader institutional visibility", "Sell-side consensus is Buy-leaning, with published average targets roughly $60-$75"],
-      "bear_case": ["Valuation is rich relative to still-small revenue and ongoing losses", "Quantum stocks are extremely volatile and index-inclusion pops often fade"],
-      "recommendation": "Speculative Buy",
+      "ticker": "SNAP",
+      "company": "Snap",
+      "discussion_driver": "Snap gained about 3% after disclosing a settlement of up to $500M with state attorneys general over teen use of its platform. The settlement removes some legal overhang. Live price data could not be verified in this run.",
+      "bull_case": [
+        "Settlement of up to $500M resolves a major legal uncertainty",
+        "Relief rally suggests investors favor clarity over open-ended litigation risk"
+      ],
+      "bear_case": [
+        "Large settlement cost and potential ongoing regulatory scrutiny of teen safety",
+        "Persistently thin profitability (negative trailing EPS) and heavy competition for ad dollars"
+      ],
+      "recommendation": "Hold",
       "current_price": "N/A",
-      "price_target": "~$64-$75 consensus (varies by source; undated)",
+      "price_target": "N/A",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A",
+      "analyst_rating": "Hold",
+      "sector": "Communication Services - Social Media",
+      "sources": [
+        "CNBC"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "UAL",
+      "company": "United Airlines",
+      "discussion_driver": "Airline stocks (United, American, Delta, Southwest) rose 2%+ as fuel prices cooled. Lower jet fuel costs help margins across the sector. Live price data could not be verified in this run.",
+      "bull_case": [
+        "Cooling fuel prices ease the biggest variable cost",
+        "Analysts have broadly held constructive targets well above prior prices"
+      ],
+      "bear_case": [
+        "Airlines remain sensitive to fuel and demand swings",
+        "Cyclical exposure to a consumer or macro slowdown"
+      ],
+      "recommendation": "Buy",
+      "current_price": "N/A",
+      "price_target": "N/A",
       "pe_ratio": "N/A",
       "rsi": "N/A",
       "vs_52wk_high": "N/A",
       "analyst_rating": "Buy",
-      "sector": "Technology - Quantum Computing",
-      "sources": ["Motley Fool", "TheStreet", "Benzinga", "MarketScreener"],
+      "sector": "Industrials - Airlines",
+      "sources": [
+        "CNBC"
+      ],
       "price_history_5d": []
     },
     {
-      "ticker": "USAR",
-      "company": "USA Rare Earth",
-      "discussion_driver": "Shares surged 12%+ early (pared to ~4-7%) on China export-restriction fears and a new US Export Controls Modernization Act, boosting domestic rare-earth supply plays.",
-      "bull_case": ["Policy tailwinds and China supply fears favor US-based rare-earth magnet production", "Analyst targets (~$30-$35) sit far above recent trading levels"],
-      "bear_case": ["Pre-revenue/early-stage execution risk on building out production", "Highly volatile, headline-driven stock that has had large drawdowns in 2026"],
-      "recommendation": "Speculative Buy",
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "discussion_driver": "PANW rose about 3% in a cybersecurity rally following the Alphabet breach, which renewed focus on security spending. Live price data could not be verified in this run.",
+      "bull_case": [
+        "Breach headlines tend to boost demand for security platforms",
+        "Analysts broadly bullish with Overweight ratings and rising targets"
+      ],
+      "bear_case": [
+        "Premium valuation leaves little room for execution misses",
+        "Sector rallies on news can fade quickly"
+      ],
+      "recommendation": "Buy",
       "current_price": "N/A",
-      "price_target": "~$30-$34 consensus (Benzinga, Nov 2026)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A (52-wk high reported ~$43.98 as of July 2026)",
-      "analyst_rating": "Buy",
-      "sector": "Materials - Rare Earths",
-      "sources": ["Motley Fool", "Investing.com", "Benzinga"],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "NCLH",
-      "company": "Norwegian Cruise Line Holdings",
-      "discussion_driver": "Travel and cruise names were weak in the Dec. 29 session and NCLH traded lower in AP's market wrap as travel stocks weighed on the market.",
-      "bull_case": ["Low valuation versus peers and consensus targets (~$20-$22) above recent trading levels", "Solid cruise demand and potential for earnings recovery"],
-      "bear_case": ["High leverage and sensitivity to consumer spending and fuel costs", "Stock has been in a downtrend with 52-week lows in the mid-teens"],
-      "recommendation": "Hold",
-      "current_price": "N/A",
-      "price_target": "~$20-$22 consensus (varies by source; undated)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A (52-wk high reported ~$25-$27)",
-      "analyst_rating": "Buy",
-      "sector": "Consumer Discretionary - Cruise Lines",
-      "sources": ["AP", "CNBC", "Google Finance", "TipRanks", "Barchart"],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "SPCX",
-      "company": "SpaceX (Space Exploration Technologies Corp)",
-      "discussion_driver": "Named among CNBC top movers after Musk said SpaceX pays Nvidia the same chip price as other buyers; stock near $154 per scan.",
-      "bull_case": ["Dominant launch and Starlink franchise with strong growth", "Sell-side consensus is Buy with average targets ~$164-$233"],
-      "bear_case": ["Premium valuation; Morningstar (Sell, $63) and CFRA (Sell, $115) are well below market", "Stock has fallen since its June 2026 debut, with Musk-related headline risk"],
-      "recommendation": "Hold",
-      "current_price": "~$154 (per scan, approximate)",
-      "price_target": "~$227 consensus (Benzinga, Sep 2026; undated/stale)",
+      "price_target": "N/A",
       "pe_ratio": "N/A",
       "rsi": "N/A",
       "vs_52wk_high": "N/A",
       "analyst_rating": "Buy",
-      "sector": "Industrials - Aerospace & Defense / Satellite",
-      "sources": ["CNBC", "FinanceFeeds", "Benzinga", "TipRanks"],
+      "sector": "Information Technology - Cybersecurity",
+      "sources": [
+        "CNBC"
+      ],
       "price_history_5d": []
     }
   ]
