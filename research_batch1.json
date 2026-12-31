@@ -1,161 +1,157 @@
 {
-  "report_date": "2026-12-29",
+  "report_date": "2026-12-30",
   "batch": 1,
   "market_tone": "Bearish",
   "key_themes": [
-    "Big tech and chip selloff on China chip-curb legislation and rising Treasury yields",
-    "Cybersecurity rally after Google cyber intrusion disclosure",
-    "Moderna wins patent appeal vs Arbutus/Genevant",
-    "Rare earth/China export fears"
+    "Cybersecurity rally after hacker stole code for two Google Gemini AI models",
+    "Hawkish Fed minutes point to more 2027 rate hikes; Dow slips below 50,000",
+    "Megacap tech weakness (Nvidia, Meta, Alphabet) drags S&P 500 to a third straight loss",
+    "Airlines rise on cooling fuel prices"
   ],
   "sp500": {
-    "value": "7,393.40",
-    "change": "-0.3%"
+    "value": "7,331.44",
+    "change": "-0.84%"
   },
   "nasdaq": {
-    "value": "24,936.33",
-    "change": "-0.6%"
+    "value": "24,729.82",
+    "change": "-0.83%"
   },
   "stocks": [
     {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "discussion_driver": "Closed up ~6.9% as the top S&P 500 gainer after an appeals court ruled for Moderna in the COVID vaccine patent case with Arbutus/Genevant, removing up to $1.3B in potential liability.",
+      "ticker": "RBRK",
+      "company": "Rubrik",
+      "discussion_driver": "Jumped ~10% to a record high as cybersecurity stocks rallied after Alphabet disclosed theft of Gemini model code. Data-security and cyber-resilience demand is seen benefiting.",
       "bull_case": [
-        "Appeals ruling removes a sizable patent liability overhang",
-        "Oncology/cancer vaccine pipeline drove a major 2026 rally"
+        "Record-high momentum with broad analyst support (consensus Strong Buy, no Sell ratings in sources found)",
+        "Data-resilience demand rising amid AI-related breaches"
       ],
       "bear_case": [
-        "Stock has risen roughly sevenfold in 2026 and trades far above consensus targets (~$122-160)",
-        "Still loss-making; Deutsche Bank rates Sell ($175 target)"
+        "Unprofitable on GAAP basis; valuation rich after record-high run",
+        "Cyber rally is sentiment-driven and could reverse"
       ],
-      "recommendation": "Hold",
-      "current_price": "~$245 (Dec 21 reference; Dec 29 close unverified)",
-      "price_target": "~$122-160 consensus (well below price)",
+      "recommendation": "Speculative Buy",
+      "current_price": "N/A (record high per scan; live quote unverified)",
+      "price_target": "~$95 avg target per mid-2026 snapshot (stale, unverified)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A",
-      "analyst_rating": "Hold",
-      "sector": "Healthcare - Biotechnology",
-      "sources": [
-        "CNBC",
-        "AP",
-        "StockTitan",
-        "Aktiencheck",
-        "Stocktwits"
-      ],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "ABUS",
-      "company": "Arbutus Biopharma",
-      "discussion_driver": "Closed down ~18% after the same appeals court patent ruling went against Arbutus/Genevant, undercutting potential LNP royalty upside from Moderna's COVID vaccine.",
-      "bull_case": [
-        "Received ~$178M from Moderna settlement in 2026, supporting the balance sheet",
-        "Remaining patent claims vs other vaccine makers (e.g., Pfizer) still offer upside"
-      ],
-      "bear_case": [
-        "Adverse appellate ruling weakens litigation-based valuation",
-        "Analyst targets have been cut and are dated/inconsistent ($3.50-$7)"
-      ],
-      "recommendation": "Hold",
-      "current_price": "N/A",
-      "price_target": "~$5.69 (Yahoo 1y target est, dated)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A",
-      "analyst_rating": "Buy",
-      "sector": "Healthcare - Biotechnology",
-      "sources": [
-        "StockTitan",
-        "CNBC",
-        "Yahoo Finance",
-        "TipRanks"
-      ],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "discussion_driver": "Fell ~4.5%, the worst S&P 500 stock, on China chip-curb legislation concerns and CXMT competition, leading chip stocks lower.",
-      "bull_case": [
-        "AI-driven memory supercycle with very large analyst target increases (UBS $1,625, TD Cowen $1,500)",
-        "Strong 2026 momentum; shares near highs mid-year"
-      ],
-      "bear_case": [
-        "Extreme valuation run-up leaves stock vulnerable to selloffs",
-        "China competition (CXMT) and export-control risks"
-      ],
-      "recommendation": "Hold",
-      "current_price": "N/A",
-      "price_target": "N/A (targets mid-2026 ~$1,500-1,870; Goldman ~$400)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A",
-      "analyst_rating": "Buy",
-      "sector": "Technology - Semiconductors",
-      "sources": [
-        "Yahoo Finance",
-        "StockTitan",
-        "Investing.com",
-        "TIKR",
-        "Barchart"
-      ],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "NVDA",
-      "company": "Nvidia",
-      "discussion_driver": "Down ~1.2-1.6% as Congress-approved legislation restricting China access to advanced US chips weighed on semiconductors.",
-      "bull_case": [
-        "Consensus target ~$231 implies large upside; 50 of ~52 analysts Buy/Strong Buy",
-        "Analysts see strong FY2028 revenue/EPS growth from AI demand"
-      ],
-      "bear_case": [
-        "China export restrictions could cut addressable market",
-        "Sector-wide semis selloff and rising Treasury yields"
-      ],
-      "recommendation": "Buy",
-      "current_price": "~$141.83 (Dec 24 reference; unverified)",
-      "price_target": "$231.74 (+63.4% vs Dec 24 reference)",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A",
+      "vs_52wk_high": "At/near record high (per scan); exact figure unverified",
       "analyst_rating": "Strong Buy",
-      "sector": "Technology - Semiconductors",
+      "sector": "Technology - Cybersecurity / Data Protection",
       "sources": [
-        "AP",
+        "CNBC",
         "Investing.com",
-        "247WallSt",
-        "StockAnalysis"
+        "Benzinga"
       ],
       "price_history_5d": []
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "discussion_driver": "Fell ~1.6% after an 8-K disclosing a cyber intrusion at Google (Gemini testing system). My web search did not independently confirm the intrusion.",
+      "ticker": "OKTA",
+      "company": "Okta",
+      "discussion_driver": "Rose ~5-8% to a new 52-week high near $264 on the AI breach-driven cyber rally.",
       "bull_case": [
-        "Consensus target ~$410 implies ~40% upside",
-        "Strong December run on Gemini momentum"
+        "Identity security is core to responding to AI-era breaches",
+        "Breaking out to new 52-week highs with 34 of 43 analysts rating Buy"
       ],
       "bear_case": [
-        "Cyber intrusion disclosure raises security/reputational concerns",
-        "Pullback in high-valuation big tech and rising yields"
+        "Trailing P/E very high (~126-129x in Oct snapshot)",
+        "Mid-Dec consensus target (~$228) sits below the ~$264 price"
       ],
-      "recommendation": "Buy",
-      "current_price": "$292.91 (Dec 24 close)",
-      "price_target": "$410.08 (+40.0%)",
-      "pe_ratio": "15.29 (sources conflict)",
+      "recommendation": "Hold",
+      "current_price": "~$264 (per scan; unverified)",
+      "price_target": "$227.57 avg (Dec 18 snapshot, stale; ~-13.8% vs ~$264)",
+      "pe_ratio": "~126 (Oct 2026 snapshot, stale)",
       "rsi": "N/A",
-      "vs_52wk_high": "~28% below high ($408.61, MarketBeat; sources vary)",
+      "vs_52wk_high": "At or near 52-week high (~$264 per scan)",
       "analyst_rating": "Buy",
-      "sector": "Communication Services - Internet",
+      "sector": "Technology - Identity Security Software",
       "sources": [
         "CNBC",
-        "AP",
+        "Motley Fool",
+        "Investing.com",
+        "Google Finance"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "S",
+      "company": "SentinelOne",
+      "discussion_driver": "Surged ~8% as cyber names rallied after Alphabet disclosed theft of Gemini model code.",
+      "bull_case": [
+        "Rallying near 52-week high with ~34 analysts rating Buy",
+        "AI-driven threat landscape boosts endpoint security demand"
+      ],
+      "bear_case": [
+        "Consensus target (~$32) is near/below price, limited upside",
+        "Still unprofitable; sector rally may fade"
+      ],
+      "recommendation": "Hold",
+      "current_price": "~$33.51 (undated snapshot, unverified)",
+      "price_target": "$32.20 (-3.9%)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "-2.0% below high ($34.19)",
+      "analyst_rating": "Buy",
+      "sector": "Technology - Cybersecurity",
+      "sources": [
+        "CNBC",
+        "StockAnalysis",
+        "Investing.com"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "discussion_driver": "Gained ~3.4% in the cybersecurity rally tied to the Alphabet AI breach.",
+      "bull_case": [
+        "Strong analyst support; ARR crossed $5B",
+        "Platform leader benefiting from security spending"
+      ],
+      "bear_case": [
+        "Extremely high trailing P/E on low GAAP earnings",
+        "Sources conflict on price and 52-week range; data unreliable"
+      ],
+      "recommendation": "Buy",
+      "current_price": "$241.10 (Dec 17 close; stale)",
+      "price_target": "Sources conflict ($242 to $472 avg); unverified",
+      "pe_ratio": "~2,009 (not meaningful)",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A (sources conflict)",
+      "analyst_rating": "Strong Buy",
+      "sector": "Technology - Cybersecurity",
+      "sources": [
+        "CNBC",
+        "Yahoo Finance",
+        "Google Finance",
+        "Nasdaq"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "BB",
+      "company": "BlackBerry",
+      "discussion_driver": "Surged ~11.7% as security software stocks rallied.",
+      "bull_case": [
+        "Strong run to multi-year highs after robust earnings",
+        "Stifel Buy with $15 target; cyber/IoT focus"
+      ],
+      "bear_case": [
+        "Mixed analyst views (RBC Sector Perform, $9 target)",
+        "Small-cap volatility; sources stale"
+      ],
+      "recommendation": "Speculative Buy",
+      "current_price": "N/A (last verified ~$12.76 on Jul 1, 2026)",
+      "price_target": "~$10 mean (mid-2026, stale)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "N/A (52-wk high $13.59 as of Jul 1, 2026)",
+      "analyst_rating": "Hold",
+      "sector": "Technology - Software / Cybersecurity",
+      "sources": [
+        "Swingfolio",
+        "Morningstar",
         "Benzinga",
-        "MarketBeat"
+        "Invezz"
       ],
       "price_history_5d": []
     }
