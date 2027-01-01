@@ -1,157 +1,154 @@
 {
-  "report_date": "2026-12-30",
+  "report_date": "2026-12-31",
   "batch": 1,
   "market_tone": "Bearish",
   "key_themes": [
-    "Cybersecurity rally after hacker stole code for two Google Gemini AI models",
-    "Hawkish Fed minutes point to more 2027 rate hikes; Dow slips below 50,000",
-    "Megacap tech weakness (Nvidia, Meta, Alphabet) drags S&P 500 to a third straight loss",
-    "Airlines rise on cooling fuel prices"
+    "New Year's Eve risk-off: AI trade sold again, S&P 500 headed for 4-day losing streak to end 2026",
+    "Reported 15% US tariff on refined copper lifts copper miners",
+    "Iran strike headlines push oil up: energy rallies, airlines slip",
+    "Year-end winners/losers: Moderna up ~700% in 2026 but fading in final session"
   ],
   "sp500": {
-    "value": "7,331.44",
-    "change": "-0.84%"
+    "value": "7,265.61",
+    "change": "-0.90% (Dec 30 close, per CNBC; Dec 31 close not yet available)"
   },
   "nasdaq": {
-    "value": "24,729.82",
-    "change": "-0.83%"
+    "value": "N/A",
+    "change": "N/A (not verified; Dec 29 close was 24,936.33, -0.6%)"
   },
   "stocks": [
     {
-      "ticker": "RBRK",
-      "company": "Rubrik",
-      "discussion_driver": "Jumped ~10% to a record high as cybersecurity stocks rallied after Alphabet disclosed theft of Gemini model code. Data-security and cyber-resilience demand is seen benefiting.",
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan",
+      "discussion_driver": "Jumped 10%+ premarket on a reported 15% US tariff on refined copper. Copper miners rallied as the move could lift domestic copper pricing.",
       "bull_case": [
-        "Record-high momentum with broad analyst support (consensus Strong Buy, no Sell ratings in sources found)",
-        "Data-resilience demand rising amid AI-related breaches"
+        "Reported US refined-copper tariff is a direct catalyst for copper producers",
+        "Analysts mostly rate it Buy, with consensus targets well above recent prices (per StockAnalysis, undated)"
       ],
       "bear_case": [
-        "Unprofitable on GAAP basis; valuation rich after record-high run",
-        "Cyber rally is sentiment-driven and could reverse"
+        "Tariff report is unconfirmed and could be reversed or diluted",
+        "Targets were trimmed after Q3 earnings; the stock is well off its $80.24 52-week high"
       ],
-      "recommendation": "Speculative Buy",
-      "current_price": "N/A (record high per scan; live quote unverified)",
-      "price_target": "~$95 avg target per mid-2026 snapshot (stale, unverified)",
+      "recommendation": "Hold",
+      "current_price": "N/A",
+      "price_target": "Consensus ~$73.68 (undated StockAnalysis snapshot); current price unverified",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "At/near record high (per scan); exact figure unverified",
-      "analyst_rating": "Strong Buy",
-      "sector": "Technology - Cybersecurity / Data Protection",
+      "vs_52wk_high": "52-wk high $80.24; current % unverified",
+      "analyst_rating": "Buy",
+      "sector": "Materials - Copper",
       "sources": [
         "CNBC",
-        "Investing.com",
+        "StockAnalysis",
         "Benzinga"
       ],
       "price_history_5d": []
     },
     {
-      "ticker": "OKTA",
-      "company": "Okta",
-      "discussion_driver": "Rose ~5-8% to a new 52-week high near $264 on the AI breach-driven cyber rally.",
+      "ticker": "SCCO",
+      "company": "Southern Copper",
+      "discussion_driver": "Up ~7% premarket on the refined-copper tariff news. The stock carries a premium valuation and a cautious analyst consensus.",
       "bull_case": [
-        "Identity security is core to responding to AI-era breaches",
-        "Breaking out to new 52-week highs with 34 of 43 analysts rating Buy"
+        "Large, low-cost copper reserves benefit from higher copper prices",
+        "Tariff news supports sentiment toward copper equities"
       ],
       "bear_case": [
-        "Trailing P/E very high (~126-129x in Oct snapshot)",
-        "Mid-Dec consensus target (~$228) sits below the ~$264 price"
+        "Consensus rating is Sell, with targets (avg ~$133, StockAnalysis) far below the last dated price ($197.85 on Feb 12, 2026)",
+        "Premium valuation leaves limited upside, per Scotiabank (Underperform)"
       ],
       "recommendation": "Hold",
-      "current_price": "~$264 (per scan; unverified)",
-      "price_target": "$227.57 avg (Dec 18 snapshot, stale; ~-13.8% vs ~$264)",
-      "pe_ratio": "~126 (Oct 2026 snapshot, stale)",
-      "rsi": "N/A",
-      "vs_52wk_high": "At or near 52-week high (~$264 per scan)",
-      "analyst_rating": "Buy",
-      "sector": "Technology - Identity Security Software",
-      "sources": [
-        "CNBC",
-        "Motley Fool",
-        "Investing.com",
-        "Google Finance"
-      ],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "S",
-      "company": "SentinelOne",
-      "discussion_driver": "Surged ~8% as cyber names rallied after Alphabet disclosed theft of Gemini model code.",
-      "bull_case": [
-        "Rallying near 52-week high with ~34 analysts rating Buy",
-        "AI-driven threat landscape boosts endpoint security demand"
-      ],
-      "bear_case": [
-        "Consensus target (~$32) is near/below price, limited upside",
-        "Still unprofitable; sector rally may fade"
-      ],
-      "recommendation": "Hold",
-      "current_price": "~$33.51 (undated snapshot, unverified)",
-      "price_target": "$32.20 (-3.9%)",
+      "current_price": "N/A",
+      "price_target": "Avg ~$133.29 (stale snapshot); current price unverified",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "-2.0% below high ($34.19)",
-      "analyst_rating": "Buy",
-      "sector": "Technology - Cybersecurity",
+      "vs_52wk_high": "N/A",
+      "analyst_rating": "Sell",
+      "sector": "Materials - Copper",
       "sources": [
         "CNBC",
         "StockAnalysis",
-        "Investing.com"
+        "Yahoo Finance"
       ],
       "price_history_5d": []
     },
     {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
-      "discussion_driver": "Gained ~3.4% in the cybersecurity rally tied to the Alphabet AI breach.",
+      "ticker": "TECK",
+      "company": "Teck Resources",
+      "discussion_driver": "Up ~6% premarket on the reported US refined-copper tariff. Teck is a major copper and zinc producer.",
       "bull_case": [
-        "Strong analyst support; ARR crossed $5B",
-        "Platform leader benefiting from security spending"
+        "Growing copper exposure benefits from a tariff-driven copper rally",
+        "Analyst consensus is Hold to Buy, with average targets above earlier trading levels"
       ],
       "bear_case": [
-        "Extremely high trailing P/E on low GAAP earnings",
-        "Sources conflict on price and 52-week range; data unreliable"
+        "Tariff report is unconfirmed",
+        "Available price and target data is stale (mid-2026), so the valuation cushion is unclear"
       ],
-      "recommendation": "Buy",
-      "current_price": "$241.10 (Dec 17 close; stale)",
-      "price_target": "Sources conflict ($242 to $472 avg); unverified",
-      "pe_ratio": "~2,009 (not meaningful)",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A (sources conflict)",
-      "analyst_rating": "Strong Buy",
-      "sector": "Technology - Cybersecurity",
-      "sources": [
-        "CNBC",
-        "Yahoo Finance",
-        "Google Finance",
-        "Nasdaq"
-      ],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "BB",
-      "company": "BlackBerry",
-      "discussion_driver": "Surged ~11.7% as security software stocks rallied.",
-      "bull_case": [
-        "Strong run to multi-year highs after robust earnings",
-        "Stifel Buy with $15 target; cyber/IoT focus"
-      ],
-      "bear_case": [
-        "Mixed analyst views (RBC Sector Perform, $9 target)",
-        "Small-cap volatility; sources stale"
-      ],
-      "recommendation": "Speculative Buy",
-      "current_price": "N/A (last verified ~$12.76 on Jul 1, 2026)",
-      "price_target": "~$10 mean (mid-2026, stale)",
+      "recommendation": "Hold",
+      "current_price": "N/A",
+      "price_target": "Stale: avg C$82.35 on TSX (May 2026); current unverified",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A (52-wk high $13.59 as of Jul 1, 2026)",
+      "vs_52wk_high": "N/A",
       "analyst_rating": "Hold",
-      "sector": "Technology - Software / Cybersecurity",
+      "sector": "Materials - Copper/Zinc",
       "sources": [
-        "Swingfolio",
-        "Morningstar",
-        "Benzinga",
-        "Invezz"
+        "CNBC",
+        "StockAnalysis",
+        "Yahoo Finance"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "ANT",
+      "company": "Anthropic, PBC",
+      "discussion_driver": "Down 6%+ premarket as traders shunned the AI trade in a risk-off New Year's Eve, extending a December slump since its Nasdaq-100 debut. Post-IPO, the stock had run well above its $83 IPO price.",
+      "bull_case": [
+        "Most initiating analysts rate it Buy, with average target ~$149",
+        "Leading AI-model franchise with strong post-IPO momentum"
+      ],
+      "bear_case": [
+        "Risk-off sentiment is hitting AI names",
+        "Large lockup expiration supply and a wide analyst target range ($90-$300) reflect valuation uncertainty"
+      ],
+      "recommendation": "Speculative Buy",
+      "current_price": "$137.50 (Dec 17, 2026; stale)",
+      "price_target": "~$149 average (+8% vs stale $137.50)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "52-wk high $139.89 as of Dec 17 (stale)",
+      "analyst_rating": "Buy",
+      "sector": "Technology - AI / Software",
+      "sources": [
+        "CNBC",
+        "Investing.com",
+        "Crypto Briefing"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "discussion_driver": "Slipping in the final session of 2026 after a ~700% year, the S&P 500's best performer. Investors appear to be taking profits.",
+      "bull_case": [
+        "Huge 2026 rally reflects a strong re-rating on pipeline (e.g., melanoma vaccine) progress",
+        "Goldman and others raised targets ahead of data"
+      ],
+      "bear_case": [
+        "Price was far above consensus targets (~$143-$164 avg vs ~$254 in Nov), implying downside",
+        "Analyst consensus is Neutral, and profit-taking risk is high after a ~700% run"
+      ],
+      "recommendation": "Hold",
+      "current_price": "$254.19 (Nov 8, 2026; stale)",
+      "price_target": "~$142.84 avg (-43.8% vs stale price)",
+      "pe_ratio": "N/A",
+      "rsi": "N/A",
+      "vs_52wk_high": "52-wk high $267.50 as of Nov 8 (stale)",
+      "analyst_rating": "Hold",
+      "sector": "Healthcare - Biotechnology",
+      "sources": [
+        "CNBC",
+        "Investing.com",
+        "StockTwits"
       ],
       "price_history_5d": []
     }
