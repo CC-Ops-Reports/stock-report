@@ -1,100 +1,124 @@
 {
-  "report_date": "2026-12-31",
+  "report_date": "2027-01-01",
   "market_tone": "Bearish",
   "key_themes": [
-    "New Year's Eve risk-off: AI trade sold again, S&P 500 headed for 4-day losing streak to end 2026",
-    "Reported 15% US tariff on refined copper lifts copper miners",
-    "Iran strike headlines push oil up: energy rallies, airlines slip",
-    "Year-end winners/losers: Moderna up ~700% in 2026 but fading in final session"
+    "US markets closed Jan 1 (New Year's Day); data reflects the Dec 31, 2026 final session",
+    "15% US tariff on refined copper (effective Jan 1, 2027) sent copper miners surging",
+    "Oil jumps ~6% on reports of possible US strikes on Iran; airlines sold off, Treasury yields near 5%",
+    "Bitcoin rebound lifted crypto-linked stocks; S&P 500 ended 2026 up ~6.1% after four straight daily losses"
   ],
   "sp500": {
     "value": "7,265.61",
-    "change": "-0.90% (Dec 30 close, per CNBC; Dec 31 close not yet available)"
+    "change": "-0.90%"
   },
   "nasdaq": {
-    "value": "N/A",
-    "change": "N/A (not verified; Dec 29 close was 24,936.33, -0.6%)"
+    "value": "24,493.17",
+    "change": "-0.96%"
   },
   "stocks": [
     {
       "ticker": "FCX",
       "company": "Freeport-McMoRan",
-      "reason": "Premarket move; up 10%+ after reported 15% US tariff on refined copper.",
+      "reason": "Closed up ~12.5% on Dec 31 after US announced 15% tariff on refined copper; NY copper futures jumped up to 18% intraday",
       "category": "sector",
       "sources": [
-        "CNBC"
+        "CNBC",
+        "Investing.com",
+        "Benzinga"
       ]
     },
     {
       "ticker": "SCCO",
       "company": "Southern Copper",
-      "reason": "Premarket move; up ~7% on the refined-copper tariff news.",
+      "reason": "Rose ~4-7% on Dec 31 as copper tariff news lifted copper miners",
       "category": "sector",
       "sources": [
-        "CNBC"
+        "CNBC",
+        "StockTitan"
       ]
     },
     {
-      "ticker": "TECK",
-      "company": "Teck Resources",
-      "reason": "Premarket move; up ~6% on the refined-copper tariff news.",
+      "ticker": "HBM",
+      "company": "Hudbay Minerals",
+      "reason": "Up ~13% on Dec 31 on copper tariff announcement",
       "category": "sector",
       "sources": [
-        "CNBC"
+        "Benzinga",
+        "StockTitan"
       ]
     },
     {
-      "ticker": "ANT",
-      "company": "Anthropic",
-      "reason": "Premarket move; down 6%+ as traders shun the AI trade in a risk-off New Year's Eve; extends December slump since Nasdaq-100 debut.",
-      "category": "news",
+      "ticker": "IE",
+      "company": "Ivanhoe Electric",
+      "reason": "Up ~17% on Dec 31 in copper-tariff rally",
+      "category": "sector",
       "sources": [
-        "CNBC"
-      ]
-    },
-    {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "reason": "Slipping in the final session of 2026 after a ~700% year, the best performer in the S&P 500.",
-      "category": "news",
-      "sources": [
-        "CNBC"
+        "StockTitan"
       ]
     },
     {
       "ticker": "UAL",
       "company": "United Airlines",
-      "reason": "Premarket move; shares slipped as oil rose on reports Trump is weighing another strike on Iran.",
-      "category": "sector",
+      "reason": "Fell ~4.5% on Dec 31 as oil jumped ~6% on Iran strike concerns",
+      "category": "news",
+      "sources": [
+        "CNBC",
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "JBLU",
+      "company": "JetBlue Airways",
+      "reason": "Reported down ~13% on Dec 31 amid surging oil prices",
+      "category": "news",
+      "sources": [
+        "Investing.com"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "reason": "Fell ~1.9% on final day but finished 2026 as top S&P 500 performer (+764%) on cancer vaccine progress",
+      "category": "news",
       "sources": [
         "CNBC"
       ]
     },
     {
-      "ticker": "EOG",
-      "company": "EOG Resources",
-      "reason": "Premarket move; up 3%+ with higher oil on Iran strike reports.",
-      "category": "sector",
+      "ticker": "COIN",
+      "company": "Coinbase Global",
+      "reason": "Up over 5% on Dec 31 as Bitcoin rebounded",
+      "category": "news",
       "sources": [
         "CNBC"
       ]
     },
     {
-      "ticker": "COP",
-      "company": "ConocoPhillips",
-      "reason": "Premarket move; up 2%+ with higher oil on Iran strike reports.",
-      "category": "sector",
+      "ticker": "MSTR",
+      "company": "Strategy Inc",
+      "reason": "Up roughly 3-7% on Dec 31 on Bitcoin rebound (sources differ on size)",
+      "category": "news",
       "sources": [
-        "CNBC"
+        "CNBC",
+        "StockTitan"
       ]
     },
     {
-      "ticker": "APA",
-      "company": "APA Corp",
-      "reason": "Premarket move; up 2%+ with higher oil on Iran strike reports.",
-      "category": "sector",
+      "ticker": "DJT",
+      "company": "Trump Media & Technology Group",
+      "reason": "Best performer among widely held stocks tracked on Dec 31, +5.8%",
+      "category": "news",
       "sources": [
-        "CNBC"
+        "FourWeekMBA"
+      ]
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "reason": "Fell ~4.2% on Dec 31 amid AI spending doubts",
+      "category": "news",
+      "sources": [
+        "FourWeekMBA"
       ]
     }
   ]
