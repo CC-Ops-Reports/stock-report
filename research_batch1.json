@@ -1,154 +1,159 @@
 {
-  "report_date": "2026-12-31",
+  "report_date": "2027-01-01",
   "batch": 1,
   "market_tone": "Bearish",
   "key_themes": [
-    "New Year's Eve risk-off: AI trade sold again, S&P 500 headed for 4-day losing streak to end 2026",
-    "Reported 15% US tariff on refined copper lifts copper miners",
-    "Iran strike headlines push oil up: energy rallies, airlines slip",
-    "Year-end winners/losers: Moderna up ~700% in 2026 but fading in final session"
+    "US markets closed Jan 1 (New Year's Day); data reflects the Dec 31, 2026 final session",
+    "15% US tariff on refined copper (effective Jan 1, 2027) sent copper miners surging",
+    "Oil jumps ~6% on reports of possible US strikes on Iran; airlines sold off, Treasury yields near 5%",
+    "Bitcoin rebound lifted crypto-linked stocks; S&P 500 ended 2026 up ~6.1% after four straight daily losses"
   ],
   "sp500": {
     "value": "7,265.61",
-    "change": "-0.90% (Dec 30 close, per CNBC; Dec 31 close not yet available)"
+    "change": "-0.90%"
   },
   "nasdaq": {
-    "value": "N/A",
-    "change": "N/A (not verified; Dec 29 close was 24,936.33, -0.6%)"
+    "value": "24,493.17",
+    "change": "-0.96%"
   },
   "stocks": [
     {
       "ticker": "FCX",
       "company": "Freeport-McMoRan",
-      "discussion_driver": "Jumped 10%+ premarket on a reported 15% US tariff on refined copper. Copper miners rallied as the move could lift domestic copper pricing.",
+      "discussion_driver": "Surged ~12.5% on Dec 31 after the US announced a 15% tariff on refined copper effective Jan 1, 2027; NY copper futures jumped as much as 18% intraday. Copper miners rallied broadly.",
       "bull_case": [
-        "Reported US refined-copper tariff is a direct catalyst for copper producers",
-        "Analysts mostly rate it Buy, with consensus targets well above recent prices (per StockAnalysis, undated)"
+        "Copper tariff lifts domestic copper pricing and sentiment",
+        "Consensus analyst rating is Buy with average target in low $70s"
       ],
       "bear_case": [
-        "Tariff report is unconfirmed and could be reversed or diluted",
-        "Targets were trimmed after Q3 earnings; the stock is well off its $80.24 52-week high"
+        "Rally is headline-driven and could fade if tariff is modified",
+        "Elevated valuation (trailing P/E in low-to-mid 30s) and copper price volatility"
       ],
       "recommendation": "Hold",
       "current_price": "N/A",
-      "price_target": "Consensus ~$73.68 (undated StockAnalysis snapshot); current price unverified",
-      "pe_ratio": "N/A",
+      "price_target": "~$72-74 avg (current price unconfirmed)",
+      "pe_ratio": "~35 (Sep 2026 snapshot)",
       "rsi": "N/A",
-      "vs_52wk_high": "52-wk high $80.24; current % unverified",
+      "vs_52wk_high": "52-wk high ~$80.24 (current price unconfirmed)",
       "analyst_rating": "Buy",
       "sector": "Materials - Copper",
       "sources": [
         "CNBC",
-        "StockAnalysis",
-        "Benzinga"
+        "Investing.com",
+        "Benzinga",
+        "StockAnalysis"
       ],
       "price_history_5d": []
     },
     {
       "ticker": "SCCO",
       "company": "Southern Copper",
-      "discussion_driver": "Up ~7% premarket on the refined-copper tariff news. The stock carries a premium valuation and a cautious analyst consensus.",
+      "discussion_driver": "Rose ~4-7% on Dec 31 as the copper tariff news lifted copper miners.",
       "bull_case": [
-        "Large, low-cost copper reserves benefit from higher copper prices",
-        "Tariff news supports sentiment toward copper equities"
+        "Large, low-cost copper producer positioned to benefit from higher copper prices",
+        "Analyst targets (~$176 avg) imply upside versus late-2026 snapshot prices"
       ],
       "bear_case": [
-        "Consensus rating is Sell, with targets (avg ~$133, StockAnalysis) far below the last dated price ($197.85 on Feb 12, 2026)",
-        "Premium valuation leaves limited upside, per Scotiabank (Underperform)"
+        "Consensus rating is Sell amid premium valuation",
+        "Peru/Mexico operational and political risks"
       ],
       "recommendation": "Hold",
       "current_price": "N/A",
-      "price_target": "Avg ~$133.29 (stale snapshot); current price unverified",
-      "pe_ratio": "N/A",
+      "price_target": "~$175.77 avg (current price unconfirmed)",
+      "pe_ratio": "~26-31 (varies by source)",
       "rsi": "N/A",
-      "vs_52wk_high": "N/A",
+      "vs_52wk_high": "52-wk high ~$218.46 (current price unconfirmed)",
       "analyst_rating": "Sell",
       "sector": "Materials - Copper",
       "sources": [
         "CNBC",
+        "StockTitan",
         "StockAnalysis",
-        "Yahoo Finance"
+        "Investing.com"
       ],
       "price_history_5d": []
     },
     {
-      "ticker": "TECK",
-      "company": "Teck Resources",
-      "discussion_driver": "Up ~6% premarket on the reported US refined-copper tariff. Teck is a major copper and zinc producer.",
+      "ticker": "HBM",
+      "company": "Hudbay Minerals",
+      "discussion_driver": "Jumped ~13% on Dec 31 on the US copper tariff announcement.",
       "bull_case": [
-        "Growing copper exposure benefits from a tariff-driven copper rally",
-        "Analyst consensus is Hold to Buy, with average targets above earlier trading levels"
+        "Copper and gold exposure benefits from tariff and metal price strength",
+        "Analysts broadly Buy/Strong Buy on TSX consensus"
       ],
       "bear_case": [
-        "Tariff report is unconfirmed",
-        "Available price and target data is stale (mid-2026), so the valuation cushion is unclear"
-      ],
-      "recommendation": "Hold",
-      "current_price": "N/A",
-      "price_target": "Stale: avg C$82.35 on TSX (May 2026); current unverified",
-      "pe_ratio": "N/A",
-      "rsi": "N/A",
-      "vs_52wk_high": "N/A",
-      "analyst_rating": "Hold",
-      "sector": "Materials - Copper/Zinc",
-      "sources": [
-        "CNBC",
-        "StockAnalysis",
-        "Yahoo Finance"
-      ],
-      "price_history_5d": []
-    },
-    {
-      "ticker": "ANT",
-      "company": "Anthropic, PBC",
-      "discussion_driver": "Down 6%+ premarket as traders shunned the AI trade in a risk-off New Year's Eve, extending a December slump since its Nasdaq-100 debut. Post-IPO, the stock had run well above its $83 IPO price.",
-      "bull_case": [
-        "Most initiating analysts rate it Buy, with average target ~$149",
-        "Leading AI-model franchise with strong post-IPO momentum"
-      ],
-      "bear_case": [
-        "Risk-off sentiment is hitting AI names",
-        "Large lockup expiration supply and a wide analyst target range ($90-$300) reflect valuation uncertainty"
+        "Available price data is stale; valuation after rally unclear",
+        "Operational concentration in Canada/Peru and copper price sensitivity"
       ],
       "recommendation": "Speculative Buy",
-      "current_price": "$137.50 (Dec 17, 2026; stale)",
-      "price_target": "~$149 average (+8% vs stale $137.50)",
-      "pe_ratio": "N/A",
+      "current_price": "N/A",
+      "price_target": "N/A",
+      "pe_ratio": "~20.7 (Oct 2025, stale)",
       "rsi": "N/A",
-      "vs_52wk_high": "52-wk high $139.89 as of Dec 17 (stale)",
-      "analyst_rating": "Buy",
-      "sector": "Technology - AI / Software",
+      "vs_52wk_high": "N/A",
+      "analyst_rating": "Strong Buy",
+      "sector": "Materials - Copper",
       "sources": [
-        "CNBC",
-        "Investing.com",
-        "Crypto Briefing"
+        "Benzinga",
+        "StockTitan",
+        "StockAnalysis",
+        "MarketScreener"
       ],
       "price_history_5d": []
     },
     {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "discussion_driver": "Slipping in the final session of 2026 after a ~700% year, the S&P 500's best performer. Investors appear to be taking profits.",
+      "ticker": "IE",
+      "company": "Ivanhoe Electric",
+      "discussion_driver": "Up ~17% on Dec 31 in the copper-tariff rally.",
       "bull_case": [
-        "Huge 2026 rally reflects a strong re-rating on pipeline (e.g., melanoma vaccine) progress",
-        "Goldman and others raised targets ahead of data"
+        "Copper/critical-minerals exploration exposure to tariff tailwind",
+        "Analysts rate Buy with avg target ~$14 vs ~$5.71 (Dec 18 snapshot)"
       ],
       "bear_case": [
-        "Price was far above consensus targets (~$143-$164 avg vs ~$254 in Nov), implying downside",
-        "Analyst consensus is Neutral, and profit-taking risk is high after a ~700% run"
+        "Pre-revenue developer with cash-burn/dilution risk",
+        "Jefferies cut target from $20 to $10 in Dec 2026; stock far below 52-wk high"
       ],
-      "recommendation": "Hold",
-      "current_price": "$254.19 (Nov 8, 2026; stale)",
-      "price_target": "~$142.84 avg (-43.8% vs stale price)",
+      "recommendation": "Speculative Buy",
+      "current_price": "N/A",
+      "price_target": "~$14 avg (current price unconfirmed)",
       "pe_ratio": "N/A",
       "rsi": "N/A",
-      "vs_52wk_high": "52-wk high $267.50 as of Nov 8 (stale)",
-      "analyst_rating": "Hold",
-      "sector": "Healthcare - Biotechnology",
+      "vs_52wk_high": "52-wk high ~$21.55 (current price unconfirmed)",
+      "analyst_rating": "Buy",
+      "sector": "Materials - Copper/Exploration",
+      "sources": [
+        "StockTitan",
+        "Benzinga",
+        "Investing.com",
+        "StockAnalysis"
+      ],
+      "price_history_5d": []
+    },
+    {
+      "ticker": "UAL",
+      "company": "United Airlines",
+      "discussion_driver": "Fell ~4.5% on Dec 31 as oil jumped ~6% on reports of possible US strikes on Iran.",
+      "bull_case": [
+        "Consensus Strong Buy with avg target ~$151-157",
+        "Low P/E (~10-12) and strong demand"
+      ],
+      "bear_case": [
+        "Fuel cost spike from Iran tensions pressures margins",
+        "Macro risk with Treasury yields near 5%"
+      ],
+      "recommendation": "Buy",
+      "current_price": "N/A",
+      "price_target": "~$151-157 avg (current price unconfirmed)",
+      "pe_ratio": "~10.6 (snapshot)",
+      "rsi": "N/A",
+      "vs_52wk_high": "52-wk high ~$138.77 (current price unconfirmed)",
+      "analyst_rating": "Strong Buy",
+      "sector": "Industrials - Airlines",
       "sources": [
         "CNBC",
         "Investing.com",
-        "StockTwits"
+        "StockAnalysis",
+        "Benzinga"
       ],
       "price_history_5d": []
     }
